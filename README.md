@@ -5837,7 +5837,7 @@ Ambas participantes valoran la herramienta con 4 y 5 sobre 5 y coinciden en que 
 
 #### 5.4. Video About-the-Product
 
-El video recorre el producto construido hasta esta entrega: la Landing Page y la aplicación web publicadas en Vercel, y el RESTful API documentado en Swagger y desplegado en Railway.
+El video recorre el producto construido hasta esta entrega
 
 | Campo | Detalle |
 |---|---|
