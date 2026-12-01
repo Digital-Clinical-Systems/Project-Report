@@ -1,30 +1,57 @@
 <div align="center">
   <img src="logo_upc.png" alt="Logo UPC" width="300">
   <br>
-  <h3>Universidad Peruana de Ciencias Aplicadas</h3>
-  <h4>Facultad de Ingeniería</h4>
-  <h4>Carrera de Ingeniería de Software</h4>
+  <p>Universidad Peruana de Ciencias Aplicadas</p>
+  <p>Carrera de Ingeniería de Software</p>
   <br>
-  <h4>Ciclo 2026-20</h4>
+  <h4>1ASI0729</h4>
+  <h4>Desarrollo de Aplicaciones Open Source</h4>
+  <p>NRC</p>
+  <h4>7747</h4>
   <br>
-  <h4>1ASI0729 - Desarrollo de Aplicaciones Open Source</h4>
-  <h4>NRC: 7747</h4>
-  <h4>Profesor: Ivan Robles Fernández</h4>
+  <h3>Informe del Trabajo Final</h3>
   <br>
-  <h2>Informe de Trabajo Final</h2>
+  <p>Docente</p>
+  <h4>Ivan Robles Fernández</h4>
+  <p>Equipo</p>
+  <h4>Digital Clinical System</h4>
+  <p>Proyecto</p>
+  <h4>ClinicalSync</h4>
   <br>
-  <h3>Startup: Digital Clinical System</h3>
-  <h3>Producto: ClinicalSync</h3>
+  <h4>Integrantes</h4>
+    <br>
+  <table style="width: fit-content !important; margin: 0 auto !important; border: none !important; border-collapse: collapse !important;">
+    <thead>
+      <tr>
+        <th style="text-align: left; padding: 4px 16px; border: none !important;">Código</th>
+        <th style="text-align: left; padding: 4px 16px; border: none !important;">Apellidos y Nombres</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style="text-align: left; padding: 4px 16px; border: none !important;">U202417448</td>
+        <td style="text-align: left; padding: 4px 16px; border: none !important;">Huamán Cuba, Johan Giovani</td>
+      </tr>
+      <tr>
+        <td style="text-align: left; padding: 4px 16px; border: none !important;">U202212214</td>
+        <td style="text-align: left; padding: 4px 16px; border: none !important;">Sosa Soto, Oskar Rodrigo</td>
+      </tr>
+      <tr>
+        <td style="text-align: left; padding: 4px 16px; border: none !important;">U202314898</td>
+        <td style="text-align: left; padding: 4px 16px; border: none !important;">Acuache Lucas, Mathias Joaquin</td>
+      </tr>
+      <tr>
+        <td style="text-align: left; padding: 4px 16px; border: none !important;">U20261D993</td>
+        <td style="text-align: left; padding: 4px 16px; border: none !important;">Valdez Melo, Angel Andres</td>
+      </tr>
+      <tr>
+        <td style="text-align: left; padding: 4px 16px; border: none !important;">U20231F412</td>
+        <td style="text-align: left; padding: 4px 16px; border: none !important;">Ojanama Abanto, Johnny Alexander</td>
+      </tr>
+    </tbody>
+  </table>
   <br>
-  <h4>Integrantes:</h4>
-  <ul style="list-style-type: none; padding: 0;">
-    <li>U202417448 - Johan Giovani Huamán Cuba</li>
-    <li>u202212214 - Oskar Rodrigo Sosa Soto</li>
-    <li>u202314898 - Mathias Joaquin Acuache Lucas</li>
-    <li>u20261D993 - Angel Andres Valdez Melo</li>
-    <li>U20231F412 - Johnny Alexander Ojanama Abanto</li>
-  </ul>
-  <br>
+  <h4>Período 202620</h4>
   <h4>Setiembre, 2026</h4>
 </div>
 
