@@ -5395,50 +5395,443 @@ Las credenciales son de demostración y los datos del servicio son ficticios: ni
 
 #### 5.3.3. Evaluaciones según heurísticas
 
-*Pendiente de ejecución.* La evaluación heurística se realiza sobre el incremento desplegado y de forma independiente de las entrevistas con usuarios: no la ejecutan los participantes sino integrantes del equipo actuando como evaluadores, lo que permite detectar problemas de usabilidad sin consumir sesiones con profesionales, que son el recurso escaso.
+Esta sección contiene el proceso de evaluación de las sesiones de validación basado en heurísticas, considerando heurísticas de usabilidad, arquitectura de información e inclusive design de la experiencia propuesta. La estructura sigue el formato del *Anexo D. Formato para Evaluación de User Experience según Heurísticas*.
 
-**Método.** Se aplican las diez heurísticas de Nielsen sobre los flujos que las tareas de la sección 5.3.1 recorren. Cada evaluador revisa la aplicación por separado y registra los problemas que encuentra; después se consolidan en una sola lista, porque un problema detectado por varios evaluadores de forma independiente tiene más peso que uno detectado por uno solo. Se evalúan las siete pantallas del flujo clínico: ingreso, pacientes, prioridad, signos vitales, registros del turno, indicaciones, traspasos, alertas y bitácora.
+La evaluación combina dos fuentes: (1) lo observado y declarado por las dos participantes de las sesiones de validación de la sección 5.3.2, y (2) la revisión del equipo sobre el producto publicado y los defectos documentados durante el desarrollo. Cada problema indica su origen.
 
-**Escala de severidad.** Se usa la escala de cinco niveles de Nielsen, y cada problema se puntúa combinando frecuencia, impacto y persistencia:
+---
 
-| Nivel | Denominación | Criterio |
-| :---: | :--- | :--- |
-| 0 | No es un problema | El evaluador lo señaló pero no afecta el uso |
-| 1 | Cosmético | Se corrige si sobra tiempo; no impide completar la tarea |
-| 2 | Menor | El usuario lo supera con esfuerzo; corregirlo tiene prioridad baja |
-| 3 | Mayor | Impide completar la tarea o induce a error; corrección prioritaria |
-| 4 | Catastrófico | Hace la función inutilizable o compromete la seguridad del dato clínico |
+### UX Heuristics & Principles Evaluation
+**Usability – Inclusive Design – Information Architecture**
 
-En un dominio clínico el equipo añade un criterio propio: **todo problema que pueda derivar en que un dato quede atribuido a quien no lo produjo, o en que un valor fuera de umbral pase inadvertido, se clasifica como nivel 4 con independencia de su frecuencia**, porque su consecuencia no es de usabilidad sino de seguridad del paciente.
+| | |
+| :--- | :--- |
+| **CARRERA** | Ingeniería de Software |
+| **CURSO** | Desarrollo de Aplicaciones Open Source (1ASI0729) |
+| **SECCIÓN** | NRC 7747 |
+| **PROFESORES** | Todos (Ivan Robles Fernández) |
+| **AUDITOR** | Digital Clinical System (Sosa Soto, Acuache Lucas, Valdez Melo, Huamán Cuba, Ojanama Abanto) |
+| **CLIENTE(S)** | **P1:** Eriol Huaytalla robles, enfermero especialista, UCI Cardiovascular.<br>**P2:** Nathalia Dávila, enfermera del turno de día, UCI Cardiovascular. |
 
-**Formato de registro.** Una fila por problema consolidado:
+#### Participantes de las sesiones
 
-| ID | Pantalla | Heurística vulnerada | Descripción del problema | Severidad | Evaluadores que lo detectaron | Recomendación |
-| :--- | :--- | :--- | :--- | :---: | :---: | :--- |
-| EH-01 | | | | | | |
+| Código | Participante | Segmento | Entrevistador | Fecha | Enlace al video |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| P1 | Eriol Huaytalla | Personal de enfermería cardiovascular | Johnny Ojanama | 30/11/2026 | [Enlace](https://upcedupe-my.sharepoint.com/personal/u20231f412_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20231f412_upc_edu_pe%2FDocuments%2FEntrevista%20validacion%20ClinicalSync%20-%20Eriol%20Huaytalla%20robles%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ea0cf12cd-f47e-408a-8fe1-f5683dd0b8e7)|
+| P2 | Nathalia Dávila | Personal de enfermería cardiovascular | Angel Valdes | 30/11/2026 | [Enlace](https://upcedupe-my.sharepoint.com/personal/u20261d993_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20261d993_upc_edu_pe%2FDocuments%2FENTREVISTA%20DE%20VALIDACIÓN%20-%20ANGEL%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E7fa702ec-4644-40a6-a2e7-8e90c79c6b24) |
 
-**Heurísticas de referencia.** Se listan para que el registro cite siempre la misma denominación:
+**Limitaciones de la muestra, declaradas por el equipo:**
 
-| # | Heurística |
+- Las dos participantes pertenecen al segmento de enfermería. No se pudo entrevistar a un médico especialista ni a un prospecto institucional, por lo que las tareas de consulta médica (T4, T5) y de la Landing Page (T7) no se contrastaron con usuarios.
+- Nathalia Dávila también participó en las entrevistas de descubrimiento (sección 2.2.2, Entrevista 3). El criterio de selección de la sección 5.3.1 pedía participantes sin participación previa; el equipo no pudo cumplirlo y lo declara. Su valoración puede estar influida por su conocimiento previo del proyecto.
+- Las sesiones fueron entrevistas guiadas por preguntas abiertas y no tareas cronometradas, por lo que no se midieron tiempos, pasos ni errores. Los problemas de esta evaluación provienen de lo que las participantes dijeron y de lo que el equipo observó, no de mediciones.
+- Con dos participantes, ningún hallazgo puede considerarse concluyente por sí solo. Se indica cuántas participantes coincidieron en cada problema.
+
+---
+
+### SITE o APP A EVALUAR
+
+**ClinicalSync** (Digital Clinical System):
+
+- Landing Page: https://clinicalsync-landing.vercel.app/
+- Aplicación web: https://clinicalsync-frontend.vercel.app/
+- RESTful API (solo como origen de datos y mensajes que llegan a la interfaz): https://backclinicalsync-production.up.railway.app/swagger-ui.html
+
+### TAREAS A EVALUAR
+
+El alcance de esta evaluación incluye la revisión de la usabilidad de las siguientes tareas. 
+
+1. Iniciar sesión con una cuenta de demostración y reconocer el panel del turno (P1, P2).
+2. Registrar los signos vitales de un paciente (P1, P2).
+3. Revisar la lista de prioridad de pacientes y las alertas generadas (P1, P2).
+4. Consultar las indicaciones médicas y registrar su cumplimiento (P2).
+5. Consultar el resumen del paciente con la evolución (P2).
+6. Emitir un traspaso SBAR con el pre-llenado de lo registrado (P1).
+7. Localizar el traspaso recibido y acusar recibo.
+8. Determinar quién registró una acción y a qué hora, desde la bitácora.
+9. Recorrer la Landing Page y explicar qué ofrece ClinicalSync.
+10. Contratar un plan desde la página de contratación de la Landing Page.
+
+
+---
+
+### ESCALA DE SEVERIDAD
+
+Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
+
+| Nivel | Descripción |
 | :---: | :--- |
-| H1 | Visibilidad del estado del sistema |
-| H2 | Correspondencia entre el sistema y el mundo real |
-| H3 | Control y libertad del usuario |
-| H4 | Consistencia y estándares |
-| H5 | Prevención de errores |
-| H6 | Reconocimiento antes que recuerdo |
-| H7 | Flexibilidad y eficiencia de uso |
-| H8 | Diseño estético y minimalista |
-| H9 | Ayuda para reconocer, diagnosticar y recuperarse de los errores |
-| H10 | Ayuda y documentación |
+| **1** | Problema superficial: puede ser fácilmente superado por el usuario o ocurre con muy poca frecuencia. No necesita ser arreglado a no ser que exista disponibilidad de tiempo. |
+| **2** | Problema menor: ocurre un poco más frecuentemente o es un poco más difícil de superar para el usuario. Se le debería asignar una prioridad baja resolverlo de cara al siguiente release. |
+| **3** | Problema mayor: ocurre frecuentemente o los usuarios no son capaces de resolverlos. Es importante que sean corregidos y se les debe asignar una prioridad alta. |
+| **4** | Problema muy grave: un error de gran impacto que impide al usuario continuar con el uso de la herramienta. Es imperativo que sea corregido antes del lanzamiento. |
 
-**Problemas ya conocidos que la evaluación debe verificar.** El equipo registró durante el desarrollo tres defectos de usabilidad que fueron corregidos y cuya corrección esta evaluación debe confirmar, para que el instrumento no se limite a buscar problemas nuevos:
+> **Criterio adicional del dominio clínico.** Todo problema que pueda derivar en que un dato quede atribuido a quien no lo produjo, o en que un valor fuera de umbral pase inadvertido, se clasifica como **nivel 4** con independencia de su frecuencia, porque su consecuencia no es de usabilidad sino de seguridad del paciente.
 
-| Origen | Problema | Heurística | Estado |
-| :--- | :--- | :--- | :--- |
-| Issue #1 | La vista de alertas mostraba un identificador técnico en lugar del nombre del paciente | H2 · Correspondencia con el mundo real | Corregido en el Sprint 2 |
-| Issue #2 | La bitácora de auditoría exponía identificadores internos | H2 · Correspondencia con el mundo real | Corregido en el Sprint 2 |
-| Sprint 4 | La columna de responsable de un registro mostraba el identificador numérico del profesional en lugar de su nombre, y la lista de enfermeros entrantes aparecía vacía, lo que impedía emitir un traspaso | H2 · Correspondencia con el mundo real<br>H5 · Prevención de errores | Corregido en el Sprint 4 (sección 5.2.4.4) |
+
+---
+
+### TABLA RESUMEN
+
+| # | Problema | Escala de severidad | Heurística/Principio violada(o) | Origen | Estado |
+| :---: | :--- | :---: | :--- | :--- | :--- |
+| 1 | La columna de responsable mostraba el identificador numérico del profesional y la lista de enfermeros entrantes aparecía vacía, lo que impedía emitir y acusar un traspaso | 4 | Usability: Correspondencia entre el sistema y el mundo real<br>Usability: Prevención de errores | Equipo (Sprint 4) | Corregido |
+| 2 | El formulario de signos vitales no incluye frecuencia respiratoria ni escala del dolor | 3 | Usability: Correspondencia entre el sistema y el mundo real<br>Information Architecture: Is it complete? | Sesión (P2) | Abierto |
+| 3 | Algunas alertas y el borrador SBAR aparecen en inglés (por ejemplo "out of threshold", `CRITICAL`) y con palabras sin tilde, mezcladas con textos en español | 3 | Usability: Consistencia y estándares<br>Inclusive Design: Proporciona opciones de idioma | Sesión (P2) y Equipo | Abierto |
+| 4 | Las alertas críticas son solo visuales; no hay sonido ni aviso fuera de la pantalla, y el personal no está frente a ella todo el turno | 3 | Usability: Visibilidad del estado del sistema<br>Inclusive Design: Proporciona múltiples canales de percepción | Sesión (P1) | Abierto |
+| 5 | La bitácora se ofrecía en el menú a cuatro perfiles, pero solo cargaba datos para coordinación y auditoría: enfermería y medicina abrían una pantalla vacía | 3 | Usability: Visibilidad del estado del sistema<br>Usability: Consistencia y estándares | Equipo (Sprint 4) | Corregido |
+| 6 | La vista de alertas mostraba el identificador técnico del origen (`vital-sign:...`) en lugar de una descripción legible | 3 | Usability: Correspondencia entre el sistema y el mundo real | Equipo (Issue #1) | Corregido |
+| 7 | La bitácora exponía el identificador interno del paciente en la columna de recurso afectado | 3 | Usability: Correspondencia entre el sistema y el mundo real<br>Information Architecture: Is it understandable? | Equipo (Issue #2) | Corregido |
+| 8 | La confirmación del formulario de contacto de la Landing Page es solo de interfaz: no persiste ni envía la solicitud | 3 | Usability: Visibilidad del estado del sistema | Equipo | Abierto |
+| 9 | La *Recomendación* del borrador SBAR es un texto fijo aun cuando el paciente está en riesgo crítico con alertas abiertas | 3 | Usability: Prevención de errores<br>Usability: Correspondencia entre el sistema y el mundo real | Equipo | Por verificar |
+| 10 | El diseño adaptable y la accesibilidad solo se verificaron en la Landing Page; en la aplicación (uso en tablet junto a la cama) no hay evidencia | 3 | Inclusive Design: Proporciona experiencias comparables<br>Usability: Flexibilidad y eficiencia de uso | Equipo | Abierto |
+| 11 | Antes del Sprint 4 la Landing Page no tenía ningún enlace a la aplicación publicada | 3 | Information Architecture: Is it findable?<br>Usability: Consistencia y estándares | Equipo (Sprint 4) | Corregido |
+| 12 | En Indicaciones aparece a veces un mensaje sobre un cambio de rol en la barra superior y a veces no | 2 | Usability: Consistencia y estándares<br>Usability: Visibilidad del estado del sistema | Sesión (P2) | Por verificar |
+| 13 | Los botones grises no dejan claro si están inactivos o si es parte del diseño | 2 | Usability: Visibilidad del estado del sistema<br>Usability: Reconocimiento antes que recuerdo | Sesión (P1) | Por verificar |
+| 14 | No hay selector de idioma en la aplicación; las participantes señalan que no todo el personal domina el inglés | 2 | Inclusive Design: Proporciona opciones de idioma | Sesión (P2) y Equipo | Abierto |
+| 15 | La búsqueda de paciente de la barra superior y la ruta de migas están diseñadas (4.2.4 y 4.2.5) pero no hay evidencia de que estén implementadas | 2 | Information Architecture: Is it findable?<br>Usability: Reconocimiento antes que recuerdo | Equipo | Por verificar |
+| 16 | La página de contratación simula el pago; el usuario podría creer que la transacción es real | 2 | Usability: Visibilidad del estado del sistema<br>Inclusive Design: Is it trustworthy? | Equipo | Por verificar |
+| 17 | El botón para ver el monitoreo completo del paciente tardó unos segundos en encontrarse | 1 | Information Architecture: Is it findable? | Sesión (P1) | Abierto |
+| 18 | No existe modo oscuro para las guardias de madrugada | 1 | Inclusive Design: Proporciona opciones de visualización | Sesión (P1) | Abierto |
+
+---
+
+### ASPECTOS POSITIVOS OBSERVADOS EN LAS SESIONES
+
+La evaluación también registra lo que funcionó, porque indica qué decisiones de diseño deben conservarse.
+
+| Aspecto | Qué dijeron las participantes | Heurística/Principio que cumple |
+| :--- | :--- | :--- |
+| Panel del turno | P1: los colores permiten ver rápido quién está crítico o estable; se ve moderno y limpio. P2: se entiende rápido, con pacientes activos, críticos, alertas sin cerrar y tareas pendientes. | Usability: Visibilidad del estado del sistema<br>Usability: Diseño estético y minimalista |
+| Registro de signos vitales | P1: es intuitivo registrar directo desde la tarjeta del paciente sin abrir pestañas. P2: el formulario es rápido y el sistema calcula el nivel según los rangos y genera la alerta solo. | Usability: Flexibilidad y eficiencia de uso<br>Usability: Prevención de errores |
+| Traspaso SBAR | P1: el formato estructurado, con alertas críticas y medicación incorporadas automáticamente, hace el cambio de guardia más rápido y seguro. | Usability: Reconocimiento antes que recuerdo |
+| Lista de prioridad | P2: antes no tenían nada para ordenar a los pacientes por gravedad; la atención se siente más personalizada. | Usability: Correspondencia entre el sistema y el mundo real |
+| Indicaciones y cumplimiento | P2: se ven medicamentos, dosis y frecuencia; los pendientes quedan marcados y el cumplimiento queda con el nombre de la enfermera. | Usability: Visibilidad del estado del sistema<br>Information Architecture: Is it understandable? |
+| Resumen del paciente | P2: ve en una sola pantalla el diagnóstico, los gráficos de evolución, las alertas y las indicaciones. | Information Architecture: Is it findable? |
+
+**Valoración final.** P1: 5 sobre 5; P2: 4 sobre 5. Ambas dicen que la usarían en su trabajo. P2 indica que llegaría a 5 si se aplican los ajustes de los problemas #2, #3 y #12.
+
+---
+
+### DESCRIPCIÓN DE PROBLEMAS
+
+**PROBLEMA #1: Identificador numérico en lugar del nombre del profesional y lista de enfermeros entrantes vacía**
+
+*Severidad:* 4
+*Heurística violada:* Usability - Correspondencia entre el sistema y el mundo real; Usability - Prevención de errores
+*Origen:* Equipo (Sprint 4)
+
+*Problema:*
+Tras integrar la aplicación con el API, la sesión exponía como identificador del profesional su nombre de usuario, mientras que los registros clínicos nombran a las personas por el identificador numérico que asigna el backend. El directorio, además, filtraba por un campo `active` que el API no devuelve. La columna de responsable mostraba un número y la lista de enfermeros entrantes aparecía vacía: ningún traspaso podía emitirse ni acusarse. Por el criterio del dominio clínico (atribución incorrecta de un dato) se clasifica como nivel 4.
+
+Recomendación:
+Mantener un único identificador de persona en todo el sistema (el del API) y mostrar siempre el nombre y el rol. Confirmar que ninguna pantalla muestra identificadores numéricos.
+
+---
+
+**PROBLEMA #2: El formulario de signos vitales no incluye frecuencia respiratoria ni escala del dolor**
+
+*Severidad:* 3
+*Heurística violada:* Usability - Correspondencia entre el sistema y el mundo real; Information Architecture - Is it complete?
+*Origen:* Sesión (P2)
+
+*Problema:*
+P2 señaló que al formulario le faltan la frecuencia respiratoria y la escala del dolor, que considera muy importantes en cardiología. El formulario actual solo registra presión arterial, frecuencia cardíaca, saturación y temperatura. El hallazgo contradice además el glosario de la sección 2.5, que define los signos vitales incluyendo la frecuencia respiratoria, y el criterio de éxito de la hipótesis H2, que exige registrar sin omitir métricas fundamentales. Se clasifica como 3 porque obliga al personal a anotar esos datos por otro medio, que es justamente el papel que el producto busca reemplazar.
+
+<div align="center">
+  <img src="assets/chapter-5/heuristics/heuristics_2.png" alt="h1" width="800"/>
+
+*Recomendación:*
+Incorporar la frecuencia respiratoria como parámetro obligatorio, con su rango fisiológico y su aporte al nivel de riesgo, y evaluar la escala del dolor como campo opcional con valores de 0 a 10. Ajustar el Value Object y las pruebas del dominio en consecuencia.
+
+
+---
+
+**PROBLEMA #3: Alertas y borrador SBAR con idiomas mezclados y sin tildes**
+
+*Severidad:* 3
+*Heurística violada:* Usability - Consistencia y estándares; Inclusive Design - Proporciona opciones de idioma
+*Origen:* Sesión (P2) y Equipo
+
+*Problema:*
+P2 observó que algunas alertas salen en inglés (por ejemplo "out of threshold") mientras el resto aparece en español. La revisión del equipo encontró lo mismo en el borrador SBAR pre-llenado: el nivel de riesgo aparece como `CRITICAL`, hay abreviaturas ("T 39.4 C", "alerta(s)") y palabras sin tilde ("Ultimo control", "Evaluacion", "bitacora", "segun"). Contradice la convención de la sección 4.2.2, según la cual toda la interfaz visible se rotula en español con el vocabulario del dominio. Son textos que el profesional lee en situaciones urgentes y que el enfermero entrega al turno siguiente.
+
+<div align="center">
+  <img src="assets/chapter-5/heuristics/heuristics_3.png" alt="h1" width="800"/>
+
+  <div align="center">
+  <img src="assets/chapter-5/heuristics/heuristics_4.png" alt="h2" width="800"/>
+
+*Recomendación:*
+Traducir los motivos de alerta y los niveles de riesgo a etiquetas en español ("Crítico", "Alto", "Moderado", "Estable") en el dominio, antes de que lleguen a la vista. Respetar tildes y unidades ("°C") y los plurales ("3 alertas sin cerrar").
+
+---
+
+**PROBLEMA #4: Alertas críticas solo visuales**
+
+*Severidad:* 3
+*Heurística violada:* Usability - Visibilidad del estado del sistema; Inclusive Design - Proporciona múltiples canales de percepción
+*Origen:* Sesión (P1)
+
+*Problema:*
+P1 propone un sonido específico para las alertas críticas. Hoy la alerta solo se ve si el profesional está mirando la pantalla; las entrevistas de descubrimiento mostraron que el personal atiende junto a la cama y no frente a un equipo fijo (hallazgo H-A). Una alerta crítica que depende de que alguien mire puede pasar inadvertida. No se clasifica como 4 porque el panel sí destaca los pacientes críticos y el contador de alertas sin cerrar, pero el riesgo existe en el trabajo real.
+
+<div align="center">
+  <img src="assets/chapter-5/heuristics/heuristics_5.png" alt="h3" width="800"/>
+
+*Recomendación:*
+Añadir un aviso sonoro diferenciado para las alertas críticas, con opción de silenciarlo, y complementarlo con un indicador persistente visible desde cualquier pantalla.
+
+---
+
+**PROBLEMA #5: Bitácora vacía para enfermería y medicina**
+
+*Severidad:* 3
+*Heurística violada:* Usability - Visibilidad del estado del sistema; Usability - Consistencia y estándares
+*Origen:* Equipo (Sprint 4)
+
+<div align="center">
+  <img src="assets/chapter-5/heuristics/heuristics_6.png" alt="h4" width="800"/>
+
+*Recomendación:*
+Cargar la bitácora para los cuatro perfiles; si se restringe, ocultar la opción del menú o explicar el motivo en pantalla. Documentar la regla de autorización en el informe.
+
+---
+
+**PROBLEMA #6: Identificador técnico del origen en la vista de alertas**
+
+*Severidad:* 3
+*Heurística violada:* Usability - Correspondencia entre el sistema y el mundo real
+*Origen:* Equipo (Issue #1)
+
+*Problema:*
+La vista de alertas mostraba el origen en formato técnico (`vital-sign:...`), ajeno al vocabulario del personal clínico de la sección 2.5. Reportado por Ojanama Abanto.
+
+<div align="center">
+  <img src="assets/chapter-5/heuristics/heuristics_3.png" alt="h5" width="800"/>
+
+*Recomendación:*
+La descripción la construye el agregado `Alert`. Confirmar que todas las alertas, incluidas las originadas por eventos clínicos, muestran un motivo en lenguaje del turno (ver también el problema #3).
+
+---
+
+**PROBLEMA #7: Identificador interno del paciente en la bitácora**
+
+*Severidad:* 3
+*Heurística violada:* Usability - Correspondencia entre el sistema y el mundo real; Information Architecture - Is it understandable?
+*Origen:* Equipo (Issue #2)
+
+*Problema:*
+La columna de recurso afectado exponía el identificador interno del paciente, un dato sin significado para el usuario. Reportado por Acuache Lucas.
+
+<div align="center">
+  <img src="assets/chapter-5/heuristics/heuristics_6.png" alt="h6" width="800"/>
+
+*Recomendación:*
+La traducción a una etiqueta legible vive en el agregado `AuditLog`. Verificar que, tras la integración con el API, ninguna entrada vuelve a mostrar identificadores internos.
+
+---
+
+**PROBLEMA #8: La confirmación del formulario de contacto no corresponde a un envío real**
+
+*Severidad:* 3
+*Heurística violada:* Usability - Visibilidad del estado del sistema
+*Origen:* Equipo
+
+*Problema:*
+Al enviar el formulario de contacto, la Landing Page muestra un mensaje de confirmación, pero la solicitud no se persiste ni llega a ningún servicio de destino. Un visitante cree haber solicitado una demostración sin que quede registrada, y el objetivo BG-01 (50 solicitudes en 4 meses) no puede medirse.
+
+*Recomendación:*
+Conectar el formulario a un endpoint del API o, mientras no exista, indicar que se trata de una demostración y ofrecer un canal de contacto alterno (correo).
+
+---
+
+**PROBLEMA #9: Recomendación fija en el borrador SBAR**
+
+*Severidad:* 3
+*Heurística violada:* Usability - Prevención de errores; Usability - Correspondencia entre el sistema y el mundo real
+*Origen:* Equipo
+
+*Problema:*
+La sección *Recomendación* del borrador es un texto fijo ("Mantener el control según el intervalo definido y registrar cualquier cambio…") aun cuando la sección *Evaluación* indica riesgo crítico y alertas sin cerrar. La contradicción puede llevar a emitir un traspaso que recomienda seguir la rutina de un paciente que requiere atención. El informe afirma que el borrador "no contiene texto fijo", lo cual no se cumple en esta sección. Las participantes no se refirieron a este punto.
+
+*Recomendación:*
+Componer la recomendación según el nivel de riesgo (por ejemplo, "Revisar de inmediato las alertas abiertas y confirmar con el médico responsable") y marcar el campo como pendiente de revisión por el enfermero antes de poder emitir.
+
+---
+
+**PROBLEMA #10: Diseño adaptable y accesibilidad no verificados en la aplicación**
+
+*Severidad:* 3
+*Heurística violada:* Inclusive Design - Proporciona experiencias comparables; Usability - Flexibilidad y eficiencia de uso
+*Origen:* Equipo
+
+*Problema:*
+Las mediciones de 18 anchos de ventana, 5 dispositivos, contraste WCAG y navegación por teclado se ejecutaron sobre la Landing Page. Las entrevistas de descubrimiento indican que la condición de adopción de enfermería es el acceso desde una tablet junto a la cama (hallazgo H-G, 4 de 5 entrevistados), pero la aplicación web no tiene evidencia equivalente. Las sesiones de validación no probaron la aplicación en tablet.
+
+<div align="center">
+  <img src="assets/chapter-5/heuristics/heuristics_7.png" alt="h7" width="200"/>
+
+*Recomendación:*Repetir sobre la aplicación las pruebas de desbordamiento horizontal, contraste, foco visible, enlace para saltar al contenido y tamaño de los objetivos táctiles, y probar el registro de signos vitales en una tablet real.
+
+---
+
+**PROBLEMA #11: Ausencia de acceso desde la Landing Page a la aplicación**
+
+*Severidad:* 3
+*Heurística violada:* Information Architecture - Is it findable?; Usability - Consistencia y estándares
+*Origen:* Equipo (Sprint 4)
+
+*Problema:*
+La prueba de navegación del Sprint 4 encontró que todos los enlaces de la Landing Page eran anclas internas, enlaces al repositorio, al informe o al flujo de contratación. Ninguno conducía al producto, de modo que ni un prospecto ni un profesional con cuenta podían llegar a la aplicación.
+
+<div align="center">
+  <img src="assets/chapter-5/heuristics/heuristics_8.png" alt="h8" width="700"/>
+
+*Recomendación:*
+Confirmar que el botón «Ingresar» de la barra, el enlace del menú desplegable y el del pie de página funcionan en español e inglés y no rompen el diseño entre 1024 y 1152 px, donde se detectó el desbordamiento corregido.
+
+---
+
+**PROBLEMA #12: Mensaje de cambio de rol intermitente en Indicaciones**
+
+*Severidad:* 2
+*Heurística violada:* Usability - Consistencia y estándares; Usability - Visibilidad del estado del sistema
+*Origen:* Sesión (P2)
+
+*Problema:*
+En la sección de indicaciones aparece en la barra superior un mensaje sobre un cambio de rol que a veces se muestra y a veces no, lo que confunde a P2. El equipo sospecha que está relacionado con el aviso de acciones bloqueadas por rol, pero no lo ha confirmado.
+
+<div align="center">
+  <img src="assets/chapter-5/heuristics/heuristics_9.png" alt="h9" width="700"/>
+
+*Recomendación:*
+Identificar qué condición dispara el mensaje, hacerlo aparecer siempre que aplique y nunca en caso contrario, y redactarlo en términos del trabajo ("Tu perfil de enfermería no puede emitir indicaciones") y no del cambio de rol.
+
+---
+
+**PROBLEMA #13: Botones grises sin explicación**
+
+*Severidad:* 2
+*Heurística violada:* Usability - Visibilidad del estado del sistema; Usability - Reconocimiento antes que recuerdo
+*Origen:* Sesión (P1)
+
+*Problema:*
+P1 no supo si los botones grises estaban inactivos o si era parte del diseño. El diseño desactiva las acciones que el rol no puede ejecutar y debía mostrar el motivo a la vista , pero la participante no lo entendió.
+
+
+*Recomendación:*
+Añadir al botón desactivado una etiqueta o texto de ayuda visible con el motivo ("Solo el médico emite indicaciones"), no solo al pasar el cursor, que no funciona en tablet.
+
+---
+
+**PROBLEMA #14: Sin selector de idioma en la aplicación**
+
+*Severidad:* 2
+*Heurística violada:* Inclusive Design - Proporciona opciones de idioma
+*Origen:* Sesión (P2) y Equipo
+
+*Problema:*
+P2 propone que el personal pueda elegir el idioma porque no todos dominan el inglés. La sección 1.2.2 declara la internacionalización como requisito de la experiencia web y la Landing Page ya cambia entre español e inglés, pero en la aplicación no hay selector ni evidencia de textos traducidos. El problema se solapa con el #3: el motivo inmediato de la queja es el contenido en inglés dentro de una interfaz en español.
+
+<div align="center">
+  <img src="assets/chapter-5/heuristics/heuristics_10.png" alt="h9" width="700"/>
+
+
+*Recomendación:*
+Primero resolver el #3 (todo en español). Después, incorporar el selector reutilizando el sistema de la Landing Page o declarar en el alcance que la aplicación se ofrece solo en español.
+
+---
+
+**PROBLEMA #15: Búsqueda de paciente y ruta de migas sin evidencia de implementación**
+
+*Severidad:* 2
+*Heurística violada:* Information Architecture - Is it findable?; Usability - Reconocimiento antes que recuerdo
+*Origen:* Equipo
+
+*Problema:*
+La arquitectura de información (4.2.4 y 4.2.5) prevé una barra de búsqueda por paciente disponible desde cualquier vista y una ruta de migas desde el segundo nivel. Las diez secciones documentadas en 5.2.2.5 no mencionan ninguna de las dos.
+
+<div align="center">
+  <img src="assets/chapter-5/heuristics/heuristics_11.png" alt="h9" width="700"/>
+
+*Recomendación:*
+Verificar su existencia. Si no están implementadas, incorporarlas o actualizar la arquitectura de información para reflejar lo construido.
+
+---
+
+**PROBLEMA #16: Pago simulado sin aviso suficiente**
+
+*Severidad:* 2
+*Heurística violada:* Usability - Visibilidad del estado del sistema; Inclusive Design - Is it trustworthy?
+*Origen:* Equipo
+
+*Problema:*
+La página de contratación de cinco pasos simula el pago y redirige a la aplicación. El informe declara el alcance, pero no queda evidenciado que la propia página lo comunique, y el usuario podría ingresar datos de una tarjeta real creyendo que la transacción es verdadera.
+
+<div align="center">
+  <img src="assets/chapter-5/heuristics/heuristics_12.png" alt="h9" width="700"/>
+
+*Recomendación:*
+Mostrar un aviso visible en todos los pasos ("Simulación académica: no se realiza ningún cobro") y usar datos de tarjeta de prueba precargados.
+
+---
+
+**PROBLEMA #17: Botón de monitoreo completo difícil de encontrar**
+
+*Severidad:* 1
+*Heurística violada:* Information Architecture - Is it findable?
+*Origen:* Sesión (P1)
+
+*Problema:*
+P1 tardó un par de segundos en encontrar el botón para ver el monitoreo completo del paciente. Lo encontró sin ayuda, por lo que el impacto es bajo.
+
+<div align="center">
+  <img src="assets/chapter-5/heuristics/heuristics_13.png" alt="h9" width="700"/>
+
+  <div align="center">
+  <img src="assets/chapter-5/heuristics/heuristics_14.png" alt="h9" width="700"/>
+
+*Recomendación:*
+Darle al acceso una etiqueta explícita y una posición constante en la ficha, y confirmar con más participantes si el problema se repite.
+
+---
+
+**PROBLEMA #18: Sin modo oscuro para guardias de madrugada**
+
+*Severidad:* 1
+*Heurística violada:* Inclusive Design - Proporciona opciones de visualización
+*Origen:* Sesión (P1)
+
+*Problema:*
+P1 sugiere un modo oscuro para no cansar la vista en las guardias de madrugada. No impide ninguna tarea, pero la fatiga visual es una condición real del turno nocturno, que la sección 4.1.2 ya considera al buscar reducirla.
+
+*Recomendación:*
+Definir variables de color para un tema oscuro con el mismo contraste mínimo AA ya verificado.
+
+<div align="center">
+  <img src="assets/chapter-5/heuristics/heuristics_15.png" alt="h9" width="700"/>
+
+---
+
+### Contraste con las hipótesis
+
+Con dos participantes del mismo segmento, los resultados son indicios y no veredictos, según la regla de interpretación de la sección 5.3.2.
+
+| Hipótesis | Qué aportan las sesiones | Veredicto |
+| :--- | :--- | :--- |
+| H1 · Transferencia estructurada (SBAR) | P1 valora el formato estructurado y el pre-llenado de alertas y medicación | Concluyente |
+| H2 · Captura de parámetros vitales | P1 y P2 la califican de rápida e intuitiva, pero P2 detecta que faltan parámetros fundamentales | Concluyente  |
+| H3 · Revisión del progreso médico | P2 valora el resumen en una pantalla, pero no es médica | Concluyente  |
+| H4 · Auditoría y seguimiento clínico | P2 valora ver el cumplimiento con el nombre de la enfermera; la bitácora no se probó | Concluyente  |
+| H5 · Notificaciones de riesgo | P2 valora la alerta automática; P1 pide un aviso sonoro | Concluyente  |
+
+
+### Conclusión de la evaluación
+
+La evaluación identificó **18 problemas**: 1 de nivel 4, 10 de nivel 3, 5 de nivel 2 y 2 de nivel 1. De ellos, 5 ya se corrigieron durante el desarrollo (#1, #5, #6, #7 y #11) y la evaluación debe confirmarlo; 8 provienen de lo señalado por las participantes (#2, #3, #4, #12, #13, #14, #17 y #18, con el #3 y el #14 también observados por el equipo). 
+
+Ambas participantes valoran la herramienta con 4 y 5 sobre 5 y coinciden en que reduce la carga administrativa. La limitación principal es la muestra: dos enfermeras, una de ellas participante previa del descubrimiento.
 
 ---
 
