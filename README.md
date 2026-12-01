@@ -5841,13 +5841,12 @@ El video recorre el producto construido hasta esta entrega: la Landing Page y la
 
 | Campo | Detalle |
 |---|---|
-| Enlace | [Video About The Product](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202314898_upc_edu_pe/IQC4QX9cMwQ5T7GjtVecWlAlAcw3TmZmnwF97Ql2B5SfrsA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=QHbDDG) |
-| Duración | *Por registrar.* |
-| Fecha de grabación | *Por registrar.* |
-| Integrantes que participan | *Por registrar.* |
-| Recorrido demostrado | *Por registrar:* indicar qué pantallas y qué operaciones del API se muestran, y en qué orden. |
+| Enlace | [Video About The Product](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202314898_upc_edu_pe/IQBf6wtqMf3-RK165Q-m-4SgAXXXYCVnsGTh8G7EEZlAybY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=4iY9Sj) |
+| Duración | 40 segundos |
+| Fecha de grabación | 29/11/2026 |
+| Integrantes que participan | Participación total del equipo para ideas |
+| Recorrido demostrado | Se muestra un recorrido total por el producto mencionando algunas puntos principales y una evidencia, asi tambien como el nobmre del proyecto y nuestro enfoque. |
 
-> **Estado de este apartado.** El video está grabado y publicado en el enlace indicado. Los campos marcados como *por registrar* corresponden a la ficha de verificación y aún no se han completado; mientras lo estén, este apartado no acredita por sí solo el contenido exigido por la rúbrica.
 
 ---
 
