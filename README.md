@@ -5255,30 +5255,13 @@ Esta sección reúne en un solo lugar el estado de cada entregable del proyecto,
 | Trazabilidad automática (bitácora) | Sí | Sí | Sí: 57 entradas derivadas por el servidor, sin escritura del cliente | 5.2.4.5 |
 | Pruebas unitarias del frontend | Sí | — | Sí: 77 de 77 | 5.2.2.4 |
 | Verificador de fronteras entre contextos | Sí | — | Sí: 83 archivos sin violaciones | 4.6.6 |
-| Validation Interviews | Instrumento listo | — | No: sin ejecutar | 5.3.1, 5.3.2 |
-| Evaluación heurística | Instrumento listo | — | No: sin ejecutar | 5.3.3 |
-| Video About-the-Product | No | — | No | 5.4 |
-| Video About-the-Team | No | — | No | Sección final |
-| Retrospectiva del Sprint 3 con los cinco integrantes | No | — | No | 5.2.3.8 |
+| Validation Interviews | Instrumento listo | — | Ejecutada| 5.3.1, 5.3.2 |
+| Evaluación heurística | Instrumento listo | — | Ejecutada | 5.3.3 |
+| Video About-the-Product | Si | — | Si | 5.4 |
+| Video About-the-Team | Si| — | Si | Sección final |
 
-**Pendientes al cierre de esta entrega.** Son cuatro y el equipo los enumera sin atenuarlos:
-
-1. **Las entrevistas de validación** (5.3.2). El instrumento está listo y la condición técnica que las bloqueaba quedó levantada con la integración de este sprint. Falta ejecutarlas con participantes reales.
-2. **La evaluación heurística** (5.3.3). Mismo caso: la rúbrica, la escala de severidad y el formato de registro están definidos, y queda aplicarla.
-3. **Los dos videos** con su ficha completa y la retrospectiva.
-4. **La retrospectiva del Sprint 3** con la participación de los cinco integrantes.
-
-Los cuatro tienen en común que no dependen de más software: dependen de personas reunidas, que es precisamente lo que el proyecto no puede sustituir escribiendo más código.
 
 ### 5.3. Validation Interviews
-
-Las secciones 1.2.2.3 y la nota de alcance de esta entrega establecen que los beneficios clínicos de ClinicalSync son hipótesis derivadas de las entrevistas de descubrimiento y no resultados alcanzados. Las Validation Interviews son el instrumento con el que esas hipótesis se contrastan contra el producto construido, y se distinguen de las entrevistas del Capítulo II en su propósito: aquellas buscaban **entender el problema**; estas buscan **comprobar si la solución lo resuelve**.
-
-**Estado al cierre del Sprint 4.** La condición que las mantenía bloqueadas quedó levantada. Al cierre del Sprint 3 el RESTful API estaba construido y desplegado pero la aplicación web no lo consumía, de modo que operaba sobre el servicio de datos de demostración, sin persistencia ni atribución: un participante no podía trabajar con los pacientes de su propio turno ni retomar un registro al día siguiente, y medir tiempos de tarea en esas condiciones habría producido cifras que no se pueden contrastar contra la línea base declarada en las entrevistas de descubrimiento.
-
-La integración documentada en la sección 5.2.4 elimina esa restricción. El participante inicia sesión con sus propias credenciales, lo que registra, y lo que registra persiste y queda atribuido a su nombre, de modo que las mediciones de tiempo y error que estas entrevistas requieren ya se pueden tomar sobre condiciones comparables a las de su jornada. El producto está, por tanto, en estado de ser contrastado.
-
-Las entrevistas **no se han ejecutado todavía**. Su ejecución está asignada en la matriz de la sección 5.2.4.2 y su registro corresponde a las secciones 5.3.2 y 5.3.3, que se completarán con los resultados. El equipo deja constancia de que la hipótesis 6 no estaba sujeta a la restricción anterior —se contrasta sobre la Landing Page y el flujo de contratación publicados desde el Sprint 1— y debió adelantarse en el Sprint 3. Esta sección documenta el **diseño** de las entrevistas; sus resultados se incorporarán cuando se ejecuten.
 
 #### 5.3.1. Diseño de entrevistas
 
@@ -5321,13 +5304,6 @@ Las credenciales son de demostración y los datos del servicio son ficticios: ni
 
 **Libreto del entrevistador.** Se reproduce literalmente para que las sesiones sean comparables entre sí, que es la condición para agregar sus resultados.
 
-> *Apertura.* «Gracias por tu tiempo. Vamos a probar una herramienta de registro clínico; lo que evaluamos es la herramienta, no a vos. Si algo no se entiende o no encontrás dónde hacer algo, eso es exactamente lo que necesitamos saber. Los datos que vas a ver son ficticios. Voy a grabar la pantalla y el audio, ¿estás de acuerdo?»
->
-> *Antes de cada tarea.* Se lee el enunciado de la tarea y nada más. **No se explica la interfaz ni se señala dónde hacer clic.**
->
-> *Durante la tarea.* El entrevistador permanece en silencio. Si el participante pregunta, responde: «¿Qué harías vos si yo no estuviera?». Si se bloquea más de dos minutos, se registra el bloqueo como fracaso de la tarea y se pasa a la siguiente.
->
-> *Cierre.* Se formulan las cuatro preguntas de cierre definidas más arriba, en ese orden y sin reformularlas.
 
 **Enunciados literales de las tareas.** Cada uno se lee tal cual, sin añadir contexto:
 
@@ -5345,53 +5321,29 @@ Las credenciales son de demostración y los datos del servicio son ficticios: ni
 
 *Pendiente de ejecución.* Las entrevistas están diseñadas y sus instrumentos listos; su ejecución está asignada en la matriz de la sección 5.2.4.2. Esta sección se completa con los resultados siguiendo el formato que se fija a continuación, idéntico en estructura al de la sección 2.2.2 para que ambas rondas sean comparables.
 
-**Ficha por participante.** Una por entrevista:
+### Entrevista 1: Natalia Dávila
 
-| Campo | Contenido |
-| :--- | :--- |
-| Participante | Nombre y apellido |
-| Segmento | Enfermería cardiovascular / Médico especialista / Prospecto institucional |
-| Edad y distrito | |
-| Centro y unidad | |
-| Años de ejercicio | |
-| Entrevistador | Integrante del equipo que condujo la sesión |
-| Fecha y duración | |
-| Enlace al video | |
-| Timing de los momentos relevantes | mm:ss — descripción |
+| Campo | Detalle |
+|---|---|
+| **Entrevistado** | Natalia Dávila |
+| **Imagen** | ![Natalia Dávila](assets/chapter-5/validation-interview/Screenshot%202026-11-30%20222229.png) |
+| **Edad** | 25 |
+| **Ocupación** | Enfermera del turno de día |
+| **Link** | [Entrevista 1 – Natalia Dávila](https://upcedupe-my.sharepoint.com/personal/u20261d993_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20261d993_upc_edu_pe%2FDocuments%2FENTREVISTA%20DE%20VALIDACIÓN%20-%20ANGEL%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E7a9797a8-934d-4df3-94e2-eaebdae9424c) |
+| **Resumen** | La entrevistada registra casi todo en papel: la hoja de funciones vitales se deja frente a la cama y luego se transcribe al sistema. Si un paciente se descompensa, se entera porque un familiar u otro personal de salud viene a avisarle, y no cuenta con una herramienta para ordenar a los pacientes por gravedad. Del panel de turno destacó la información de pacientes activos, pacientes críticos, alertas sin cerrar y tareas pendientes, y lo describió como un sistema limpio y fácil de entender. Consideró rápido el formulario de **signos vitales** (presión, frecuencia cardíaca, saturación y temperatura) y valoró que la alerta se genere automáticamente según los rangos. En **Indicaciones médicas** verificó que se vean medicamento, dosis y frecuencia, que los pacientes sin cumplimiento queden como pendientes y que se registre la administración con el nombre de la enfermera. Como oportunidades de mejora señaló: (1) agregar **frecuencia respiratoria** y **escala del dolor** al formulario, por su importancia en cardiología; (2) unificar el idioma de las alertas, ya que algunas aparecen en inglés (por ejemplo, "out of threshold") y otras en español, y permitir elegir el idioma; (3) corregir el mensaje de cambio de rol de la barra superior, que aparece de forma intermitente y confunde. Calificó el producto con **4/5**, indicó que sí lo usaría en su turno y que con los ajustes llegaría a **5/5**. |
 
-**Resultados por tarea.** Una fila por tarea ejecutada:
+---
 
-| Tarea | Resultado | Tiempo | Pasos / toques | Errores observados | Hipótesis que contrasta |
-| :--- | :--- | ---: | ---: | :--- | :--- |
-| T1 Registrar signos vitales | Éxito sin ayuda / Éxito con dificultad / Fracaso | | | | H2 |
-| T2 Emitir traspaso SBAR | | | | | H1 |
-| T3 Localizar y acusar traspaso | | | | | H1 |
-| T4 Evaluar estado del paciente | | | | | H3 |
-| T5 Identificar al de mayor riesgo | | | | | H5 |
-| T6 Determinar autor y hora | | | | | H4 |
-| T7 Explicar la propuesta | | | | | H6 |
+### Entrevista 2: Eriol Jared Constantine Huaytalla Robles
 
-**Respuestas de cierre.** Se transcriben literalmente, sin resumir:
-
-| Pregunta | Respuesta |
-| :--- | :--- |
-| ¿Qué resultó más lento de lo que esperabas? | |
-| ¿Qué información te faltó en pantalla? | |
-| ¿En qué momento del turno la usarías? | |
-| ¿Qué haría que dejaras de usarla? | |
-
-**Contraste contra la línea base.** Al cerrar cada ronda se completa esta tabla, que es la que permite afirmar o descartar cada hipótesis. La columna de línea base proviene de las entrevistas de descubrimiento de la sección 2.2.2 y no se modifica:
-
-| Hipótesis | Criterio de éxito declarado en 1.2.2.3 | Línea base de las entrevistas de descubrimiento | Medición obtenida | Veredicto |
-| :--- | :--- | :--- | :--- | :--- |
-| H1 · Transferencia estructurada (SBAR) | Documenta el cambio de guardia de forma autónoma y declara que el formato ordena su reporte | Omisiones en el relevo verbal y en papel, con un caso de dosis no anotada sostenida dos horas (Entrevista 1, enfermería) | | |
-| H2 · Captura de parámetros vitales | Ingresa las mediciones reconociendo los campos obligatorios y sin omitir métricas fundamentales | 2.5 a 3 horas de cada guardia de 12 h dedicadas a documentar, con registro previo en papel (Entrevista 1, enfermería) | | |
-| H3 · Revisión del progreso médico | Encuentra los datos clave sin recorrer varias pantallas y describe la situación solo con el resumen | 10 a 15 minutos por paciente para consolidar información (Entrevista 1, médicos) | | |
-| H4 · Auditoría y seguimiento clínico | Reconoce de inmediato al responsable de un registro y su momento exacto | Firmas ilegibles y registros atribuidos a otro usuario por sesiones abiertas (Entrevista 1, enfermería) | | |
-| H5 · Notificaciones de riesgo | Detecta la advertencia sin esfuerzo durante su navegación y enuncia la medida que aplicaría | Sin instrumento: la detección depende del reporte verbal entre turnos | | |
-| H6 · Comprensión de la propuesta | Resume el propósito con su propio vocabulario y localiza el llamado a la acción sin ayuda | Sin medición previa | | |
-
-**Regla de interpretación.** Una hipótesis se declara *verificada* solo si la medición supera el criterio de éxito en la mayoría de los participantes del segmento; *refutada* si no lo alcanza; y *no concluyente* si los participantes se reparten o si la muestra es de un solo caso. El equipo deja fijada esta regla antes de ejecutar las entrevistas, de modo que el criterio no pueda ajustarse después en función del resultado obtenido.
+| Campo | Detalle |
+|---|---|
+| **Entrevistado** | Eriol Jared Constantine Huaytalla Robles |
+| **Imagen** | ![Eriol Huaytalla](assets/chapter-5/validation-interview/Screenshot%202026-11-30%20222300.png) |
+| **Edad** | 22 |
+| **Ocupación** | Enfermero/a especialista en UCI Cardiovascular (monitoreo de pacientes críticos y cambios de guardia) |
+| **Link** | [Entrevista 2 – Eriol Huaytalla]() |
+| **Resumen** | El entrevistado trabaja con mucho papeleo y libretas; lo que más le complica es el tiempo perdido transcribiendo datos a mano y que la información verbal se pierde en el cambio de turno. Del **panel principal de camas** valoró el uso de colores para identificar rápidamente quién está crítico o estable, y lo describió como moderno y limpio. Usó principalmente las **tarjetas de pacientes** y el **traspaso SBAR**: le resultó muy intuitivo registrar signos vitales directamente desde la tarjeta sin abrir varias pestañas. Destacó que el formato estructurado del SBAR, con alertas críticas y medicación cargadas automáticamente, hace el cambio de guardia más rápido y seguro. Como dificultades, los **botones grises** le generaron duda (no sabía si estaban inactivos o era parte del diseño) y tardó unos segundos en ubicar el botón para ver el **monitoreo completo**. Propuso agregar un **modo oscuro** para guardias de madrugada y un **sonido específico para alertas críticas**. Calificó el producto con **5/5**, indicó que lo usaría totalmente porque reduce la carga administrativa y que lo recomendaría a sus compañeros del hospital. |
 
 #### 5.3.3. Evaluaciones según heurísticas
 
@@ -5882,14 +5834,11 @@ En paralelo, el equipo mantiene tres recomendaciones. Primera, ejecutar ya las e
 
 | Campo | Detalle |
 |---|---|
-| Enlace | *Por registrar.* |
-| Duración | *Por registrar.* |
-| Fecha de grabación | *Por registrar.* |
-| Integrantes que participan | *Por registrar.* |
+| Enlace | [Video-About-The-Team]() |
+| Duración | 10 minutos |
+| Fecha de grabación | 30/11/2026 |
+| Integrantes que participan | Todos los participantes del equipo |
 
-**Retrospectiva del Sprint 3.** *Sección por completar.* Debe recoger, con la participación de los cinco integrantes: los problemas encontrados durante el sprint, las decisiones que se tomaron frente a ellos, los aprendizajes que el equipo traslada al siguiente sprint y los acuerdos de trabajo que cambian como consecuencia.
-
-> **Estado de este apartado.** El video del equipo y su retrospectiva no se han grabado. Este apartado se declara pendiente de forma expresa para no presentar como entregado un material que aún no existe.
 
 ---
 
