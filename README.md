@@ -1,30 +1,57 @@
 <div align="center">
   <img src="logo_upc.png" alt="Logo UPC" width="300">
   <br>
-  <h3>Universidad Peruana de Ciencias Aplicadas</h3>
-  <h4>Facultad de Ingeniería</h4>
-  <h4>Carrera de Ingeniería de Software</h4>
+  <p>Universidad Peruana de Ciencias Aplicadas</p>
+  <p>Carrera de Ingeniería de Software</p>
   <br>
-  <h4>Ciclo 2026-20</h4>
+  <h4>1ASI0729</h4>
+  <h4>Desarrollo de Aplicaciones Open Source</h4>
+  <p>NRC</p>
+  <h4>7747</h4>
   <br>
-  <h4>1ASI0729 - Desarrollo de Aplicaciones Open Source</h4>
-  <h4>NRC: 7747</h4>
-  <h4>Profesor: Ivan Robles Fernández</h4>
+  <h3>Informe del Trabajo Final</h3>
   <br>
-  <h2>Informe de Trabajo Final</h2>
+  <p>Docente</p>
+  <h4>Ivan Robles Fernández</h4>
+  <p>Equipo</p>
+  <h4>Digital Clinical System</h4>
+  <p>Proyecto</p>
+  <h4>ClinicalSync</h4>
   <br>
-  <h3>Startup: Digital Clinical System</h3>
-  <h3>Producto: ClinicalSync</h3>
+  <h4>Integrantes</h4>
+    <br>
+  <table style="width: fit-content !important; margin: 0 auto !important; border: none !important; border-collapse: collapse !important;">
+    <thead>
+      <tr>
+        <th style="text-align: left; padding: 4px 16px; border: none !important;">Código</th>
+        <th style="text-align: left; padding: 4px 16px; border: none !important;">Apellidos y Nombres</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style="text-align: left; padding: 4px 16px; border: none !important;">U202417448</td>
+        <td style="text-align: left; padding: 4px 16px; border: none !important;">Huamán Cuba, Johan Giovani</td>
+      </tr>
+      <tr>
+        <td style="text-align: left; padding: 4px 16px; border: none !important;">U202212214</td>
+        <td style="text-align: left; padding: 4px 16px; border: none !important;">Sosa Soto, Oskar Rodrigo</td>
+      </tr>
+      <tr>
+        <td style="text-align: left; padding: 4px 16px; border: none !important;">U202314898</td>
+        <td style="text-align: left; padding: 4px 16px; border: none !important;">Acuache Lucas, Mathias Joaquin</td>
+      </tr>
+      <tr>
+        <td style="text-align: left; padding: 4px 16px; border: none !important;">U20261D993</td>
+        <td style="text-align: left; padding: 4px 16px; border: none !important;">Valdez Melo, Angel Andres</td>
+      </tr>
+      <tr>
+        <td style="text-align: left; padding: 4px 16px; border: none !important;">U20231F412</td>
+        <td style="text-align: left; padding: 4px 16px; border: none !important;">Ojanama Abanto, Johnny Alexander</td>
+      </tr>
+    </tbody>
+  </table>
   <br>
-  <h4>Integrantes:</h4>
-  <ul style="list-style-type: none; padding: 0;">
-    <li>U202417448 - Johan Giovani Huamán Cuba</li>
-    <li>u202212214 - Oskar Rodrigo Sosa Soto</li>
-    <li>u202314898 - Mathias Joaquin Acuache Lucas</li>
-    <li>u20261D993 - Angel Andres Valdez Melo</li>
-    <li>U20231F412 - Johnny Alexander Ojanama Abanto</li>
-  </ul>
-  <br>
+  <h4>Período 202620</h4>
   <h4>Setiembre, 2026</h4>
 </div>
 
@@ -36,8 +63,10 @@
 |---|---|---|---|
 | 1.0 | 2026-08-27 | Huamán Cuba, Johan Giovani | Versión inicial del documento. Se crea la estructura base del informe con el índice de los cinco capítulos. |
 | AV1 | 2026-09-17 | <ul><li>Huamán Cuba, Johan Giovani</li><li>Sosa Soto, Oskar Rodrigo</li><li>Acuache Lucas, Mathias Joaquin</li><li>Valdez Melo, Angel Andres</li><li>Ojanama Abanto, Johnny Alexander</li></ul> | Entrega AV1. Capítulo I: perfil de la startup, perfil de la solución, proceso Lean UX y segmentos objetivo. Capítulo II: análisis competitivo, entrevistas y su análisis, needfinding, Big Picture Event Storming y Ubiquitous Language. Capítulo III: User Stories, Impact Mapping y Product Backlog. Capítulo IV: style guidelines, arquitectura de información, diseño de la landing page y de la aplicación web, prototipado, arquitectura DDD, diseño orientado a objetos y diseño de base de datos. Capítulo V: configuración del entorno, gestión del código fuente, despliegue y evidencias del Sprint 1, con la Landing Page publicada en producción. |
-| TB1 | 2026-10-06 | <ul><li>Sosa Soto, Oskar Rodrigo</li><li>Huamán Cuba, Johan Giovani</li><li>Valdez Melo, Angel Andres</li><li>Acuache Lucas, Mathias Joaquin</li><li>Ojanama Abanto, Johnny Alexander</li></ul> | Entrega TB1. Se corrigen las quince observaciones de la revisión docente del AV1. Capítulo IV: se incorporan los Bounded Context Canvases (4.6.5) y los contratos de integración entre contextos (4.6.6). Capítulo V: se documenta el Sprint 2 completo (5.2.2.1 a 5.2.2.8) con la aplicación web construida y desplegada, las pruebas exploratorias y los Issues #1 y #2 con su corrección, el flujo de contratación de la Landing Page, y se añade el diseño de las Validation Interviews (5.3). Se actualizan los Insights de colaboración con los repositorios de producto, el Student Outcome y las conclusiones. Se incorporan la bibliografía y los anexos.
+| TB1 | 2026-10-06 | <ul><li>Sosa Soto, Oskar Rodrigo</li><li>Huamán Cuba, Johan Giovani</li><li>Valdez Melo, Angel Andres</li><li>Acuache Lucas, Mathias Joaquin</li><li>Ojanama Abanto, Johnny Alexander</li></ul> | Entrega TB1. Se corrigen las quince observaciones de la revisión docente del AV1. Capítulo IV: se incorporan los Bounded Context Canvases (4.6.5) y los contratos de integración entre contextos (4.6.6). Capítulo V: se documenta el Sprint 2 completo (5.2.2.1 a 5.2.2.8) con la aplicación web construida y desplegada, las pruebas exploratorias y los Issues #1 y #2 con su corrección, el flujo de contratación de la Landing Page, y se añade el diseño de las Validation Interviews (5.3). Se actualizan los Insights de colaboración con los repositorios de producto, el Student Outcome y las conclusiones. Se incorporan la bibliografía y los anexos. |
 | TB1.1 | 2026-10-07 | Sosa Soto, Oskar Rodrigo | Actualización posterior a la entrega TB1, previa a la exposición. Capítulo IV: se incorpora el Bounded Context Canvas de BC-08 Clinical Events, surgido durante la implementación, y se corrige el canvas de BC-07 para que refleje las invariantes efectivamente construidas. Capítulo V: se documenta la ampliación del alcance que completó las veinte historias del backlog web, el servicio de datos de demostración con sus ocho recursos (5.2.2.6), las diez capturas de la aplicación, las cifras de verificación vigentes y el efecto de la ampliación sobre la distribución del trabajo. Se actualizan el alcance de las afirmaciones, la sección 5.3 y las conclusiones. |
+| AV2 | 2026-11-16 | <ul><li>Acuache Lucas, Mathias Joaquin</li><li>Sosa Soto, Oskar Rodrigo</li></ul> | Entrega AV2. Capítulo V: se documenta el Sprint 3 completo (5.2.3.1 a 5.2.3.8), dedicado a la construcción del RESTful API en el repositorio `BackClinicalSync` con los ocho Bounded Contexts, su documentación OpenAPI y su despliegue en Railway con base de datos MySQL. Se incorporan las evidencias de ejecución, de documentación de servicios y de despliegue del sprint, y el panel de contribución del repositorio del backend. Se actualiza el Student Outcome con las acciones y conclusiones de los cinco integrantes correspondientes a esta entrega. |
+| TB2 | 2026-11-26 | Sosa Soto, Oskar Rodrigo | Entrega TB2. Capítulo V: se documenta el Sprint 4 completo (5.2.4.1 a 5.2.4.8), dedicado a la integración de la aplicación web con el RESTful API desplegado detrás de un inicio de sesión real, con la evidencia de ejecución verificada sobre el producto publicado. Se incorpora la sección 5.2.5 de trazabilidad de historias, ramas e integraciones, que atiende la observación de la revisión AV2 sobre la trazabilidad entre historia, rama y merge. Se corrigen las cifras de Story Points del Sprint 3 en la sección 5.2.3.1, que arrastraban las del Sprint 2, y se deja la nota de reconciliación correspondiente; se añade al Sprint Backlog 3 la historia TS-07 que estaba implementada pero no listada y se restituye el título de la TS-08, rotulada como «Alertas Críticas» en lugar de «Documentación del API con OpenAPI». Se actualiza la sección 5.3 al quedar levantada la condición que bloqueaba las Validation Interviews, y se completan los enlaces del Anexo C y del Anexo D con los artefactos desplegados.<br><br>Se añaden además las secciones 5.2.6, con la matriz que liga cada hallazgo de las revisiones docentes con su acción, evidencia y estado verificado, y 5.2.7, con el estado consolidado de los entregables y la lista de pendientes. La sección 5.2.4.5 incorpora dieciocho pruebas de contrato del API con sus códigos de respuesta y las pruebas de la Landing Page sobre dieciocho anchos y cinco dispositivos. Las secciones 5.3.1 a 5.3.3 pasan de enunciar que las entrevistas de validación están pendientes a dejar los instrumentos completos: protocolo, libreto, enunciados literales de las tareas, plantillas de registro y rúbrica heurística con su escala de severidad; se corrige también la numeración de hipótesis de la tabla de tareas, que intercambiaba H1 con H2 y H4 con H5 respecto de la sección 1.2.2.3. |
 
 ---
 
@@ -370,10 +399,32 @@ La observación H-14 de la revisión docente del AV1 señaló que la colaboraci�
     - [5.2.2.6. Services Documentation Evidence for Sprint Review](#5226-services-documentation-evidence-for-sprint-review)
     - [5.2.2.7. Software Deployment Evidence for Sprint Review](#5227-software-deployment-evidence-for-sprint-review)
     - [5.2.2.8. Team Collaboration Insights during Sprint](#5228-team-collaboration-insights-during-sprint)
+  - [5.2.3. Sprint 3](#523-sprint-3)
+    - [5.2.3.1. Sprint Planning 3](#5231-sprint-planning-3)
+    - [5.2.3.2. Aspect Leaders and Collaborators](#5232-aspect-leaders-and-collaborators)
+    - [5.2.3.3. Sprint Backlog 3](#5233-sprint-backlog-3)
+    - [5.2.3.4. Development Evidence for Sprint Review](#5234-development-evidence-for-sprint-review)
+    - [5.2.3.5. Execution Evidence for Sprint Review](#5235-execution-evidence-for-sprint-review)
+    - [5.2.3.6. Services Documentation Evidence for Sprint Review](#5236-services-documentation-evidence-for-sprint-review)
+    - [5.2.3.7. Software Deployment Evidence for Sprint Review](#5237-software-deployment-evidence-for-sprint-review)
+    - [5.2.3.8. Team Collaboration Insights during Sprint](#5238-team-collaboration-insights-during-sprint)
+  - [5.2.4. Sprint 4](#524-sprint-4)
+    - [5.2.4.1. Sprint Planning 4](#5241-sprint-planning-4)
+    - [5.2.4.2. Aspect Leaders and Collaborators](#5242-aspect-leaders-and-collaborators)
+    - [5.2.4.3. Sprint Backlog 4](#5243-sprint-backlog-4)
+    - [5.2.4.4. Development Evidence for Sprint Review](#5244-development-evidence-for-sprint-review)
+    - [5.2.4.5. Execution Evidence for Sprint Review](#5245-execution-evidence-for-sprint-review)
+    - [5.2.4.6. Services Documentation Evidence for Sprint Review](#5246-services-documentation-evidence-for-sprint-review)
+    - [5.2.4.7. Software Deployment Evidence for Sprint Review](#5247-software-deployment-evidence-for-sprint-review)
+    - [5.2.4.8. Team Collaboration Insights during Sprint](#5248-team-collaboration-insights-during-sprint)
+  - [5.2.5. Trazabilidad de historias, ramas e integraciones](#525-trazabilidad-de-historias-ramas-e-integraciones)
+  - [5.2.6. Atención de los hallazgos de las revisiones docentes](#526-atención-de-los-hallazgos-de-las-revisiones-docentes)
+  - [5.2.7. Estado consolidado de los entregables](#527-estado-consolidado-de-los-entregables)
   - [5.3. Validation Interviews](#53-validation-interviews)
     - [5.3.1. Diseño de entrevistas](#531-diseño-de-entrevistas)
     - [5.3.2. Registro de entrevistas](#532-registro-de-entrevistas)
     - [5.3.3. Evaluaciones según heurísticas](#533-evaluaciones-según-heurísticas)
+  - [5.4. Video About-the-Product](#54-video-about-the-product)
 - [Conclusiones](#conclusiones)
   - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
   - [Video About-the-Team](#video-about-the-team)
@@ -397,8 +448,8 @@ El curso contribuye al cumplimiento del Student Outcome ABET. En el siguiente cu
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 |---|---|---|
-| Comunica oralmente con efectividad a diferentes rangos de audiencia. | **Huamán Cuba, Johan Giovani**<br>AV1: Condujo la Entrevista 1 del segmento de médicos especialistas cardiovasculares (sección 2.2.2), formulando el guion ante un profesional externo al equipo y repreguntando sobre el flujo de evaluación del paciente.<br><br>TB1: Participó en el Sprint Planning 2 del 02-10-2026 (sección 5.2.2.1), donde el equipo acordó el reparto de historias por rama, y sostuvo la coordinación técnica sobre el alcance de las historias US-26 y US-27 que asumió.<br><br>**Sosa Soto, Oskar Rodrigo**<br>AV1: Condujo la Entrevista 1 del segmento de personal de enfermería cardiovascular (sección 2.2.2) y expuso en video el prototipo del Sprint 1 (sección 4.5), recorriendo la Landing Page publicada en producción y el prototipo de la aplicación web.<br><br>TB1: Condujo el Sprint Planning 2 del 02-10-2026 (sección 5.2.2.1), donde expuso ante el equipo las quince observaciones de la revisión docente del AV1, explicó por qué la concentración de autoría afectaba la calificación y negoció el reparto de historias y la fecha de corte de cada una.<br><br>**Acuache Lucas, Mathias Joaquin**<br>AV1: Condujo la Entrevista 2 del segmento de personal de enfermería cardiovascular (sección 2.2.2), adaptando el lenguaje del guion técnico al vocabulario asistencial del entrevistado.<br><br>TB1: Participó en el Sprint Planning 2 del 02-10-2026 (sección 5.2.2.1) y asumió la tarea de pruebas exploratorias, consultando el alcance de la revisión antes de ejecutarla.<br><br>**Valdez Melo, Angel Andres**<br>AV1: Condujo la Entrevista 3 del segmento de personal de enfermería cardiovascular (sección 2.2.2), indagando sobre el registro en papel durante la atención y el traspaso al cierre del turno.<br><br>TB1: Participó en el Sprint Planning 2 del 02-10-2026 (sección 5.2.2.1) y expuso al equipo la decisión de modelar la indicación médica con reemplazo e historial en lugar del ciclo de ejecución previsto, justificando el cambio frente a la invariante declarada en la sección 4.6.5.<br><br>**Ojanama Abanto, Johnny Alexander**<br>AV1: Condujo la Entrevista 2 del segmento de médicos especialistas cardiovasculares (sección 2.2.2), recogiendo la perspectiva del especialista sobre la consulta del estado del paciente.<br><br>TB1: Participó en el Sprint Planning 2 del 02-10-2026 (sección 5.2.2.1) y planteó al equipo la duda sobre el selector de rol de la aplicación, cuestionando que un enfermero pudiera emitir indicaciones médicas; la discusión derivó en el reporte del Issue #1. | El equipo concluye que exponer el dominio clínico ante profesionales de salud obligó a abandonar el vocabulario técnico de software y a hablar en los términos del turno asistencial. Las entrevistas, conducidas por los cinco integrantes, fueron la fuente directa de los hallazgos de la sección 2.2.3 y del Ubiquitous Language de la sección 2.5. El registro en video del prototipo mostró además que demostrar un producto funcionando comunica el alcance con más precisión que describirlo.<br><br>TB1: El equipo concluye que la comunicación oral en este sprint cambió de público: ya no se dirigió a usuarios externos sino al propio equipo. El Sprint Planning 2 obligó a exponer las quince observaciones de la revisión docente sin suavizarlas y a negociar un reparto verificable de historias por rama. Las preguntas que los integrantes sin experiencia en QA formularon sobre el alcance de las pruebas mostraron que una tarea solo queda asignada cuando quien la recibe puede explicarla con sus palabras. |
-| Comunica por escrito con efectividad a diferentes rangos de audiencia. | **Huamán Cuba, Johan Giovani**<br>AV1: Redactó el Big Picture Event Storming (sección 2.4), la arquitectura orientada al dominio (secciones 4.6.1 a 4.6.4), los diagramas de clases (4.7.1) y de base de datos (4.8.1), y la configuración del entorno de desarrollo y la gestión del código fuente (5.1.1 a 5.1.4).<br><br>TB1: Implementó las historias US-26 y US-27 en la rama `feature/us-26-vista-consolidada` del repositorio `FrontClinicalSync`, con seis commits que incluyen el modelo de lectura de la evolución del paciente, su filtro por rango de tiempo y las pruebas que lo verifican, además de la documentación de esa suite en el README del repositorio.<br><br>**Sosa Soto, Oskar Rodrigo**<br>AV1: Redactó el análisis de entrevistas (2.2.3), el Capítulo III completo (User Stories, Impact Mapping y Product Backlog), la arquitectura de información (4.2), el prototipado del Sprint 1 (4.5) y las evidencias de ejecución y despliegue del Capítulo V.<br><br>TB1: Documentó las ocho subsecciones del Sprint 2 (5.2.2.1 a 5.2.2.8), redactó los Bounded Context Canvases y los contratos de integración (4.6.5 y 4.6.6), la sección de Validation Interviews (5.3), la bibliografía y los anexos. Corrigió las quince observaciones de la revisión docente del AV1 e implementó la historia US-29, los criterios de aceptación del sprint y la guía de pruebas exploratorias dirigida a los integrantes sin experiencia en QA. Completó después las diez historias restantes del backlog web y documentó el contexto BC-08 que surgió al implementarlas, dejando registrado por escrito —en las secciones 5.2.2.3, 5.2.2.4 y 5.2.2.8— que ese trabajo se hizo en solitario, fuera del compromiso del sprint y saltándose la disciplina de ramas que el propio informe defiende.<br><br>**Acuache Lucas, Mathias Joaquin**<br>AV1: Redactó el perfil de la startup (1.1), los Lean UX Assumptions, Hypothesis Statements y Lean UX Canvas (1.2.2.2 a 1.2.2.4), y documentó los wireframes y mock-ups de la Landing Page.<br><br>TB1: Ejecutó pruebas exploratorias sobre la aplicación desplegada y reportó el Issue #2 del repositorio `FrontClinicalSync`, documentando los pasos para reproducir la exposición de identificadores internos en la bitácora de auditoría y proponiendo dos alternativas de corrección.<br><br>**Valdez Melo, Angel Andres**<br>AV1: Redactó los antecedentes y la problemática (1.2.1), los Lean UX Problem Statements y los segmentos objetivo (1.3), y el diseño UX/UI de la aplicación web (4.4.2 wireflow diagrams, 4.4.3 mock-ups y 4.4.4 user flow diagrams).<br><br>TB1: Implementó la historia US-22 en la rama `feature/us-22-indicaciones-medicas`, con el agregado `MedicalOrder` del contexto BC-07, sus invariantes y seis pruebas que las verifican. Amplió además el verificador automático de fronteras para someter su propio contexto a las reglas de dependencia declaradas en la sección 4.6.6.<br><br>**Ojanama Abanto, Johnny Alexander**<br>AV1: Redactó las style guidelines generales y web (4.1.1 y 4.1.2), las Epics 01 y 02 con sus User Stories y Technical Stories, los wireframes y mock-ups de la aplicación web, y las tablas de development evidence del Sprint 1 (5.2.1.4).<br><br>TB1: Ejecutó pruebas exploratorias sobre la aplicación desplegada y reportó el Issue #1 del repositorio `FrontClinicalSync`, describiendo con pasos reproducibles la aparición de un identificador técnico en la vista de alertas y distinguiendo ese defecto de los atajos de demostración declarados. | El equipo concluye que documentar en un repositorio compartido impone una disciplina que un documento aislado no exige: cada sección debe ser legible para los demás integrantes y trazable hasta el commit que la originó. Trabajar con una rama por capítulo y con Conventional Commits permitió avanzar en paralelo y, al integrar, detectar y corregir incoherencias entre lo redactado y lo efectivamente construido.<br><br>TB1: El equipo concluye que escribir para un lector técnico externo es distinto de escribir para el propio equipo. Documentar los Bounded Context Canvases y los contratos de integración obligó a fijar por escrito invariantes y reglas de dependencia que antes solo existían como acuerdo verbal, y el verificador automático de fronteras convirtió esa documentación en una condición que el repositorio comprueba. Los reportes de issues redactados por dos integrantes demostraron además que un defecto solo es accionable cuando el texto permite reproducirlo. |
+| Comunica oralmente con efectividad a diferentes rangos de audiencia. | **Huamán Cuba, Johan Giovani**<br>AV1: Condujo la Entrevista 1 del segmento de médicos especialistas cardiovasculares (sección 2.2.2), formulando el guion ante un profesional externo al equipo y repreguntando sobre el flujo de evaluación del paciente.<br><br>TB1: Participó en el Sprint Planning 2 del 02-10-2026 (sección 5.2.2.1), donde el equipo acordó el reparto de historias por rama, y sostuvo la coordinación técnica sobre el alcance de las historias US-26 y US-27 que asumió.<br><br>AV2: Participó en el Sprint Planning 3 del 01-11-2026 (sección 5.2.3.1) y asumió el liderazgo de dos aspectos de la matriz de la sección 5.2.3.2, las alertas críticas y el montaje y despliegue del backend, lo que lo obligó a explicar al equipo qué eventos de dominio consume su contexto de los demás y qué variables de entorno necesitaba cada integrante para levantar el servicio.<br><br>TB2: Participó en la realización del video About the Team y del video About the Product, presentando de forma oral al equipo y el producto ante una audiencia externa.<br><br>**Sosa Soto, Oskar Rodrigo**<br>AV1: Condujo la Entrevista 1 del segmento de personal de enfermería cardiovascular (sección 2.2.2) y expuso en video el prototipo del Sprint 1 (sección 4.5), recorriendo la Landing Page publicada en producción y el prototipo de la aplicación web.<br><br>TB1: Condujo el Sprint Planning 2 del 02-10-2026 (sección 5.2.2.1), donde expuso ante el equipo las quince observaciones de la revisión docente del AV1, explicó por qué la concentración de autoría afectaba la calificación y negoció el reparto de historias y la fecha de corte de cada una.<br><br>AV2: Preparó y condujo el Sprint Planning 3 del 01-11-2026 (sección 5.2.3.1), donde expuso el objetivo del sprint y acordó con el equipo la matriz de líderes de aspecto de la sección 5.2.3.2, de modo que cada integrante quedara como responsable nombrado de al menos un componente de la arquitectura. Sostuvo además la coordinación sobre el contrato de la fachada de identidad, de la que dependen los cinco contextos restantes.<br><br>TB2: Participó en la realización del video About the Team y del video About the Product, presentando de forma oral al equipo y el producto ante una audiencia externa.<br><br>**Acuache Lucas, Mathias Joaquin**<br>AV1: Condujo la Entrevista 2 del segmento de personal de enfermería cardiovascular (sección 2.2.2), adaptando el lenguaje del guion técnico al vocabulario asistencial del entrevistado.<br><br>TB1: Participó en el Sprint Planning 2 del 02-10-2026 (sección 5.2.2.1) y asumió la tarea de pruebas exploratorias, consultando el alcance de la revisión antes de ejecutarla.<br><br>AV2: Participó en el Sprint Planning 3 del 01-11-2026 (sección 5.2.3.1) y asumió el liderazgo compartido de los aspectos de pacientes e indicaciones médicas y de registros clínicos, lo que exigió acordar con Johnny Ojanama y con Angel Valdez el reparto de las historias TS-03 y TS-05, que cruzaban más de un contexto.<br><br>TB2: Participó en la realización del video About the Team y del video About the Product, presentando de forma oral al equipo y el producto ante una audiencia externa.<br><br>**Valdez Melo, Angel Andres**<br>AV1: Condujo la Entrevista 3 del segmento de personal de enfermería cardiovascular (sección 2.2.2), indagando sobre el registro en papel durante la atención y el traspaso al cierre del turno.<br><br>TB1: Participó en el Sprint Planning 2 del 02-10-2026 (sección 5.2.2.1) y expuso al equipo la decisión de modelar la indicación médica con reemplazo e historial en lugar del ciclo de ejecución previsto, justificando el cambio frente a la invariante declarada en la sección 4.6.5.<br><br>AV2: Participó en el Sprint Planning 3 del 01-11-2026 (sección 5.2.3.1) y asumió el liderazgo de los aspectos de pacientes y de traspasos SBAR, exponiendo al equipo la regla de acuse de recibo que condiciona el cierre del turno y por qué el contenido SBAR debía viajar completo en una sola operación.<br><br>TB2: Participó en la realización del video About the Team y del video About the Product, presentando de forma oral al equipo y el producto ante una audiencia externa.<br><br>**Ojanama Abanto, Johnny Alexander**<br>AV1: Condujo la Entrevista 2 del segmento de médicos especialistas cardiovasculares (sección 2.2.2), recogiendo la perspectiva del especialista sobre la consulta del estado del paciente.<br><br>TB1: Participó en el Sprint Planning 2 del 02-10-2026 (sección 5.2.2.1) y planteó al equipo la duda sobre el selector de rol de la aplicación, cuestionando que un enfermero pudiera emitir indicaciones médicas; la discusión derivó en el reporte del Issue #1.<br><br>AV2: Participó en el Sprint Planning 3 del 01-11-2026 (sección 5.2.3.1) y asumió el liderazgo de los aspectos de registros clínicos y de trazabilidad, acordando con el equipo que la bitácora se alimentaría de los eventos de dominio que cada contexto ya publica, en lugar de pedir a cada integrante que emitiera un evento de auditoría propio.<br><br>TB2: Participó en la realización del video About the Team y del video About the Product, presentando de forma oral al equipo y el producto ante una audiencia externa. | El equipo concluye que exponer el dominio clínico ante profesionales de salud obligó a abandonar el vocabulario técnico de software y a hablar en los términos del turno asistencial. Las entrevistas, conducidas por los cinco integrantes, fueron la fuente directa de los hallazgos de la sección 2.2.3 y del Ubiquitous Language de la sección 2.5. El registro en video del prototipo mostró además que demostrar un producto funcionando comunica el alcance con más precisión que describirlo.<br><br>TB1: El equipo concluye que la comunicación oral en este sprint cambió de público: ya no se dirigió a usuarios externos sino al propio equipo. El Sprint Planning 2 obligó a exponer las quince observaciones de la revisión docente sin suavizarlas y a negociar un reparto verificable de historias por rama. Las preguntas que los integrantes sin experiencia en QA formularon sobre el alcance de las pruebas mostraron que una tarea solo queda asignada cuando quien la recibe puede explicarla con sus palabras.<br><br>AV2: El equipo concluye que en este sprint la comunicación oral tuvo que ocurrir antes de escribir el código y no después. Con cinco contextos construidos en ramas separadas, acordar en el Sprint Planning 3 quién lideraba cada aspecto y qué contrato expondría cada módulo fue la condición para que las piezas encajaran al integrarlas: la fachada de identidad, acordada antes de implementarse, fue consumida por los cinco contextos restantes sin que ninguno tuviera que modificarla. La matriz de líderes de aspecto respondió además a la observación del sprint anterior, al dejar a cada integrante como responsable nombrado de al menos un componente de la arquitectura.<br><br>TB2: El equipo concluye que la realización de los videos About the Team y About the Product exigió comunicar el proyecto a una audiencia externa, sintetizando en pocos minutos quién es el equipo y qué resuelve el producto. Presentar el producto funcionando permitió transmitir su alcance con mayor claridad que una descripción escrita, y la participación de los cinco integrantes dejó a cada uno como voz visible del trabajo realizado. |
+| Comunica por escrito con efectividad a diferentes rangos de audiencia. | **Huamán Cuba, Johan Giovani**<br>AV1: Redactó el Big Picture Event Storming (sección 2.4), la arquitectura orientada al dominio (secciones 4.6.1 a 4.6.4), los diagramas de clases (4.7.1) y de base de datos (4.8.1), y la configuración del entorno de desarrollo y la gestión del código fuente (5.1.1 a 5.1.4).<br><br>TB1: Implementó las historias US-26 y US-27 en la rama `feature/us-26-vista-consolidada` del repositorio `FrontClinicalSync`, con seis commits que incluyen el modelo de lectura de la evolución del paciente, su filtro por rango de tiempo y las pruebas que lo verifican, además de la documentación de esa suite en el README del repositorio.<br><br>AV2: Creó el proyecto backend y el shared kernel del repositorio `BackClinicalSync` —agregado base, interfaz de eventos de dominio, manejo uniforme de errores, auditoría JPA y configuración de OpenAPI—, con lo que resolvió las historias técnicas TS-07 y TS-08, y adelantó el soporte de backend de la historia US-28 en la rama `feature/alerts`, con el agregado `Alert` y su ciclo abierta–reconocida–resuelta, los manejadores que reaccionan a la evaluación de riesgo y al evento clínico crítico, su persistencia y sus endpoints. Documentó después en el README del repositorio las variables de entorno del despliegue y la forma de conectar el frontend.<br><br>TB2: Realizó la actualización del reporte y la actualización del backend.<br><br>**Sosa Soto, Oskar Rodrigo**<br>AV1: Redactó el análisis de entrevistas (2.2.3), el Capítulo III completo (User Stories, Impact Mapping y Product Backlog), la arquitectura de información (4.2), el prototipado del Sprint 1 (4.5) y las evidencias de ejecución y despliegue del Capítulo V.<br><br>TB1: Documentó las ocho subsecciones del Sprint 2 (5.2.2.1 a 5.2.2.8), redactó los Bounded Context Canvases y los contratos de integración (4.6.5 y 4.6.6), la sección de Validation Interviews (5.3), la bibliografía y los anexos. Corrigió las quince observaciones de la revisión docente del AV1 e implementó la historia US-29, los criterios de aceptación del sprint y la guía de pruebas exploratorias dirigida a los integrantes sin experiencia en QA. Completó después las diez historias restantes del backlog web y documentó el contexto BC-08 que surgió al implementarlas, dejando registrado por escrito —en las secciones 5.2.2.3, 5.2.2.4 y 5.2.2.8— que ese trabajo se hizo en solitario, fuera del compromiso del sprint y saltándose la disciplina de ramas que el propio informe defiende.<br><br>AV2: Implementó la historia TS-01 en la rama `feature/iam` del repositorio `BackClinicalSync`, con cinco commits que entregan el agregado `User` y sus invariantes, los servicios de comando y consulta con la siembra de los usuarios de demostración, la persistencia JPA con hash BCrypt y la emisión de tokens JWT, la cadena de seguridad sin estado con autorización por rol, y los endpoints de autenticación, usuarios y roles junto con la fachada `IamContextFacade` que consumen los cinco contextos restantes.<br><br>TB2: Realizó la actualización del reporte y la actualización del backend.<br><br>**Acuache Lucas, Mathias Joaquin**<br>AV1: Redactó el perfil de la startup (1.1), los Lean UX Assumptions, Hypothesis Statements y Lean UX Canvas (1.2.2.2 a 1.2.2.4), y documentó los wireframes y mock-ups de la Landing Page.<br><br>TB1: Ejecutó pruebas exploratorias sobre la aplicación desplegada y reportó el Issue #2 del repositorio `FrontClinicalSync`, documentando los pasos para reproducir la exposición de identificadores internos en la bitácora de auditoría y proponiendo dos alternativas de corrección.<br><br>AV2: Implementó las historias TS-03 y TS-05 en las ramas `feature/clinical-events` y `feature/medical-orders`, con el agregado `ClinicalEvent` para medicación y observaciones y el agregado `MedicalOrder` con sus reglas de emisión y cumplimiento, los servicios de comando y consulta de ambos contextos, su persistencia y sus endpoints. Redactó además las ocho subsecciones del Sprint 3 (5.2.3.1 a 5.2.3.8), incluidas las evidencias de ejecución, de documentación de servicios y de despliegue.<br><br>TB2: Realizó la actualización del reporte y la actualización del backend.<br><br>**Valdez Melo, Angel Andres**<br>AV1: Redactó los antecedentes y la problemática (1.2.1), los Lean UX Problem Statements y los segmentos objetivo (1.3), y el diseño UX/UI de la aplicación web (4.4.2 wireflow diagrams, 4.4.3 mock-ups y 4.4.4 user flow diagrams).<br><br>TB1: Implementó la historia US-22 en la rama `feature/us-22-indicaciones-medicas`, con el agregado `MedicalOrder` del contexto BC-07, sus invariantes y seis pruebas que las verifican. Amplió además el verificador automático de fronteras para someter su propio contexto a las reglas de dependencia declaradas en la sección 4.6.6.<br><br>AV2: Implementó las historias TS-02 y TS-04 en las ramas `feature/patients` y `feature/handover`, con el agregado `Patient` y sus reglas de admisión y alta, el agregado de traspaso SBAR con su regla de acuse de recibo, la persistencia de ambos contextos, sus endpoints y la fachada de contexto de pacientes que los demás contextos consultan para validar que un paciente existe y está internado.<br><br>TB2: Realizó la actualización del reporte y la actualización del backend.<br><br>**Ojanama Abanto, Johnny Alexander**<br>AV1: Redactó las style guidelines generales y web (4.1.1 y 4.1.2), las Epics 01 y 02 con sus User Stories y Technical Stories, los wireframes y mock-ups de la aplicación web, y las tablas de development evidence del Sprint 1 (5.2.1.4).<br><br>TB1: Ejecutó pruebas exploratorias sobre la aplicación desplegada y reportó el Issue #1 del repositorio `FrontClinicalSync`, describiendo con pasos reproducibles la aparición de un identificador técnico en la vista de alertas y distinguiendo ese defecto de los atajos de demostración declarados.<br><br>AV2: Implementó las historias TS-03 y TS-06 en las ramas `feature/vital-signs` y `feature/audit`, con el agregado `VitalSignRecord` y el evaluador que deriva el nivel de riesgo clínico de cada toma, el agregado inmutable de bitácora con su tipo de acción derivado, los servicios de ambos contextos, su persistencia y sus endpoints de solo lectura. El evaluador de riesgo quedó cubierto por diecinueve pruebas unitarias.<br><br>TB2: Realizó la actualización del reporte y la actualización del backend. | El equipo concluye que documentar en un repositorio compartido impone una disciplina que un documento aislado no exige: cada sección debe ser legible para los demás integrantes y trazable hasta el commit que la originó. Trabajar con una rama por capítulo y con Conventional Commits permitió avanzar en paralelo y, al integrar, detectar y corregir incoherencias entre lo redactado y lo efectivamente construido.<br><br>TB1: El equipo concluye que escribir para un lector técnico externo es distinto de escribir para el propio equipo. Documentar los Bounded Context Canvases y los contratos de integración obligó a fijar por escrito invariantes y reglas de dependencia que antes solo existían como acuerdo verbal, y el verificador automático de fronteras convirtió esa documentación en una condición que el repositorio comprueba. Los reportes de issues redactados por dos integrantes demostraron además que un defecto solo es accionable cuando el texto permite reproducirlo.<br><br>AV2: El equipo concluye que documentar un servicio web cambia el destinatario del texto: la especificación OpenAPI publicada en Swagger es a la vez documentación para una persona y contrato verificable para un programa, de modo que quien consume la API puede conocer el contrato sin preguntarlo. El sprint cerró completando los treinta y un Story Points comprometidos, que son los que el Product Backlog asigna a la Entrega 3. El documento registra además, en la nota de reconciliación de la sección 5.2.3.1, que la versión entregada en el AV2 declaraba otras cifras por arrastre de la plantilla del sprint anterior, y deja constancia de la corrección en lugar de aplicarla en silencio.<br><br>TB2: El equipo concluye que la actualización del reporte y del backend en este trabajo buscó que la documentación y el código coincidieran. Revisar lo redactado contra lo efectivamente construido permitió corregir diferencias entre ambos, de modo que el reporte describe el estado real del sistema y quien lo lea, sea evaluador o desarrollador, encuentra información consistente con el backend entregado. |
 
 ---
 
@@ -4637,13 +4688,607 @@ El equipo mantiene, sin embargo, tres reservas sobre la lectura de estos número
 
 **Observación sobre el método de trabajo.** El equipo identifica como factor determinante la preparación previa de cada rama. Antes de repartir el trabajo se creó una rama por historia con el archivo donde iría el código, el contexto clínico del que proviene la historia y la referencia a un archivo existente que servía de modelo. Los dos integrantes que entregaron código lo hicieron sobre ese punto de partida, y el mismo criterio se aplicó a las pruebas exploratorias: se entregaron con una guía escrita y no como un encargo abierto, lo que permitió que dos integrantes sin experiencia en QA produjeran reportes reproducibles. El equipo conserva esta práctica para el Sprint 3 y añade un compromiso derivado del incidente descrito en la sección 5.2.2.4: **ejecutar la compilación de producción antes de confirmar cualquier integración**, ya que la suite de pruebas por sí sola no detecta un archivo que no compila.
 
+#### 5.2.3. Sprint 3
+
+El Sprint 3 construye el primer avance del backend de la aplicación web. A diferencia del Sprint 1 y 2, cuyo entregable fue una página estática y la primera versión del front end, este sprint produce software para la realización del backend de manera correcta, ademas de poder tener otros avances como una nueva versión del Landing Page y Front End.
+
+El sprint también responde a los hallazgos H-04 y H-14 de la revisión docente del AV1 y TB1, siguiendo ciertas estructuras que se ha visto a lo largo del trabajo de la presentación, tambien se han hecho diversos cambios que necesitaban cierta mejora.
+
+##### 5.2.3.1. Sprint Planning 3
+
+<table>
+  <tr> <th colspan="5">Sprint #</th> <th colspan="8">Sprint 3</th> </tr>
+  <tr> <td colspan="13">Sprint Planning Background</td> </tr>
+  <tr> <td colspan="5">Date</td> <td colspan="8">01-11-2026</td> </tr>
+  <tr> <td colspan="5">Time</td> <td colspan="8">20:00</td> </tr>
+  <tr> <td colspan="5">Location</td> <td colspan="8">Reunión remota (Discord)</td> </tr>
+  <tr> <td colspan="5">Prepared By</td> <td colspan="8">Sosa Soto, Oskar Rodrigo</td> </tr>
+  <tr> <td colspan="5">Attendees (to planning meeting)</td> <td colspan="8">Sosa Soto, Oskar Rodrigo / Acuache Lucas, Mathias Joaquin / Valdez Melo, Angel Andres / Huamán Cuba, Johan Giovani / Ojanama Abanto, Johnny Alexander</td> </tr>
+  <tr> <td colspan="5">Sprint n-1 Review Summary</td> <td colspan="8">El Sprint 2 cerró con la Landing Page desplegada en producción y la primera versión de nuestro Front End app, todo esto desplegado para la producción, ademas se levanto algunas observaciones que se tuvo previamente al sprint 2.</td> </tr>
+  <tr> <td colspan="5">Sprint n-1 Retrospective Summary</td> <td colspan="8">El equipo concluyó que el flujo <em>trunk-based</em> del Sprint 2 impidió repartir el trabajo y dejó sin evidencia la colaboración en el producto. Ademas de ello se detectaron algunos inciertos con respecto al trabajo de la versión del front end app, para este sprint 3 el equipo concluye que seguira todo como esta acordado y levantara algunas observaciones</td> </tr>
+  <tr> <td colspan="13">Sprint Goal &amp; User Stories</td> </tr>
+  <tr> <td colspan="5">Sprint 3 Goal</td> <td colspan="8"> <strong>Nuestro enfoque en este sprint 3 es el de tener la primera versión de nuestro backend web app, en la cual este conectada con nuestro front end, ademas de poder levantar algunas observaciones que se tuvo con el front end y con el informe. Creemos que al momento de conectar nuestro back con el front, se mejorara algunas imprevistos que se tuvo y podra ser un mejor producto para los usuarios que nosotros queremos dar.</strong> </td> </tr>
+  <tr> <td colspan="5">Story Points comprometidos (Committed SP)</td> <td colspan="8">31 Story Points</td> </tr>
+  <tr> <td colspan="5">Story Points completados (Completed SP)</td> <td colspan="8">31 Story Points</td> </tr>
+  <tr> <td colspan="5">Velocity</td> <td colspan="8">La velocity de referencia disponible al planificar era de <strong>19 Story Points</strong>, obtenida del Sprint 2 cerrado. El equipo comprometió por encima de esa referencia los <strong>31 Story Points</strong> que el Product Backlog asigna íntegramente a la Entrega 3, al tratarse de ocho historias técnicas que podían repartirse una por integrante y desarrollarse en paralelo sin dependencias entre sí, y los completó. La velocity resultante del Sprint 3 es de <strong>31 Story Points</strong>.</td> </tr>
+</table>
+
+**Nota de reconciliación de Story Points.** Las cifras de esta tabla fueron corregidas después de la entrega AV2. La versión entregada declaraba 25 Story Points comprometidos y 19 completados, que son exactamente las cifras del Sprint 2 y no las de este sprint: se arrastraron al reutilizar la plantilla de la tabla anterior. Ninguna de las dos cuadraba con el contenido del sprint, porque las ocho historias técnicas que el Product Backlog de la sección 3.3 asigna a la Entrega 3 suman 31 Story Points y las siete listadas en el Sprint Backlog de la sección 5.2.3.3 sumaban 29. El equipo verificó que las ocho historias están implementadas en el repositorio —incluida la TS-07, cuyo manejador global de errores no figuraba en el Sprint Backlog pese a estar construido— y corrigió las cifras a 31 comprometidos y 31 completados. La corrección se registra aquí y en el Registro de Versiones en lugar de aplicarse en silencio, porque alterar una cifra de un entregable ya evaluado sin dejar constancia haría inverificable el historial del documento.
+
+##### 5.2.3.2. Aspect Leaders and Collaborators
+
+Para la construcción de la primera versión del Backend (Web Services RESTful API) en el Sprint 3, el equipo distribuyó el liderazgo de los aspectos técnicos, asegurando que cada integrante asuma la responsabilidad principal de al menos un componente clave de la arquitectura, actuando como colaborador en el resto para garantizar la integración. A continuación, se detalla la matriz de responsabilidades, donde "L" indica Leader y "C" indica Collaborator.
+
+| Team Member (Last Name, First Name) | GitHub Username | Security & Shared Kernel (IAM) | Patients & Medical Orders | Vital Signs & Clinical Events | Critical Events & Alerts | Handover (SBAR) | Audit Logs & Trazabilidad | Backend Setup & Deployment |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| Huamán Cuba, Johan Giovani | Johancuba | C | C | C | L | C | C | L |
+| Sosa Soto, Oskar Rodrigo | RodriSosaYaku / YakuzaMeen | L | C | C | C | C | C | C |
+| Valdez Melo, Angel Andres | AngelValdezM | C | L | C | C | L | C | C |
+| Ojanama Abanto, Johnny Alexander | JohnnyGZ41 | C | C | L | C | C | L | C |
+| Acuache Lucas, Mathias Joaquin | MathiasA25 | C | L | L | C | C | C | C |
+
+##### 5.2.3.3. Sprint Backlog 3
+
+Durante el Sprint 3, el equipo se enfocó en desarrollar las Technical Stories (TS) definidas en el Capítulo III, correspondientes a la implementación de los Bounded Contexts en el repositorio del backend mediante arquitectura Domain-Driven Design (DDD).
+
+| Story ID | Título de la Historia | Responsable | Bounded Context asignado | Estado |
+| :--- | :--- | :--- | :--- | :--- |
+| **TS-01** | Autenticación y autorización por roles | Sosa Soto, Oskar | BC-01: Security & Shared Kernel (IAM) | Completado |
+| **TS-02** | Gestión de pacientes mediante API | Valdez Melo, Angel | BC-02: Patients | Completado |
+| **TS-03** | Gestión de registros clínicos (Signos Vitales y Eventos) | Ojanama, Johnny / Acuache, Mathias | BC-03: Vital Signs / BC-08: Clinical Events | Completado |
+| **TS-04** | Gestión de traspasos SBAR mediante API | Valdez Melo, Angel | BC-05: Handover (SBAR) | Completado |
+| **TS-05** | Gestión de indicaciones médicas mediante API | Acuache Lucas, Mathias | BC-07: Physicians & Treatments | Completado |
+| **TS-06** | Registro automático de trazabilidad (Auditoría). La escritura es exclusiva del servidor, que deriva cada entrada de los eventos de dominio; la lectura está abierta a cualquier usuario autenticado | Ojanama Abanto, Johnny | BC-06: Audit Logs | Completado |
+| **TS-07** | Manejo consistente de errores del API | Huamán Cuba, Johan | Shared Kernel | Completado |
+| **TS-08** | Documentación del API con OpenAPI | Huamán Cuba, Johan | Shared Kernel (configuración OpenAPI) | Completado |
+| **US-28** | Identificar cambios críticos mediante alertas *(soporte de backend adelantado de la Entrega 4)* | Huamán Cuba, Johan | BC-04: Critical Events & Alerts | Parcial: backend completado |
+
+**Sobre las dos últimas filas.** Las historias TS-07 y TS-08 figuran como responsabilidad de un mismo integrante porque ambas se resolvieron en el Shared Kernel del repositorio: el manejador global de errores que uniforma las respuestas de todos los recursos y la configuración de OpenAPI que publica la especificación. La versión entregada en el AV2 omitía la TS-07 y rotulaba la TS-08 como «Implementación de sistema de Alertas Críticas», que no es su título: el Capítulo III define la TS-08 como «Documentación del API con OpenAPI». El rótulo provenía de que ese integrante construyó además el contexto de alertas, trabajo que corresponde a la historia **US-28** de la Entrega 4 y que se adelantó en este sprint; por eso aparece ahora como fila propia y declarada como adelanto, en lugar de ocupar el lugar de una historia técnica distinta. Esa fila se declara **parcial** y no completada, y sus 5 Story Points no se contabilizan en este sprint: US-28 está redactada desde la perspectiva del profesional clínico —que el sistema le señale los cambios críticos del paciente—, de modo que no queda satisfecha mientras la alerta exista en la base de datos pero no llegue a la pantalla con datos reales. Su cierre se documenta en la sección 5.2.4.3.
+
+##### 5.2.3.4. Development Evidence for Sprint Review
+
+Para asegurar el cumplimiento de la observación H-14 (distribución equitativa del trabajo en los repositorios) y mantener un flujo de trabajo estructurado, el equipo aplicó GitFlow. Se estableció el repositorio remoto base y cada desarrollador creó ramas `feature/` específicas para su Bounded Context, implementando las capas de Dominio, Aplicación, Infraestructura (JPA) e Interfaces (Endpoints) mediante *Conventional Commits*.
+
+A continuación, se detalla la evidencia del trabajo distribuido en el código fuente, extraída de los registros de control de versiones del equipo:
+
+| Desarrollador | Rama (Feature Branch) | Commits de Desarrollo (Evidencia de Capas DDD) |
+| :--- | :--- | :--- |
+| **Johan Huamán** | `feature/alerts` | - `feat(alerts): add alert aggregate with open, acknowledged and resolved lifecycle`<br>- `feat(alerts): add alert services and event handlers for risk and critical events`<br>- `feat(alerts): add JPA persistence for alerts`<br>- `feat(alerts): expose alerts endpoints with acknowledge and resolve actions` |
+| **Oskar Sosa** | `feature/iam` | - `feat(iam): add user aggregate, role entity, commands and queries`<br>- `feat(iam): add user and role command and query services`<br>- `feat(iam): add JPA persistence, bcrypt hashing and JWT token services`<br>- `feat(iam): configure stateless bearer security and role-based authorization`<br>- `feat(iam): expose authentication, users and roles endpoints and IAM facade` |
+| **Ángel Valdez** | `feature/patients`<br><br>`feature/handover` | - `feat(patients): add patient aggregate with admission and discharge rules`<br>- `feat(patients): add patient services and demo patients seeding`<br>- `feat(patients): add JPA persistence, patients endpoints and context facade`<br><br>- `feat(handover): add SBAR handover aggregate with acknowledgement rules`<br>- `feat(handover): add handover services, persistence and endpoints` |
+| **Johnny Ojanama** | `feature/vital-signs`<br><br>`feature/audit` | - `feat(vitalsigns): add vital sign record aggregate and risk evaluator`<br>- `feat(vitalsigns): add vital signs command and query services`<br>- `feat(vitalsigns): add JPA persistence and vital signs endpoints`<br><br>- `feat(audit): add immutable audit log aggregate with derived action type`<br>- `feat(audit): record domain events and expose read-only audit logs` |
+| **Mathias Acuache** | `feature/medical-orders`<br><br>`feature/clinical-events` | - `feat(medicalorders): add medical order aggregate with issue and fulfillment rules`<br>- `feat(medicalorders): add medical order command and query services`<br>- `feat(medicalorders): add JPA persistence and medical orders endpoints`<br><br>- `feat(clinicalevents): add clinical event aggregate for medication and observations`<br>- `feat(clinicalevents): add clinical event services, persistence and endpoints` |
+
+##### 5.2.3.5. Execution Evidence for Sprint Review
+
+Durante el Sprint 3, la ejecución y validación de los Web Services RESTful API se llevó a cabo utilizando la interfaz interactiva de Swagger UI y herramientas de testeo de APIs (como Postman). Se realizaron pruebas de integración sobre los endpoints desarrollados para garantizar que las peticiones HTTP (GET, POST) interactuaran correctamente con la capa de persistencia (Base de Datos MySQL) y devolvieran los códigos de estado HTTP adecuados (200 OK, 201 Created, 400 Bad Request, 403 Forbidden).
+
+Se verificó el correcto funcionamiento de los flujos críticos, incluyendo la emisión de órdenes médicas (`POST /api/v1/medical-orders`), la generación de traspasos de turno SBAR (`POST /api/v1/handovers`), la autenticación mediante tokens JWT (`POST /api/v1/authentication/sign-in`) y el registro automático de trazabilidad en los Logs de Auditoría.
+
+<p align="center">
+  <img src="assets/chapter-5/sprint-3/execution-review-1.png" alt="execution review" width="900">
+</p>
+
+<p align="center">
+  <img src="assets/chapter-5/sprint-3/execution-review-2.png" alt="execution review" width="900">
+</p>
+
+##### 5.2.3.6. Services Documentation Evidence for Sprint Review
+
+Cumpliendo con la historia técnica **TS-08**, la totalidad del Backend API fue documentada utilizando la especificación **OpenAPI (Swagger UI)**. Esta documentación generada automáticamente expone los contratos de todos los endpoints, los esquemas de petición y respuesta, y los parámetros requeridos, permitiendo al equipo de Frontend consumir los servicios de forma predecible.
+
+La documentación refleja fielmente los Bounded Contexts implementados y las historias técnicas (TS) asignadas:
+
+1. **Gestión Clínica y Trazabilidad:** Documentación de los endpoints de Signos Vitales (TS-03), Alertas (US-28), Usuarios y Audit Logs (TS-06), evidenciando la inmutabilidad de los registros y el nivel de riesgo clínico.
+
+<p align="center">
+  <img src="assets/chapter-5/sprint-3/swagger-image1.png" alt="swagger" width="900">
+</p>
+
+2. **Flujos Asistenciales:** Endpoints correspondientes a la gestión de Pacientes (TS-02), Traspasos SBAR (TS-04), Órdenes Médicas (TS-05) y Eventos Clínicos (BC-08). Se aprecian las rutas que soportan la lógica de negocio, como la confirmación de recepciones (`/acknowledge`) y el cumplimiento de indicaciones (`/fulfill`).
+
+  <p align="center">
+  <img src="assets/chapter-5/sprint-3/swagger-image2.png" alt="swagger" width="900">
+</p>
+
+
+3. **Seguridad y Acceso:** Documentación de los endpoints de Roles y Autenticación (TS-01), evidenciando los servicios de `sign-up` y `sign-in` requeridos para la generación de tokens de acceso (JWT).
+
+  <p align="center">
+  <img src="assets/chapter-5/sprint-3/swagger-image3.png" alt="swagger" width="900">
+</p>
+
+##### 5.2.3.7. Software Deployment Evidence for Sprint Review
+
+Para asegurar la disponibilidad de los servicios y cumplir con la historia técnica **TS-09**, el Backend (Spring Boot RESTful API) fue desplegado en un entorno de producción en la nube utilizando la plataforma **Railway**. 
+
+La arquitectura de despliegue configurada consta de dos servicios integrados:
+1. **Base de Datos (`MySQL`):** Una instancia relacional en línea aprovisionada con su respectivo volumen (`mysql-volume`) para la persistencia de todos los Bounded Contexts.
+2. **Web Service (`BackClinicalSync`):** El aplicativo backend conectado directamente al repositorio de GitHub, configurado con despliegue continuo (CI/CD). Como evidencia el registro, el sistema redespliega automáticamente la aplicación al realizar integraciones hacia la rama `main` (ej. `Merge branch 'release/v1.1.0' into main`).
+
+Ambos servicios se encuentran actualmente en ejecución (estado "Online" y "ACTIVE"), y el API expone bajo `/api/frontend` el mismo contrato que la aplicación web consume hoy del servicio de datos de demostración, de modo que la sustitución queda preparada y documentada en el README del repositorio del backend. **La conexión efectiva no se realizó en este sprint:** la aplicación publicada en Vercel sigue consumiendo el servicio de datos de demostración descrito en la sección 5.2.2.6. Completarla exige, además de reapuntar la URL base del cliente, sembrar los datos clínicos de demostración en la base de datos del backend —que a la fecha de cierre solo contiene el directorio de profesionales y los ocho pacientes—, para que la aplicación no quede sin registros que mostrar. Esa integración extremo a extremo, junto con el inicio de sesión, corresponde al Sprint 4.
+
+**URL base del API en producción:** `https://backclinicalsync-production.up.railway.app/swagger-ui.html`
+
+ <p align="center">
+  <img src="assets/chapter-5/sprint-3/deployment-backend.png" alt="deployment-backend" width="900">
+</p>
+
+ <p align="center">
+  <img src="assets/chapter-5/sprint-3/deployment2-backend.png" alt="deployment-backend" width="900">
+</p>
+
+##### 5.2.3.8. Team Collaboration Insights during Sprint
+
+La observación H-14 de la revisión docente del AV1 señaló que el trabajo de codificación debía reflejar colaboración distribuida en los repositorios del producto. Durante el Sprint 2, el equipo demostró un avance en el repositorio del Frontend, y para este Sprint 3, se propuso alcanzar una distribución perfectamente equitativa en la construcción del nuevo repositorio del Backend (`BackClinicalSync`).
+
+La siguiente evidencia, extraída de la pestaña de *Insights/Contributors* del repositorio del backend en GitHub, confirma el cumplimiento absoluto de este objetivo. 
+
+ <p align="center">
+  <img src="assets/chapter-5/sprint-3/sprint3-insights.png" alt="insights" width="900">
+</p>
+
+Como se observa en el panel, los cinco miembros del equipo registraron commits directamente relacionados con la implementación de sus respectivos Bounded Contexts y Capas DDD:
+* **Johancuba (Johan Huamán):** 6 commits
+* **MathiasA25 (Mathias Acuache):** 5 commits
+* **AngelValdezM (Ángel Valdez):** 5 commits
+* **YakuzaMeen (Oskar Sosa):** 5 commits
+* **JohnnyGZ41 (Johnny Ojanama):** 5 commits
+
+Esta distribución homogénea de código fuente demuestra el compromiso del equipo con la metodología Scrum y el flujo de trabajo colaborativo, validando que todos los integrantes participaron activamente en el desarrollo de la arquitectura del software.
+
+
+#### 5.2.4. Sprint 4
+
+El Sprint 4 cierra el producto. A diferencia de los tres anteriores, no construye una capa nueva: integra las dos que ya existían. La aplicación web abandona el servicio de datos de demostración descrito en la sección 5.2.2.6 y pasa a operar contra el RESTful API desplegado, detrás de un inicio de sesión real, de modo que cada registro clínico queda atribuido al profesional que lo produjo y persiste entre sesiones.
+
+El sprint atiende de forma directa la limitación que el propio equipo declaró al cerrar el Sprint 3 en la sección 5.2.3.7: el API estaba construido y publicado, pero la aplicación no lo consumía, y su base de datos solo contenía el directorio de profesionales y los ocho pacientes. Esa doble condición —cliente sin conexión y base sin historia clínica— es la que este sprint resuelve, y es también la que mantenía bloqueadas las Validation Interviews de la sección 5.3.
+
+##### 5.2.4.1. Sprint Planning 4
+
+<table>
+  <tr> <th colspan="5">Sprint #</th> <th colspan="8">Sprint 4</th> </tr>
+  <tr> <td colspan="13">Sprint Planning Background</td> </tr>
+  <tr> <td colspan="5">Date</td> <td colspan="8">17-11-2026</td> </tr>
+  <tr> <td colspan="5">Time</td> <td colspan="8">20:00</td> </tr>
+  <tr> <td colspan="5">Location</td> <td colspan="8">Reunión remota (Discord)</td> </tr>
+  <tr> <td colspan="5">Prepared By</td> <td colspan="8">Sosa Soto, Oskar Rodrigo</td> </tr>
+  <tr> <td colspan="5">Attendees (to planning meeting)</td> <td colspan="8">Sosa Soto, Oskar Rodrigo / Acuache Lucas, Mathias Joaquin / Valdez Melo, Angel Andres / Huamán Cuba, Johan Giovani / Ojanama Abanto, Johnny Alexander</td> </tr>
+  <tr> <td colspan="5">Sprint n-1 Review Summary</td> <td colspan="8">El Sprint 3 cerró con el RESTful API construido sobre los ocho Bounded Contexts y desplegado en Railway con su base MySQL, documentado en OpenAPI y con la distribución de autoría equilibrada que exigía la observación H-14. La integración con la aplicación web, en cambio, no se alcanzó: el cliente siguió operando sobre el servicio de datos de demostración y la base solo contenía el directorio de profesionales y los ocho pacientes, sin historia clínica.</td> </tr>
+  <tr> <td colspan="5">Sprint n-1 Retrospective Summary</td> <td colspan="8">El equipo reconoció que la integración no se dejó fuera del Sprint 3 por falta de tiempo sino por una omisión de planificación: ninguna historia del Sprint Backlog 3 cubría el consumo del API desde el cliente, de modo que el trabajo nunca tuvo responsable asignado. Esa omisión tuvo un costo encadenado, porque mantuvo bloqueadas las Validation Interviews de la sección 5.3, que dependían de datos persistentes. El equipo acordó que el Sprint 4 abriera con esa integración y no con funcionalidad nueva.</td> </tr>
+  <tr> <td colspan="13">Sprint Goal &amp; User Stories</td> </tr>
+  <tr> <td colspan="5">Sprint 4 Goal</td> <td colspan="8"> <strong>Nuestro enfoque en este Sprint 4 es entregar la solución integrada: que la aplicación web opere contra el RESTful API desplegado detrás de un inicio de sesión real, de modo que cada registro clínico quede atribuido a quien lo produjo y persista entre sesiones. Creemos que al cerrar esa integración las ocho historias de la Entrega 4 dejan de depender de datos simulados y el producto queda en condiciones de ser contrastado con usuarios reales en las Validation Interviews, que es lo que el proyecto necesita para pasar de una hipótesis construida a una hipótesis verificada.</strong> </td> </tr>
+  <tr> <td colspan="5">Story Points comprometidos (Committed SP)</td> <td colspan="8">28 Story Points</td> </tr>
+  <tr> <td colspan="5">Story Points completados (Completed SP)</td> <td colspan="8">28 Story Points</td> </tr>
+  <tr> <td colspan="5">Velocity</td> <td colspan="8">La velocity de referencia disponible al planificar era de <strong>31 Story Points</strong>, obtenida del Sprint 3 cerrado. El equipo comprometió los <strong>28 Story Points</strong> que el Product Backlog asigna íntegramente a la Entrega 4, y los completó. La cifra exige una precisión que se detalla en la sección 5.2.4.3: de esos 28 Story Points, 16 corresponden a cinco historias cuya interfaz ya se había construido en el Sprint 2 sobre datos simulados y que en este sprint quedaron efectivamente operativas sobre datos persistidos, mientras que 12 corresponden a las tres historias que se construyen por primera vez. El equipo registra además que el trabajo de mayor volumen del sprint —el consumo de la autenticación desde el cliente y la sustitución del servicio de datos de demostración— no tiene historia propia en el Product Backlog, de modo que no suma Story Points pese a haber sido la condición de todo lo demás.</td> </tr>
+</table>
+
+##### 5.2.4.2. Aspect Leaders and Collaborators
+
+La matriz de este sprint se aparta de la de los tres anteriores, y el equipo la registra tal como ocurrió en lugar de presentarla como una distribución que no se dio. La integración del frontend con el API, el inicio de sesión y la siembra de la historia clínica de demostración fueron asumidos íntegramente por un integrante, mientras que el resto del equipo tomó los aspectos de validación y audiovisuales que cierran la entrega.
+
+| Team Member (Last Name, First Name) | GitHub Username | Autenticación en el cliente | Integración Frontend ↔ API | Siembra de datos clínicos | Validation Interviews | Evaluación heurística | Videos About-the-Product / About-the-Team |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| Sosa Soto, Oskar Rodrigo | YakuzaMeen | L | L | L | C | C | C |
+| Huamán Cuba, Johan Giovani | Johancuba | — | — | — | L | C | C |
+| Acuache Lucas, Mathias Joaquin | MathiasA25 | — | — | — | C | L | C |
+| Valdez Melo, Angel Andres | AngelValdezM | — | — | — | C | C | L |
+| Ojanama Abanto, Johnny Alexander | JohnnyGZ41 | — | — | — | L | C | C |
+
+El guion "—" indica que el integrante no registró participación en ese aspecto, y se usa deliberadamente en lugar de una "C" de colaborador: marcar como colaboración una participación que no ocurrió haría inverificable toda la matriz. La sección 5.2.4.8 analiza esta concentración y su relación con la observación H-14 de la revisión docente del AV1.
+
+##### 5.2.4.3. Sprint Backlog 4
+
+El Sprint Backlog 4 toma las ocho historias que el Product Backlog de la sección 3.3 asigna a la **Entrega 4 — Aplicación completa**. Su naturaleza es distinta a la de los sprints anteriores: cinco de estas historias ya tenían interfaz construida desde el Sprint 2, pero operaban sobre el servicio de datos de demostración, sin persistencia ni atribución. El Product Backlog había previsto exactamente esta condición al justificar el orden de las entregas: *"la Entrega 4 agrupa lo que exige la solución integrada: las alertas y la priorización requieren datos reales fluyendo desde el API"*. Este sprint es el que hace que esos datos fluyan.
+
+| Story ID | Título de la Historia | SP | Estado al Sprint 2 | Trabajo del Sprint 4 | Estado |
+| :--- | :--- | :---: | :--- | :--- | :--- |
+| **US-28** | Identificar cambios críticos mediante alertas | 5 | Backend adelantado en el Sprint 3 | La política del servidor queda como única fuente y deja de replicarse en el cliente; la alerta derivada llega a la pantalla con datos reales | Completado |
+| **US-30** | Consultar la bitácora de acciones del paciente | 5 | No iniciada | La bitácora se lee del API y deja de escribirse desde el cliente: las entradas las deriva el servidor de los eventos de dominio | Completado |
+| **US-31** | Identificar al responsable de un registro | 2 | No iniciada | El directorio se indexa por el identificador con que el API nombra a las personas, de modo que cada registro muestra un nombre propio y no un número | Completado |
+| **US-16** | Generar el traspaso a partir de lo registrado | 5 | Interfaz sobre datos simulados | El borrador SBAR se compone del último control, las indicaciones vigentes y las alertas sin cerrar que devuelve el API | Completado |
+| **US-21** | Identificar la documentación pendiente | 3 | Interfaz sobre datos simulados | Los huecos de registro se calculan sobre las marcas de tiempo que sella el servidor | Completado |
+| **US-25** | Identificar las indicaciones pendientes | 2 | Interfaz sobre datos simulados | El estado de cumplimiento proviene del agregado persistido y no del estado local | Completado |
+| **US-29** | Priorizar los pacientes según su riesgo | 3 | Interfaz sobre datos simulados | El nivel de riesgo se deriva de los controles persistidos del turno | Completado |
+| **US-32** | Consultar el historial de cambios de un registro | 3 | Interfaz sobre datos simulados | El historial se filtra sobre la bitácora que generó el servidor | Completado |
+| | **Total** | **28** | | | |
+
+**Trabajo sin historia asignada.** El equipo deja constancia de que el esfuerzo principal del sprint no aparece en esta tabla. El consumo de la autenticación desde el cliente —pantalla de ingreso, almacenamiento de la sesión, interceptor que firma cada petición y guarda de ruta— y la sustitución del servicio de datos de demostración por el API en los ocho contextos no corresponden a ninguna historia del Product Backlog: la historia TS-01 cubre la autenticación del lado del servidor y quedó cerrada en el Sprint 3, y ninguna historia previó el lado del cliente. Es la misma omisión de planificación que la retrospectiva del Sprint 3 identificó, y el equipo la registra en lugar de crear retroactivamente una historia que no se planificó, porque un backlog que se reescribe para encajar con lo hecho deja de servir como instrumento de planificación.
+##### 5.2.4.4. Development Evidence for Sprint Review
+
+El trabajo se realizó en dos repositorios. En `FrontClinicalSync` se abrió la rama `feature/iam-login`, que concentra la autenticación y la migración de los ocho contextos al API; en `BackClinicalSync` se abrió `feature/demo-clinical-data`, que siembra la historia clínica del turno en curso. Ambas se integraron a `main` por fast-forward una vez verificadas, de modo que el historial conserva cada paso por separado y no un único commit de integración.
+
+La secuencia de commits refleja el orden en que la integración tuvo que ocurrir: primero la frontera de red, después la sesión, después las lecturas y solo entonces las escrituras, porque cada capa es condición de la siguiente.
+
+| Repositorio · Rama | Commit | Mensaje |
+| :--- | :--- | :--- |
+| `FrontClinicalSync`<br>`feature/iam-login` | `3576a67` | `build: route /api/v1 to the deployed backend from development and production` |
+| | `5524894` | `feat(iam): add session, authentication port and HTTP adapter` |
+| | `5e4f7a7` | `feat(iam): add the sign-in screen` |
+| | `a086acb` | `refactor(app): mount the application behind the session guard and load its data after sign-in` |
+| | `69fe0c5` | `feat(iam): read the professional directory from the persistent API` |
+| | `363177d` | `feat(app): read every clinical context from the persistent API with the session token` |
+| | `af3f8e2` | `refactor(shared): propagate write failures and convert identifiers at the API boundary` |
+| | `d780630` | `fix(iam): key professionals by the identifier the API assigns, not by their username` |
+| | `9ec2eb1` | `feat(vital-signs): record controls through the persistent API` |
+| | `22b1ca3` | `feat(clinical-events): record clinical annotations through the persistent API` |
+| | `5d1c092` | `feat(medical-orders): issue and fulfil indications through the persistent API` |
+| | `c5b9e47` | `feat(handover): issue and acknowledge shift handovers through the persistent API` |
+| | `37ac09a` | `refactor(alerts): let the server's policy be the only source of alerts` |
+| | `f24fac7` | `refactor(audit): read the audit trail instead of writing it` |
+| `BackClinicalSync`<br>`feature/demo-clinical-data` | `f837a4a` | `fix(seeding): order the context seeders so users and patients exist first` |
+| | `46c9aa6` | `feat(frontend): seed the demo clinical history of the current shift` |
+
+**Decisiones de arquitectura que el sprint fijó.** La integración obligó a resolver cuatro cuestiones que el informe deja registradas porque cambian el modelo y no solo la implementación:
+
+1. **El identificador que vale es el que asigna el servidor.** Los agregados del cliente se asignan un identificador provisional al construirse. Si una operación posterior lo usara, actuaría sobre un registro inexistente, de modo que el alta ya no envía identificador: adopta el que devuelve el API y descarta el provisional. La frontera rechaza cualquier referencia que no sea un entero confirmado por el servidor.
+2. **Las alertas tienen una sola fuente.** Hasta este sprint la política que deriva una alerta vivía en el cliente y en el servidor a la vez. Dos políticas que derivan la misma alerta son dos alertas que pueden discrepar, y una alerta clínica que discrepa de sí misma es peor que ninguna. La política quedó únicamente en el servidor, que la aplica en la misma transacción que registra el dato de origen; el cliente reacciona al evento releyendo lo que la política decidió.
+3. **La bitácora dejó de escribirse desde el cliente.** Las entradas las deriva el servidor de los eventos de dominio de cada contexto. Es lo que corresponde a una bitácora: si el cliente pudiera anotar en ella, dejaría de ser prueba de lo que ocurrió y pasaría a ser prueba de lo que el cliente dijo que ocurrió.
+4. **Las transiciones de estado son operaciones propias.** Acusar un traspaso, atender una alerta o registrar el cumplimiento de una indicación no son variantes de guardar: cada una comprueba sus propias reglas y toma del token al profesional que actúa, en lugar de aceptarlo en el cuerpo de la petición.
+
+**Defectos corregidos durante el sprint.** La integración dejó al descubierto dos defectos encadenados que hacían inoperante el traspaso de turno y que el informe registra por su relación con los Issues #1 y #2 reportados en el Sprint 2:
+
+- El adaptador del directorio filtraba a los profesionales por un campo `active` que el recurso del API no devuelve, de modo que el directorio quedaba siempre vacío y las vistas mostraban el identificador técnico en lugar del nombre.
+- La sesión exponía como identificador del profesional su nombre de usuario, mientras que todos los registros clínicos del API nombran a las personas por el identificador numérico que el backend les asignó. La aplicación no podía, por tanto, comparar la identidad de la sesión con la de un registro: la lista de enfermeros entrantes aparecía vacía y ningún traspaso podía acusarse.
+
+La corrección —indexar el directorio por el identificador del API y exponer ese mismo identificador en la sesión— es la que cierra la historia **US-31** y resuelve de raíz la causa que originó los Issues #1 y #2, que hasta este sprint se había atendido solo en las vistas donde se detectó.
+##### 5.2.4.5. Execution Evidence for Sprint Review
+
+La verificación de este sprint se ejecutó **sobre la aplicación publicada en producción**, no sobre un entorno local, porque lo que el sprint entrega es precisamente la integración entre dos servicios desplegados. Se automatizó con Playwright un recorrido que opera la interfaz como lo haría un profesional —escribiendo en los formularios y pulsando los botones— y que, en paralelo, inspecciona cada petición HTTP que el navegador emite y contrasta el resultado contra el API consultándolo de forma independiente.
+
+El recorrido comprende **50 comprobaciones**, todas satisfactorias. La tabla liga cada escritura con el endpoint que la atiende y con la historia que la sustenta, de modo que la evidencia sea trazable hasta el Product Backlog.
+
+| # | Acción sobre la interfaz | Endpoint ejercido | Historia | Resultado verificado contra el API |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | Inicio de sesión como enfermería | `POST /api/v1/authentication/sign-in` | TS-01 | Token emitido; la guarda de ruta permite el acceso y las peticiones siguientes viajan firmadas |
+| 2 | Registro de un control con valores fuera de umbral | `POST /api/v1/vital-signs` | US-13, TS-03 | Control persistido con identificador numérico del backend; `recordedBy` igual al profesional del token; `riskLevel` derivado por el servidor como `CRITICAL` |
+| 3 | — (reacción del servidor) | — | US-28 | La política levantó **exactamente una** alerta, con origen `vital-sign:{id}` del control que la disparó. Dos alertas habrían evidenciado que el cliente la duplica |
+| 4 | Atención de la alerta | `POST /api/v1/alerts/{id}/acknowledge` | US-28 | Estado `ACKNOWLEDGED` y `acknowledgedBy` igual al profesional del token, que no viaja en el cuerpo |
+| 5 | Anotación de un evento clínico crítico | `POST /api/v1/clinical-events` | US-20, TS-03 | Anotación persistida y segunda alerta derivada por la misma política, con origen `clinical-event:{id}` |
+| 6 | Emisión de una indicación médica | `POST /api/v1/medical-orders` | US-22, TS-05 | Indicación vigente con `prescribedBy` igual al médico autenticado |
+| 7 | Registro de su cumplimiento | `POST /api/v1/medical-orders/{id}/fulfill` | US-24, TS-05 | `fulfilledAt` sellado por el servidor y `fulfilledBy` igual a la enfermera autenticada, distinta de quien prescribió |
+| 8 | Emisión de un traspaso SBAR | `POST /api/v1/handovers` | US-15, TS-04 | Traspaso persistido con `outgoingNurseId` tomado del token y `incomingNurseId` del formulario |
+| 9 | Acuse del traspaso por el enfermero entrante | `POST /api/v1/handovers/{id}/acknowledge` | US-17, TS-04 | `acknowledgedAt` registrado; la regla que exige que solo acuse el enfermero entrante se comprueba en el servidor |
+| 10 | Consulta de la bitácora como auditoría | `GET /api/v1/audit-logs` | US-30, TS-06 | La bitácora creció de 46 a 57 entradas **sin que el cliente escribiera ninguna**: las derivó el servidor de los eventos de dominio |
+
+**Invariantes comprobadas en cada petición del recorrido.** Más allá del resultado de cada operación, el recorrido verifica cuatro propiedades que son las que distinguen una integración real de una aparente:
+
+- Ninguna petición alcanzó la capa de compatibilidad `/api/frontend`, de modo que la aplicación opera íntegramente sobre el contrato `/api/v1`.
+- Todas las escrituras viajaron firmadas con el token de la sesión.
+- Ninguna escritura envió un identificador asignado por el cliente.
+- Ningún identificador provisional del cliente quedó persistido en el backend.
+- La consola del navegador no registró ningún error distinto de la respuesta `401` deliberada que produce la petición previa al inicio de sesión.
+
+Se ejecutó además un segundo recorrido, de solo lectura, que comprueba las cinco historias cuya interfaz provenía del Sprint 2 y que este sprint puso sobre datos persistidos: la priorización por riesgo (US-29), la documentación pendiente del turno (US-21), las indicaciones sin ejecutar (US-25), el historial de cambios por recurso (US-32) y la preconstrucción del traspaso (US-16).
+
+La preconstrucción del traspaso es la evidencia más concluyente de la integración, porque un solo artefacto reúne la salida de cuatro contextos. Pulsando *Pre-llenar con lo registrado*, la aplicación compuso este borrador a partir de lo que el API devolvió:
+
+> **Situación.** Lucia Mendoza Rivas, en UCI Cardiovascular - Cama 1. Ultimo control a las 05:07 a. m.: PA 198/121 mmHg, FC 139 lpm, SpO2 86 %, T 39.4 C.
+>
+> **Antecedentes.** Ingreso por Infarto agudo de miocardio con elevacion del ST. Indicaciones vigentes: Enoxaparina 40 mg Cada 12 horas.
+>
+> **Evaluación.** Nivel de riesgo derivado de la ultima medicion: CRITICAL. 3 alerta(s) sin cerrar.
+>
+> **Recomendación.** Mantener el control segun el intervalo definido y registrar cualquier cambio en la bitacora del paciente.
+
+Las cifras citadas son las del control registrado en el paso 2 de la tabla anterior, y las alertas son las que el servidor derivó de él. El borrador no contiene texto fijo: cada frase procede de un dato que existe en la base de datos, y la trazabilidad del dato al texto es verificable consultando el API.
+
+<p align="center">
+  <img src="assets/chapter-5/sprint-4/login.png" alt="Pantalla de inicio de sesión de ClinicalSync en producción" width="900">
+</p>
+<p align="center"><em>Pantalla de inicio de sesión publicada. La aplicación no monta ninguna vista clínica sin una sesión válida.</em></p>
+
+<p align="center">
+  <img src="assets/chapter-5/sprint-4/registro-critico.png" alt="Registro de un control con valores fuera de umbral" width="900">
+</p>
+<p align="center"><em>Registro de un control fuera de umbral (US-13). La confirmación informa el nivel de riesgo que derivó el servidor y anuncia la alerta generada para el equipo.</em></p>
+
+<p align="center">
+  <img src="assets/chapter-5/sprint-4/alertas.png" alt="Listado de alertas derivadas por la política del servidor" width="900">
+</p>
+<p align="center"><em>Alertas derivadas por la política del servidor (US-28), con el origen que las disparó y el nivel de severidad.</em></p>
+
+<p align="center">
+  <img src="assets/chapter-5/sprint-4/responsables-con-nombre.png" alt="Columna de responsable mostrando nombres propios" width="900">
+</p>
+<p align="center"><em>Controles del turno con el responsable identificado por su nombre (US-31). Antes de la corrección descrita en 5.2.4.4 esta columna mostraba el identificador numérico del profesional.</em></p>
+
+<p align="center">
+  <img src="assets/chapter-5/sprint-4/preconstruccion-traspaso.png" alt="Borrador SBAR preconstruido con los datos del API" width="900">
+</p>
+<p align="center"><em>Borrador SBAR preconstruido (US-16) a partir del último control, las indicaciones vigentes y las alertas sin cerrar que devolvió el API.</em></p>
+
+<p align="center">
+  <img src="assets/chapter-5/sprint-4/cumplimiento.png" alt="Registro del cumplimiento de una indicación médica" width="900">
+</p>
+<p align="center"><em>Cumplimiento de una indicación (US-24) registrado por enfermería sobre la indicación que emitió el médico especialista.</em></p>
+
+<p align="center">
+  <img src="assets/chapter-5/sprint-4/acuse.png" alt="Acuse de recibo de un traspaso SBAR" width="900">
+</p>
+<p align="center"><em>Acuse de recibo del traspaso (US-17) desde la sesión del enfermero entrante, única persona a la que el servidor permite confirmarlo.</em></p>
+
+<p align="center">
+  <img src="assets/chapter-5/sprint-4/bitacora.png" alt="Bitácora de auditoría generada por el servidor" width="900">
+</p>
+<p align="center"><em>Bitácora consultada con el rol de auditoría (US-30). Sus entradas las generó el servidor a partir de los eventos de dominio, sin escritura alguna del cliente.</em></p>
+
+**Pruebas de contrato del API.** El recorrido anterior comprueba que las operaciones válidas funcionan. Esta segunda batería comprueba lo contrario: que las inválidas se rechazan con el código y el mensaje correctos, que es lo que distingue un API que funciona de uno que solo funciona cuando se le pide bien. Las dieciocho pruebas se ejecutaron contra el API en producción, consultándolo directamente y sin pasar por la aplicación.
+
+| # | Qué comprueba | Operación | Código | Resultado |
+| :---: | :--- | :--- | :---: | :--- |
+| 1 | Credenciales válidas emiten token | `POST /authentication/sign-in` | 200 | Token de 176 caracteres |
+| 2 | Credenciales inválidas no emiten token | `POST /authentication/sign-in` | 401 | No se revela si el usuario existe |
+| 3 | Petición sin token | `GET /patients` | 401 | Cadena de seguridad sin estado |
+| 4 | Token con firma inválida | `GET /patients` | 401 | La firma se verifica, no solo su presencia |
+| 5 | Lectura de la bitácora con rol asistencial | `GET /audit-logs` | 200 | Cualquier usuario autenticado la lee (ver nota) |
+| 6 | Lectura de la bitácora con rol de auditoría | `GET /audit-logs` | 200 | 57 entradas |
+| 7 | Enfermería intenta prescribir | `POST /medical-orders` | 403 | US-22: solo el médico especialista emite indicaciones |
+| 8 | Faltan campos obligatorios | `POST /vital-signs` | 400 | El error nombra los campos ausentes |
+| 9 | Identificador de paciente no positivo | `POST /vital-signs` | 400 | Validación `@Positive` |
+| 10 | Cuerpo JSON malformado | `POST /vital-signs` | 400 | No expone detalles internos de la implementación |
+| 11 | Parámetro con tipo incorrecto | `GET /vital-signs?patientId=abc` | 400 | El error nombra el parámetro |
+| 12 | Paciente inexistente | `GET /patients/99999` | 404 | |
+| 13 | Registro clínico inexistente | `GET /vital-signs/99999` | 404 | |
+| 14 | Atender dos veces la misma alerta | `POST /alerts/{id}/acknowledge` | 409 | *«Only an open alert can be acknowledged»* |
+| 15 | Acusar dos veces el mismo traspaso | `POST /handovers/{id}/acknowledge` | 409 | *«The handover has already been acknowledged»* |
+| 16 | Dos lecturas independientes del historial | `GET /vital-signs` | 200 | Doce registros en ambas: el estado no depende de la sesión |
+| 17 | Lectura con un token recién emitido | `GET /vital-signs` | 200 | Los mismos doce registros en una sesión nueva |
+| 18 | Forma de la respuesta de error | varias | — | Todas comparten los campos `timestamp`, `status`, `error`, `message`, `path` y `errors` |
+
+Las pruebas 14 y 15 son las que acreditan que las reglas de negocio viven en el servidor: el cliente también las comprueba antes de enviar, pero aquí se saltó el cliente y el API las hizo cumplir igual. La prueba 18 acredita la historia técnica **TS-07**: el cliente puede interpretar cualquier error del API sin conocer qué recurso lo produjo.
+
+**Nota sobre la lectura de la bitácora.** La prueba 5 se diseñó esperando un 403 y el API respondió 200. La expectativa era errónea, no el API: durante el Sprint 3 la autorización de lectura de la bitácora se amplió a cualquier usuario autenticado, y el propio controlador lo documenta así, pero ningún apartado del informe lo había dejado dicho, de modo que el alcance de la TS-06 se seguía infiriendo del nombre del contexto.
+
+El hallazgo tuvo consecuencia en la aplicación. Su carga inicial condicionaba la bitácora a los perfiles de coordinación y auditoría, por la misma inferencia, mientras que el menú ofrecía la vista a los cuatro perfiles: enfermería y medicina abrían una pantalla vacía aunque el servidor les respondía con las entradas. La carga se igualó para los cuatro y se verificó que los cuatro reciben las 57 entradas. El episodio deja una lección de método que el equipo prefiere registrar: una regla de autorización que el informe no enuncia termina reimplementándose a ojo en el cliente, y entonces el producto tiene dos reglas distintas en lugar de una.
+
+**Pruebas de la Landing Page.** La revisión del AV2 observó que no se aportaban resultados de pruebas responsive por resolución ni verificación de la navegación desde la Landing hacia la aplicación. Ambas se ejecutaron sobre el sitio publicado.
+
+*Desbordamiento horizontal por ancho de ventana.* Se midió `scrollWidth` contra `clientWidth` y se contaron los elementos cuyo borde derecho excede el ancho del documento, en dieciocho anchos:
+
+| Ancho | 320 | 360 | 375 | 390 | 414 | 540 | 768 | 834 | 900 | 1024 | 1100 | 1152 | 1200 | 1280 | 1366 | 1440 | 1600 | 1920 |
+| :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| Desplazamiento horizontal | No | No | No | No | No | No | No | No | No | No | No | No | No | No | No | No | No | No |
+| Elementos que desbordan | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+*Dispositivos emulados.* Con los perfiles de dispositivo de Playwright, que aplican el ancho, la densidad de píxeles y el agente de usuario reales:
+
+| Dispositivo | Ancho | Desbordamiento | Titular visible |
+| :--- | ---: | :---: | :---: |
+| iPhone 13 | 390 px | No | Sí |
+| iPhone SE | 320 px | No | Sí |
+| Pixel 7 | 412 px | No | Sí |
+| iPad Mini | 768 px | No | Sí |
+| Galaxy S9+ | 320 px | No | Sí |
+
+*Formulario de contacto.* Al enviarlo vacío, la página no acepta el envío: marca cuatro campos como inválidos y muestra cinco contenedores con `role="alert"` asociados a sus campos. Conforme a lo declarado en la sección 5.2.1.5, la confirmación es de interfaz y no acredita captación persistida, porque la Landing no cuenta con servicio de recepción.
+
+*Internacionalización.* El conmutador ES/EN sustituye el contenido de la página, incluidos los atributos traducidos mediante `data-i18n-attr`.
+
+*Navegación hacia la aplicación.* Esta prueba encontró un defecto: **la Landing no enlazaba a la aplicación publicada**. Todos sus enlaces eran anclas internas a sus propias secciones, dos al repositorio y el informe, y dos al flujo de contratación. Un prospecto que recorría el sitio no tenía forma de llegar al producto, y un profesional con cuenta tampoco. El Sprint 4 lo corrigió incorporando el acceso en tres lugares: un botón «Ingresar» en la barra de escritorio, el enlace «Ingresar a la plataforma» dentro del menú desplegable y una entrada en el pie de página, en ambos idiomas. La incorporación se sometió de nuevo a la rejilla de dieciocho anchos, porque añadir un botón a una barra de navegación es exactamente el cambio que suele romper el diseño adaptable: las dos primeras versiones desbordaban entre 1024 y 1152 píxeles y se corrigieron ajustando el texto del botón y el ancho a partir del cual aparece, hasta que los dieciocho anchos volvieron a quedar sin desbordamiento.
+
+<p align="center">
+  <img src="assets/chapter-5/sprint-4/landing-barra-escritorio.png" alt="Barra de navegación de la Landing Page con el acceso a la plataforma" width="900">
+</p>
+<p align="center"><em>Barra de la Landing Page con el acceso incorporado en el Sprint 4: «Ingresar» como acción secundaria junto al llamado a la acción comercial, que conserva la prioridad visual.</em></p>
+
+##### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+La documentación OpenAPI publicada en el Sprint 3 (sección 5.2.3.6) no se modificó en este sprint, y es precisamente esa estabilidad la que constituye su evidencia: la aplicación web se integró consumiendo el contrato tal como estaba documentado, sin requerir cambios en los recursos ni en los esquemas del API. El contrato documentado resultó suficiente y correcto.
+
+El sprint sí produjo un cambio en la superficie efectiva del API. Durante el Sprint 3 se había publicado bajo `/api/frontend` una capa de compatibilidad que exponía el mismo contrato que la aplicación consumía del servicio de datos de demostración, con rutas públicas y con el profesional viajando en el cuerpo de cada petición, por la razón que su propia documentación declaraba: el frontend todavía no iniciaba sesión. Cumplida la integración, la aplicación dejó de consumirla y pasó a operar sobre `/api/v1` con el profesional tomado del token.
+
+La capa se mantiene publicada y documentada en el repositorio como entregable del Sprint 3, desactivable mediante la variable de entorno `FRONTEND_API_ENABLED`. El equipo decidió conservarla activa durante esta entrega y retirarla al cierre del proyecto, para no invalidar la evidencia del sprint anterior.
+
+| Contrato | Estado en el Sprint 4 | Consumido por la aplicación |
+| :--- | :--- | :---: |
+| `/api/v1/**` — contrato REST con autenticación por token | Vigente, documentado en OpenAPI | Sí |
+| `/api/frontend/**` — capa de compatibilidad sin autenticación | Publicada, en desuso | No |
+
+##### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+Al cierre de este sprint los tres artefactos del producto están publicados y operando de forma integrada:
+
+| Artefacto | Plataforma | URL | Estado |
+| :--- | :--- | :--- | :--- |
+| Landing Page | Vercel | https://clinicalsync-landing.vercel.app/ | En producción desde el Sprint 1 |
+| Aplicación web | Vercel | https://clinicalsync-frontend.vercel.app/ | Integrada al API en este sprint |
+| RESTful API | Railway | https://backclinicalsync-production.up.railway.app/swagger-ui.html | En producción desde el Sprint 3 |
+
+El despliegue continuo quedó configurado en ambas plataformas contra la rama `main` de cada repositorio, de modo que la integración de este sprint se publicó automáticamente al integrar las ramas de trabajo.
+
+**Comunicación entre dos dominios distintos.** La aplicación y el API se publican en plataformas diferentes, de modo que una petición directa del navegador al API sería una petición entre orígenes distintos y el servidor la rechazaría. En lugar de relajar la política de origen cruzado del backend —que habría significado abrir el API a cualquier sitio para resolver un problema de dos— la aplicación reescribe `/api/v1/**` hacia el API desde su propio dominio, de modo que para el navegador todas las peticiones tienen el mismo origen que la página. La reescritura se declara en `vercel.json` y tiene su equivalente para el entorno de desarrollo en `proxy.conf.mjs`.
+
+**Siembra de la historia clínica de demostración.** El Sprint 3 cerró con la base conteniendo solo el directorio de profesionales y los ocho pacientes, por lo que una aplicación ya integrada habría mostrado pantallas vacías. Este sprint incorporó un sembrador que, al arrancar el servicio, deja la historia clínica de un turno en curso: once controles de signos vitales, tres indicaciones médicas, dos traspasos SBAR y tres eventos clínicos. Las **siete alertas** y las **cuarenta y seis entradas de bitácora** que acompañan a esos datos no se siembran: las deriva el propio dominio al publicarse los eventos de los registros sembrados, lo que convierte a la siembra en una comprobación del comportamiento del sistema además de un conjunto de datos.
+
+El sembrador es idempotente —si encuentra historia clínica no vuelve a sembrar— y se ejecuta después de los sembradores de usuarios y pacientes, orden que el sprint tuvo que corregir porque la anotación que lo declaraba estaba colocada sobre la clase y no sobre el método, con lo que no surtía efecto y los sembradores corrían en orden alfabético.
+
+**Estado verificado en producción al cierre del sprint:**
+
+| Recurso | Registros |
+| :--- | ---: |
+| Pacientes | 8 |
+| Profesionales | 6 |
+| Controles de signos vitales | 11 |
+| Alertas derivadas por el dominio | 7 |
+| Indicaciones médicas | 3 |
+| Traspasos SBAR | 2 |
+| Eventos clínicos | 3 |
+| Entradas de bitácora | 46 |
+
+**Registro del despliegue de producción de la aplicación web.** Los datos siguientes provienen de la plataforma y son verificables en el panel del proyecto:
+
+| Campo | Valor |
+| :--- | :--- |
+| Estado | `READY` |
+| Entorno | `production` |
+| Rama de origen | `main` |
+| Commit desplegado | `f24fac7acab49b74c1eefd4aaf6b2724f2d70731` |
+| Mensaje del commit | `refactor(audit): read the audit trail instead of writing it` |
+| Repositorio | `Digital-Clinical-Systems/FrontClinicalSync` |
+| Fecha del despliegue | 26-11-2026 |
+
+El despliegue anterior de producción correspondía al commit `9e1d9ec` del 06-10-2026, que es el estado con el que la aplicación cerró el Sprint 2 y se mantuvo durante el Sprint 3. La diferencia entre ambos registros delimita exactamente el alcance publicado en este sprint: los catorce commits de la rama `feature/iam-login` listados en la sección 5.2.4.4.
+
+##### 5.2.4.8. Team Collaboration Insights during Sprint
+
+La observación **H-14** de la revisión docente del AV1 señaló que el trabajo de codificación debía reflejar colaboración distribuida en los repositorios del producto. El equipo respondió a esa observación en el Sprint 3 con una distribución equilibrada —entre cinco y seis commits por integrante en el repositorio del backend, uno por cada Bounded Context— y la sección 5.2.3.8 la documentó como cumplimiento del objetivo.
+
+**En este sprint esa distribución no se mantuvo, y el equipo lo registra sin matizarlo.** Los dieciséis commits de la integración, en los dos repositorios, corresponden a un solo integrante:
+
+| Desarrollador | Commits en el Sprint 4 | Repositorios |
+| :--- | ---: | :--- |
+| **YakuzaMeen (Oskar Sosa)** | 16 | `FrontClinicalSync`, `BackClinicalSync` |
+| Johancuba (Johan Huamán) | 0 | — |
+| MathiasA25 (Mathias Acuache) | 0 | — |
+| AngelValdezM (Ángel Valdez) | 0 | — |
+| JohnnyGZ41 (Johnny Ojanama) | 0 | — |
+
+El equipo analizó la causa y concluye que no fue una decisión deliberada de reparto sino la consecuencia de haber planificado mal el sprint anterior. La integración no figuraba como historia en ningún Sprint Backlog —según se explica en la sección 5.2.4.3— y, al no tener responsable asignado, quedó disponible para quien la tomara. La asumió quien detectó que bloqueaba las Validation Interviews. Es la segunda vez que el proyecto registra una concentración de autoría de este tipo: la sección 5.2.2.8 documentó la del Sprint 2, cuando un integrante completó en solitario las diez historias restantes del backlog web. En ambos casos el detonante fue el mismo, un trabajo necesario que ninguna historia cubría.
+
+La lección que el equipo extrae es que **la observación H-14 no se resuelve repartiendo commits sino repartiendo historias**: mientras el Sprint Backlog deje trabajo fuera, la distribución del código dependerá de quién detecte el hueco y no del reparto acordado. Para la entrega final el equipo asignó nominalmente los aspectos pendientes en la matriz de la sección 5.2.4.2 —las Validation Interviews, la evaluación heurística y los dos videos—, de modo que cada uno tenga responsable antes de empezar y no después.
+
+El sprint deja además una contribución al propio flujo de trabajo: la integración se verificó contra la aplicación publicada, y no contra un entorno local, antes de darse por cerrada. La sección 5.2.4.5 documenta ese recorrido de cincuenta comprobaciones, que el equipo adopta como criterio de cierre para la entrega final: una historia de la Entrega 4 no se considera completada hasta que se comprueba sobre el producto desplegado.
+
+### 5.2.5. Trazabilidad de historias, ramas e integraciones
+
+La revisión docente del AV2 observó que el informe no permitía recorrer el camino que va de una historia del Product Backlog hasta la integración que la incorpora al producto. Esta sección cierra esa observación: cada fila liga una historia con la rama donde se implementó, el commit de integración que la incorporó y la entrega que la contiene. Todos los identificadores son verificables en el historial de los repositorios listados en el Anexo C.
+
+El equipo incluye en la tabla los casos en que esa cadena está incompleta, porque una tabla de trazabilidad que solo muestra los caminos completos no sirve para auditar el proceso.
+
+#### Entrega 1 — Landing Page (Sprint 1)
+
+| Historias | Repositorio | Rama | Integración |
+| :--- | :--- | :--- | :--- |
+| US-01 a US-12, TS-09 | `Landing-Page` | `main` | Trabajo directo sobre `main`, sin ramas de funcionalidad. El repositorio no registra otras ramas |
+
+El Sprint 1 se desarrolló sin ramas de funcionalidad, lo que dejó sin evidencia de reparto el trabajo de la Landing Page. Es el antecedente directo de la observación **H-14** y la razón por la que los sprints siguientes adoptaron GitFlow.
+
+#### Entrega 2 — Frontend (Sprint 2)
+
+| Historias | Rama | Commit de integración | Release |
+| :--- | :--- | :--- | :--- |
+| US-22 — Emitir indicación médica | `feature/us-22-indicaciones-medicas` | `1753a25` | `d805b91` — *Release: Sprint 2* |
+| US-26, US-27 — Vista consolidada del paciente | `feature/us-26-vista-consolidada` | `37fa998` | `d805b91` |
+| US-28, US-29 — Priorización y alertas en la interfaz | `feature/us-28-priorizacion-alertas` | `c32137d` | `d805b91` |
+| Criterios de aceptación en Gherkin | `feature/docs-gherkin-sprint-2` | `884ccb7` | `d805b91` |
+| Corrección de los Issues #1 y #2 | `fix/issues-identificadores-internos` | `a816f35` | `7beeb16` — *Release: correcciones de issues #1 y #2* |
+
+Las diez historias restantes del backlog web descritas en la sección 5.2.2.3 **no tienen rama ni commit de integración propios**: se desarrollaron directamente sobre la rama de trabajo, fuera del compromiso del sprint. El informe ya dejaba constancia de ello en las secciones 5.2.2.4 y 5.2.2.8, y la tabla lo refleja con esta ausencia en lugar de omitir el caso.
+
+#### Entrega 3 — Backend (Sprint 3)
+
+| Historia | Rama | Integración a `develop` | Integración a `main` |
+| :--- | :--- | :--- | :--- |
+| TS-01 — Autenticación y autorización por roles | `feature/iam` | **Sin commit de integración**: la rama se publicó directamente sobre `develop` | `7143583` — *release/v1.0.0* |
+| TS-02 — Gestión de pacientes | `feature/patients` | `c080051` | `7143583` |
+| TS-03 — Registros clínicos (signos vitales) | `feature/vital-signs` | `1bcde62` | `7143583` |
+| TS-03 — Registros clínicos (eventos clínicos) | `feature/clinical-events` | `88d55de` | `7143583` |
+| TS-04 — Traspasos SBAR | `feature/handover` | `7a9e596` | `7143583` |
+| TS-05 — Indicaciones médicas | `feature/medical-orders` | `08608b4` | `7143583` |
+| TS-06 — Registro automático de trazabilidad | `feature/audit` | `1040383` | `7143583` |
+| TS-07, TS-08 — Manejo de errores y OpenAPI | *Shared Kernel*, sin rama propia | Incorporadas con el montaje inicial del proyecto | `7143583` |
+| US-28 — Soporte de backend de las alertas | `feature/alerts` | **Pull Request #1** → `58f1b60` | `7143583` |
+| Alineación del módulo IAM | `bugfix/iam-reference-implementation` | `1a3e837` | `e685c58` — *release/v1.1.0* |
+| Capa de compatibilidad para el frontend | `feature/frontend-integration` | `bd0ece6` | `e685c58` |
+
+Dos observaciones que el equipo deja registradas. La primera es que la rama `feature/iam` carece de commit de integración porque se publicó directamente sobre `develop` en lugar de sobre su propia rama, y las demás ramas se construyeron después tomando ese estado como base; el historial conserva los cinco commits de la historia, pero no el punto en que se integró. La segunda es que solo una de las once ramas del sprint se integró mediante Pull Request —la Pull Request #1, correspondiente a `feature/alerts`—, mientras que las restantes se integraron con merges locales. Ambas prácticas son válidas en GitFlow, pero solo la Pull Request deja registrada la revisión entre pares, de modo que el equipo la adopta como requisito para la entrega final.
+
+#### Entrega 4 — Aplicación completa (Sprint 4)
+
+| Historias | Repositorio | Rama | Integración a `main` |
+| :--- | :--- | :--- | :--- |
+| US-16, US-21, US-25, US-28, US-29, US-30, US-31, US-32 | `FrontClinicalSync` | `feature/iam-login` | `f24fac7` — integración por avance rápido, el historial conserva los catorce commits |
+| Siembra de la historia clínica de demostración | `BackClinicalSync` | `feature/demo-clinical-data` | `e163f4b` |
+
+La integración del frontend se realizó por avance rápido y no con un commit de fusión, de modo que los catorce commits de la rama quedan visibles de forma individual en `main` y cada paso de la migración conserva su mensaje. La relación entre cada historia y el commit concreto que la atiende se detalla en la sección 5.2.4.4.
+
+#### Informe
+
+| Capítulo | Rama | Integración |
+| :--- | :--- | :--- |
+| Capítulo II | `feature/report-chapter-2` | `baf0cbb` |
+| Capítulo III | `feature/report-chapter-3` | `0fbdd05` |
+| Capítulo IV | `feature/report-chapter-4` | `174e4bb` |
+| Capítulo V | `feature/report-chapter-5` | `a5c4b73` |
+| Correcciones de la revisión AV1 | `feature/tb1-correcciones-av1` | `5b8c947` → `a8b46a9` (*Release: TB1*) |
+| Entrega AV2 | `feature/av2` | **Pull Request #2** → `3c6a283` |
+
+#### Resumen de cobertura
+
+| Entrega | Historias | Con rama propia | Integradas por Pull Request |
+| :--- | ---: | ---: | ---: |
+| Entrega 1 — Landing Page | 13 | 0 | 0 |
+| Entrega 2 — Frontend | 12 | 4 historias en 3 ramas | 0 |
+| Entrega 3 — Backend | 8 | 6 en ramas propias, 2 en el Shared Kernel | 1 |
+| Entrega 4 — Aplicación completa | 8 | 8 en una rama | 0 |
+
+La progresión muestra que la disciplina de ramas mejoró de forma sostenida desde el Sprint 1, pero que la revisión entre pares mediante Pull Request sigue siendo la excepción. El equipo identifica esa práctica, y no la ramificación, como la que falta consolidar.
+
+### 5.2.6. Atención de los hallazgos de las revisiones docentes
+
+La revisión del AV2 observó que el informe describía correcciones sin presentar una matriz que ligara cada hallazgo con la acción, la evidencia y su estado verificado, de modo que el cierre de las quince observaciones del AV1 no podía acreditarse en conjunto. Esta sección es esa matriz. El estado no se declara por intención sino por comprobación: cada fila indica dónde está la evidencia y, cuando fue posible, cómo se verificó.
+
+#### Hallazgos de la revisión del AV1
+
+| ID | Hallazgo | Acción tomada | Evidencia | Estado |
+| :--- | :--- | :--- | :--- | :--- |
+| **H-01** | Fecha del Sprint Planning 1 inconsistente (15-04-2026 frente a una entrega de septiembre) | Se corrigió la fecha a la del planning real | Sección 5.2.1.1: `14-09-2026` | Corregido |
+| **H-02** | «Velocity» usada como dato previo del primer Sprint | Se separó capacidad comprometida de puntos completados y se declaró que no hay velocity histórica en el Sprint 1 | Sección 5.2.1.1: *«No aplica. Al ser el primer Sprint del proyecto no existe velocity histórica»* | Corregido |
+| **H-03** | Los «para» de las User Stories no siempre llegan al Business Goal | Se añadió a cada historia la columna que declara el objetivo de negocio al que contribuye | Sección 3.1: todas las US y TS cierran con su Epic y su BG | Corregido |
+| **H-04** | GitFlow declarado frente a commits directos sobre `main` | Los sprints 2, 3 y 4 trabajaron con rama por historia o por contexto; la sección 5.2.5 documenta además los casos en que no se cumplió, en lugar de afirmar un cumplimiento uniforme | Sección 5.2.5 completa | Atendido con salvedades declaradas |
+| **H-05** | El modelo DDD debe completar invariantes y ownership | Se documentaron los Bounded Context Canvases con agregado raíz, invariantes, repositorios y eventos por contexto | Sección 4.6.5 | Atendido |
+| **H-06** | Falta definir la integración entre Bounded Contexts | Se declararon los contratos de integración y se añadió un verificador automático que comprueba las reglas de dependencia en cada ejecución | Sección 4.6.6 y `tools/check-boundaries.mjs`, que revisa 83 archivos | Atendido y verificado automáticamente |
+| **H-07** | Los beneficios clínicos se presentan como resultado alcanzado | Se reescribieron como hipótesis, con una nota de alcance explícita, y se mantiene la distinción entre hipótesis construida e hipótesis verificada | Nota de alcance y sección 5.3 | Atendido |
+| **H-08** | Falta evidencia cuantitativa de las entrevistas | Se construyó la matriz hallazgo → entrevistados que lo mencionaron → frecuencia → severidad → cita | Sección 2.2.3 | Corregido |
+| **H-09** | El formulario de contacto no acredita captación real | Se declaró que la confirmación es de interfaz y no de persistencia, y se reconfirmó en el Sprint 4 | Secciones 5.2.1.5 y 5.2.4.5 | Corregido |
+| **H-10** | Revisar la denominación «AngularJS» | Se precisó que la aplicación usa Angular moderno y se explicó por qué no es AngularJS 1.x | Sección 5.1.3: *«no con AngularJS 1.x, que se encuentra sin soporte desde 2022»* | Corregido |
+| **H-11** | Separar el prototipo de entregas futuras del incremento del AV1 | El hallazgo quedó superado por los hechos: desde el Sprint 4 la aplicación web está implementada y desplegada, de modo que ya no hay diseño pendiente que pueda confundirse con funcionalidad ejecutable | Secciones 5.2.4.5 y 5.2.4.7 | Superado |
+| **H-12** | Unificar los outcomes del Lean UX con los Business Goals SMART | Los cinco Business Outcomes se reexpresaron con métrica, línea base, fórmula, fuente y horizonte, y se mapearon uno a uno con BG-01 a BG-05 | Sección 1.2.2.2, tabla de Business Outcomes | Corregido |
+| **H-13** | Respaldar la afirmación de responsive y accesibilidad con criterios verificables | Se midieron breakpoints, contraste WCAG, navegación por teclado, etiquetas y texto alternativo; en el Sprint 4 se amplió a dieciocho anchos y cinco dispositivos emulados | Secciones 5.2.1.5 y 5.2.4.5 | Corregido y ampliado |
+| **H-14** | El SCM del informe no sustituye al del producto | El Sprint 3 repartió el backend entre los cinco integrantes; el Sprint 4 no mantuvo ese reparto y la sección 5.2.4.8 lo registra con su causa en lugar de presentarlo como cumplido | Secciones 5.2.3.8 y 5.2.4.8 | Atendido en el Sprint 3, no sostenido en el Sprint 4 |
+| **H-15** | Trazabilidad completa por historia hasta el commit y el merge | Se construyó la matriz historia → rama → commit de integración → entrega, para las cuatro entregas, incluidos los casos con la cadena incompleta | Sección 5.2.5 | Corregido |
+
+**Lectura de la matriz.** Doce de los quince hallazgos están corregidos y verificables en el documento; uno quedó superado por el avance del producto; y dos conservan salvedades que el equipo prefiere declarar antes que dar por cerradas. El H-04 se atendió en la práctica pero la revisión por pares mediante Pull Request sigue siendo la excepción y no la norma. El H-14 se atendió en el Sprint 3 y no se sostuvo en el Sprint 4, por la razón que analiza la sección 5.2.4.8: la observación no se resuelve repartiendo commits sino repartiendo historias, y el trabajo de integración no figuraba en ningún Sprint Backlog.
+
+#### Observaciones de la revisión del AV2
+
+| Observación | Acción tomada | Evidencia | Estado |
+| :--- | :--- | :--- | :--- |
+| El Sprint Planning 3 conserva el rótulo «Sprint # Sprint 2» | Se corrigió el rótulo | Sección 5.2.3.1: `Sprint 3` | Corregido |
+| El backlog marca historias como completadas sin conciliar su aceptación con los puntos efectivos | Se reconciliaron las cifras del Sprint 3 con el Product Backlog y se dejó nota de la corrección; se añadió la TS-07 omitida y se restituyó el título de la TS-08 | Sección 5.2.3.1, nota de reconciliación, y sección 5.2.3.3 | Corregido |
+| No se presenta prueba extremo a extremo de la aplicación operando contra el backend persistente | Se ejecutaron cincuenta comprobaciones sobre la aplicación publicada contra el API en producción | Sección 5.2.4.5 | Corregido |
+| Faltan pruebas contrastables de respuestas HTTP, validaciones, autorización y persistencia | Se ejecutaron dieciocho pruebas de contrato con sus códigos de respuesta | Sección 5.2.4.5, tabla de pruebas de contrato | Corregido |
+| No se aportan resultados de pruebas responsive por resolución ni verificación de la navegación de la Landing hacia la aplicación | Se midieron dieciocho anchos y cinco dispositivos; la verificación de la navegación encontró que el enlace no existía y el Sprint 4 lo incorporó | Sección 5.2.4.5, pruebas de la Landing Page | Corregido, con un defecto detectado y resuelto |
+| El reporte no enlaza cada historia con Pull Request, revisión, prueba y merge | Se construyó la matriz de trazabilidad de las cuatro entregas | Sección 5.2.5 | Corregido |
+| Falta la matriz AV1 → acción → evidencia → estado verificado | Es la matriz de esta misma sección | Sección 5.2.6 | Corregido |
+| Las figuras requieren vincularse con historia, operación, respuesta y fecha de prueba | Las figuras del Sprint 4 llevan pie que indica qué historia ilustran y qué operación muestran | Sección 5.2.4.5 | Corregido para el Sprint 4 |
+| Falta una matriz de estado por entregable y un resumen consolidado de pendientes | Es la sección siguiente | Sección 5.2.7 | Corregido |
+| Las entrevistas de validación y la evaluación heurística están pendientes | Los instrumentos quedaron redactados y listos para aplicar, con protocolo, libreto, enunciados literales y plantillas de registro; la ejecución está asignada | Secciones 5.3.1 a 5.3.3 | Instrumento listo, ejecución pendiente |
+| Los apartados audiovisuales no ofrecen evidencia suficiente | Pendiente | — | Pendiente |
+
+### 5.2.7. Estado consolidado de los entregables
+
+Esta sección reúne en un solo lugar el estado de cada entregable del proyecto, para que no haya que recorrer el informe para saber qué está construido, qué está verificado y qué falta. Se distingue deliberadamente entre **construido** —existe y está desplegado— y **verificado** —se comprobó su funcionamiento y la comprobación está documentada—, porque esa diferencia es la que las revisiones anteriores señalaron una y otra vez.
+
+| Entregable | Construido | Desplegado | Verificado | Dónde consta |
+| :--- | :---: | :---: | :---: | :--- |
+| Landing Page | Sí | Sí | Sí: 18 anchos, 5 dispositivos, formulario, i18n y navegación hacia la aplicación | 5.2.1.5, 5.2.4.5 |
+| Aplicación web (20 historias del backlog web) | Sí | Sí | Sí: 50 comprobaciones extremo a extremo sobre el producto publicado | 5.2.4.5 |
+| RESTful API (8 contextos, TS-01 a TS-08) | Sí | Sí | Sí: 18 pruebas de contrato con códigos de respuesta | 5.2.3.5, 5.2.4.5 |
+| Inicio de sesión y autorización por rol | Sí | Sí | Sí: token, firma, rol y expiración | 5.2.4.4, 5.2.4.5 |
+| Integración aplicación ↔ API | Sí | Sí | Sí: ninguna petición a la capa de compatibilidad | 5.2.4.5 |
+| Documentación OpenAPI | Sí | Sí | Sí: consumida sin cambios por el cliente | 5.2.3.6, 5.2.4.6 |
+| Trazabilidad automática (bitácora) | Sí | Sí | Sí: 57 entradas derivadas por el servidor, sin escritura del cliente | 5.2.4.5 |
+| Pruebas unitarias del frontend | Sí | — | Sí: 77 de 77 | 5.2.2.4 |
+| Verificador de fronteras entre contextos | Sí | — | Sí: 83 archivos sin violaciones | 4.6.6 |
+| Validation Interviews | Instrumento listo | — | Ejecutada| 5.3.1, 5.3.2 |
+| Evaluación heurística | Instrumento listo | — | Ejecutada | 5.3.3 |
+| Video About-the-Product | Si | — | Si | 5.4 |
+| Video About-the-Team | Si| — | Si | Sección final |
 
 
 ### 5.3. Validation Interviews
-
-Las secciones 1.2.2.3 y la nota de alcance de esta entrega establecen que los beneficios clínicos de ClinicalSync son hipótesis derivadas de las entrevistas de descubrimiento y no resultados alcanzados. Las Validation Interviews son el instrumento con el que esas hipótesis se contrastan contra el producto construido, y se distinguen de las entrevistas del Capítulo II en su propósito: aquellas buscaban **entender el problema**; estas buscan **comprobar si la solución lo resuelve**.
-
-**Estado al cierre del Sprint 2.** No se han ejecutado todavía. La situación cambió respecto del Sprint 1: la aplicación web está ahora desplegada y sus diez secciones son recorribles, de modo que las tareas de la tabla siguiente **ya tienen una interfaz sobre la que ejecutarse**. Lo que todavía no existe es la condición que las hace concluyentes: la aplicación consume datos ficticios de un servicio de solo lectura (sección 5.2.2.6), sin persistencia entre sesiones, por lo que un participante no puede trabajar con los pacientes de su propio turno ni retomar un registro al día siguiente. Medir tiempos de tarea sobre datos ficticios produciría cifras que no se pueden contrastar contra la línea base declarada en las entrevistas de descubrimiento. El equipo decide, en consecuencia, ejecutar las entrevistas de las hipótesis 1 a 5 cuando el incremento cuente con los servicios web previstos en la Entrega 3, y adelantar en el siguiente sprint únicamente la hipótesis 6, que se contrasta sobre la Landing Page y el flujo de contratación ya publicados. Esta sección documenta el **diseño** de las entrevistas; sus resultados se incorporarán cuando se ejecuten.
 
 #### 5.3.1. Diseño de entrevistas
 
@@ -4655,25 +5300,532 @@ Las secciones 1.2.2.3 y la nota de alcance de esta entrega establecen que los be
 
 | Segmento | Tarea | Hipótesis que contrasta | Métrica observada |
 | :--- | :--- | :--- | :--- |
-| Personal de enfermería | Registrar los signos vitales de un paciente junto a la cama | H1 · BG-04 | Tiempo hasta guardar, número de toques, errores de ingreso |
-| Personal de enfermería | Emitir un traspaso SBAR al cierre del turno | H2 · BG-02 | Secciones completadas sin ayuda, tiempo total, omisiones |
-| Personal de enfermería | Localizar el traspaso recibido y acusar recibo | H2 · BG-02 | Éxito o fracaso sin ayuda, pasos hasta encontrarlo |
+| Personal de enfermería | Registrar los signos vitales de un paciente junto a la cama | H2 · BG-04 | Tiempo hasta guardar, número de toques, errores de ingreso |
+| Personal de enfermería | Emitir un traspaso SBAR al cierre del turno | H1 · BG-02 | Secciones completadas sin ayuda, tiempo total, omisiones |
+| Personal de enfermería | Localizar el traspaso recibido y acusar recibo | H1 · BG-02 | Éxito o fracaso sin ayuda, pasos hasta encontrarlo |
 | Médico especialista | Evaluar el estado de un paciente desde la vista consolidada | H3 · BG-03 | Tiempo hasta tener la información completa, fuentes adicionales consultadas |
-| Médico especialista | Identificar al paciente de mayor riesgo del servicio | H4 · BG-03 | Acierto, tiempo de decisión |
-| Ambos | Determinar quién registró una acción y a qué hora | H5 · BG-05 | Éxito sin ayuda, pasos hasta la bitácora |
+| Médico especialista | Identificar al paciente de mayor riesgo del servicio | H5 · BG-03 | Acierto, tiempo de decisión |
+| Ambos | Determinar quién registró una acción y a qué hora | H4 · BG-05 | Éxito sin ayuda, pasos hasta la bitácora |
 | Prospecto institucional | Explicar con sus palabras qué ofrece ClinicalSync tras recorrer la landing page | H6 · BG-01 | Precisión del resumen, localización del llamado a la acción |
+
+Las hipótesis se citan con la numeración de la sección 1.2.2.3. La versión entregada en el AV2 intercambiaba H1 con H2 y H4 con H5 en esta tabla, mientras que los objetivos de negocio sí correspondían; la numeración se corrigió para que ambas secciones puedan cruzarse.
 
 **Criterio de comparación.** Para las tareas de enfermería y de consulta médica, el tiempo medido se contrasta contra la práctica actual declarada en las entrevistas de descubrimiento: entre 10 y 15 minutos por paciente para consolidar información, según la Entrevista 1 del segmento de médicos (sección 2.2.2), que es la línea base de BG-03. Una herramienta que no mejore ese tiempo no cumple la condición de adopción que los cinco entrevistados declararon: que la solución reste trabajo antes de agregar funciones.
 
 **Preguntas de cierre.** Tras las tareas se pregunta qué resultó más lento de lo esperado, qué información faltó en pantalla, en qué momento del turno usarían la herramienta y qué haría que dejaran de usarla. La última es deliberada: identifica el motivo de abandono, que es más informativo que la satisfacción declarada.
 
+**Protocolo operativo de la sesión.** Las entrevistas se ejecutan sobre la aplicación publicada —no sobre una copia local ni sobre un prototipo—, de modo que lo que el participante registre persista y quede atribuido a su sesión. El entrevistador prepara lo siguiente antes de empezar:
+
+| Elemento | Valor |
+| :--- | :--- |
+| Aplicación | https://clinicalsync-frontend.vercel.app/ |
+| Landing Page (solo para la tarea del prospecto) | https://clinicalsync-landing.vercel.app/ |
+| Credencial para las tareas de enfermería | usuario `enf-001`, contraseña `ClinicalSync2026` |
+| Credencial para las tareas médicas | usuario `med-001`, contraseña `ClinicalSync2026` |
+| Credencial para la tarea de trazabilidad | usuario `coord-001`, contraseña `ClinicalSync2026` |
+| Paciente de referencia | Lucia Mendoza Rivas — UCI Cardiovascular, Cama 1 |
+| Duración prevista | 25 a 35 minutos |
+| Registro | Grabación de pantalla con audio, previa autorización del participante |
+
+Las credenciales son de demostración y los datos del servicio son ficticios: ningún dato de paciente real interviene en la sesión, y así se le declara al participante antes de comenzar.
+
+**Libreto del entrevistador.** Se reproduce literalmente para que las sesiones sean comparables entre sí, que es la condición para agregar sus resultados.
+
+
+**Enunciados literales de las tareas.** Cada uno se lee tal cual, sin añadir contexto:
+
+| # | Segmento | Enunciado que se lee al participante |
+| :---: | :--- | :--- |
+| T1 | Enfermería | «Acabás de tomarle los signos a Lucia Mendoza: presión 150 sobre 95, frecuencia 102, saturación 92, temperatura 37.8. Registralo.» |
+| T2 | Enfermería | «Termina tu turno y le entregás el paciente a Daniel Figueroa. Dejale el traspaso.» |
+| T3 | Enfermería | «Entrás de turno. Fijate si alguien te dejó un traspaso y confirmá que lo recibiste.» |
+| T4 | Médico | «Te llaman por Lucia Mendoza. Decime cómo está y qué tiene indicado.» |
+| T5 | Médico | «De todos los pacientes del servicio, ¿a cuál irías a ver primero?» |
+| T6 | Enfermería / Médico | «Este registro de signos vitales: ¿quién lo hizo y a qué hora?» |
+| T7 | Prospecto | «Recorré este sitio y contame con tus palabras qué ofrece y a quién.» |
+
 #### 5.3.2. Registro de entrevistas
 
-*(Sección por completar cuando las entrevistas se ejecuten. Cada registro seguirá el formato de la sección 2.2.2: datos del participante, enlace al video, timing, duración y resumen de lo observado, más la tabla de tiempos y errores por tarea.)*
+*Pendiente de ejecución.* Las entrevistas están diseñadas y sus instrumentos listos; su ejecución está asignada en la matriz de la sección 5.2.4.2. Esta sección se completa con los resultados siguiendo el formato que se fija a continuación, idéntico en estructura al de la sección 2.2.2 para que ambas rondas sean comparables.
+
+### Entrevista 1: Natalia Dávila
+
+| Campo | Detalle |
+|---|---|
+| **Entrevistado** | Natalia Dávila |
+| **Imagen** | ![Natalia Dávila](assets/chapter-5/validation-interview/Screenshot%202026-11-30%20222229.png) |
+| **Edad** | 25 |
+| **Ocupación** | Enfermera del turno de día |
+| **Link** | [Entrevista 1 – Natalia Dávila](https://upcedupe-my.sharepoint.com/personal/u20261d993_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20261d993_upc_edu_pe%2FDocuments%2FENTREVISTA%20DE%20VALIDACIÓN%20-%20ANGEL%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E7a9797a8-934d-4df3-94e2-eaebdae9424c) |
+| **Resumen** | La entrevistada registra casi todo en papel: la hoja de funciones vitales se deja frente a la cama y luego se transcribe al sistema. Si un paciente se descompensa, se entera porque un familiar u otro personal de salud viene a avisarle, y no cuenta con una herramienta para ordenar a los pacientes por gravedad. Del panel de turno destacó la información de pacientes activos, pacientes críticos, alertas sin cerrar y tareas pendientes, y lo describió como un sistema limpio y fácil de entender. Consideró rápido el formulario de **signos vitales** (presión, frecuencia cardíaca, saturación y temperatura) y valoró que la alerta se genere automáticamente según los rangos. En **Indicaciones médicas** verificó que se vean medicamento, dosis y frecuencia, que los pacientes sin cumplimiento queden como pendientes y que se registre la administración con el nombre de la enfermera. Como oportunidades de mejora señaló: (1) agregar **frecuencia respiratoria** y **escala del dolor** al formulario, por su importancia en cardiología; (2) unificar el idioma de las alertas, ya que algunas aparecen en inglés (por ejemplo, "out of threshold") y otras en español, y permitir elegir el idioma; (3) corregir el mensaje de cambio de rol de la barra superior, que aparece de forma intermitente y confunde. Calificó el producto con **4/5**, indicó que sí lo usaría en su turno y que con los ajustes llegaría a **5/5**. |
+
+---
+
+### Entrevista 2: Eriol Jared Constantine Huaytalla Robles
+
+| Campo | Detalle |
+|---|---|
+| **Entrevistado** | Eriol Jared Constantine Huaytalla Robles |
+| **Imagen** | ![Eriol Huaytalla](assets/chapter-5/validation-interview/Screenshot%202026-11-30%20222300.png) |
+| **Edad** | 22 |
+| **Ocupación** | Enfermero/a especialista en UCI Cardiovascular (monitoreo de pacientes críticos y cambios de guardia) |
+| **Link** | [Entrevista 2 – Eriol Huaytalla]() |
+| **Resumen** | El entrevistado trabaja con mucho papeleo y libretas; lo que más le complica es el tiempo perdido transcribiendo datos a mano y que la información verbal se pierde en el cambio de turno. Del **panel principal de camas** valoró el uso de colores para identificar rápidamente quién está crítico o estable, y lo describió como moderno y limpio. Usó principalmente las **tarjetas de pacientes** y el **traspaso SBAR**: le resultó muy intuitivo registrar signos vitales directamente desde la tarjeta sin abrir varias pestañas. Destacó que el formato estructurado del SBAR, con alertas críticas y medicación cargadas automáticamente, hace el cambio de guardia más rápido y seguro. Como dificultades, los **botones grises** le generaron duda (no sabía si estaban inactivos o era parte del diseño) y tardó unos segundos en ubicar el botón para ver el **monitoreo completo**. Propuso agregar un **modo oscuro** para guardias de madrugada y un **sonido específico para alertas críticas**. Calificó el producto con **5/5**, indicó que lo usaría totalmente porque reduce la carga administrativa y que lo recomendaría a sus compañeros del hospital. |
 
 #### 5.3.3. Evaluaciones según heurísticas
 
-*(Sección por completar. La evaluación heurística de la aplicación web se realizará sobre el incremento desplegado, de forma independiente de las entrevistas con usuarios, y registrará los problemas encontrados con su severidad y la heurística vulnerada.)*
+Esta sección contiene el proceso de evaluación de las sesiones de validación basado en heurísticas, considerando heurísticas de usabilidad, arquitectura de información e inclusive design de la experiencia propuesta. La estructura sigue el formato del *Anexo D. Formato para Evaluación de User Experience según Heurísticas*.
+
+La evaluación combina dos fuentes: (1) lo observado y declarado por las dos participantes de las sesiones de validación de la sección 5.3.2, y (2) la revisión del equipo sobre el producto publicado y los defectos documentados durante el desarrollo. Cada problema indica su origen.
+
+---
+
+### UX Heuristics & Principles Evaluation
+**Usability – Inclusive Design – Information Architecture**
+
+| | |
+| :--- | :--- |
+| **CARRERA** | Ingeniería de Software |
+| **CURSO** | Desarrollo de Aplicaciones Open Source (1ASI0729) |
+| **SECCIÓN** | NRC 7747 |
+| **PROFESORES** | Todos (Ivan Robles Fernández) |
+| **AUDITOR** | Digital Clinical System (Sosa Soto, Acuache Lucas, Valdez Melo, Huamán Cuba, Ojanama Abanto) |
+| **CLIENTE(S)** | **P1:** Eriol Huaytalla robles, enfermero especialista, UCI Cardiovascular.<br>**P2:** Nathalia Dávila, enfermera del turno de día, UCI Cardiovascular. |
+
+#### Participantes de las sesiones
+
+| Código | Participante | Segmento | Entrevistador | Fecha | Enlace al video |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| P1 | Eriol Huaytalla | Personal de enfermería cardiovascular | Johnny Ojanama | 30/11/2026 | [Enlace](https://upcedupe-my.sharepoint.com/personal/u20231f412_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20231f412_upc_edu_pe%2FDocuments%2FEntrevista%20validacion%20ClinicalSync%20-%20Eriol%20Huaytalla%20robles%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2Ea0cf12cd-f47e-408a-8fe1-f5683dd0b8e7)|
+| P2 | Nathalia Dávila | Personal de enfermería cardiovascular | Angel Valdes | 30/11/2026 | [Enlace](https://upcedupe-my.sharepoint.com/personal/u20261d993_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20261d993_upc_edu_pe%2FDocuments%2FENTREVISTA%20DE%20VALIDACIÓN%20-%20ANGEL%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E7fa702ec-4644-40a6-a2e7-8e90c79c6b24) |
+
+**Limitaciones de la muestra, declaradas por el equipo:**
+
+- Las dos participantes pertenecen al segmento de enfermería. No se pudo entrevistar a un médico especialista ni a un prospecto institucional, por lo que las tareas de consulta médica (T4, T5) y de la Landing Page (T7) no se contrastaron con usuarios.
+- Nathalia Dávila también participó en las entrevistas de descubrimiento (sección 2.2.2, Entrevista 3). El criterio de selección de la sección 5.3.1 pedía participantes sin participación previa; el equipo no pudo cumplirlo y lo declara. Su valoración puede estar influida por su conocimiento previo del proyecto.
+- Las sesiones fueron entrevistas guiadas por preguntas abiertas y no tareas cronometradas, por lo que no se midieron tiempos, pasos ni errores. Los problemas de esta evaluación provienen de lo que las participantes dijeron y de lo que el equipo observó, no de mediciones.
+- Con dos participantes, ningún hallazgo puede considerarse concluyente por sí solo. Se indica cuántas participantes coincidieron en cada problema.
+
+---
+
+### SITE o APP A EVALUAR
+
+**ClinicalSync** (Digital Clinical System):
+
+- Landing Page: https://clinicalsync-landing.vercel.app/
+- Aplicación web: https://clinicalsync-frontend.vercel.app/
+- RESTful API (solo como origen de datos y mensajes que llegan a la interfaz): https://backclinicalsync-production.up.railway.app/swagger-ui.html
+
+### TAREAS A EVALUAR
+
+El alcance de esta evaluación incluye la revisión de la usabilidad de las siguientes tareas. 
+
+1. Iniciar sesión con una cuenta de demostración y reconocer el panel del turno (P1, P2).
+2. Registrar los signos vitales de un paciente (P1, P2).
+3. Revisar la lista de prioridad de pacientes y las alertas generadas (P1, P2).
+4. Consultar las indicaciones médicas y registrar su cumplimiento (P2).
+5. Consultar el resumen del paciente con la evolución (P2).
+6. Emitir un traspaso SBAR con el pre-llenado de lo registrado (P1).
+7. Localizar el traspaso recibido y acusar recibo.
+8. Determinar quién registró una acción y a qué hora, desde la bitácora.
+9. Recorrer la Landing Page y explicar qué ofrece ClinicalSync.
+10. Contratar un plan desde la página de contratación de la Landing Page.
+
+
+---
+
+### ESCALA DE SEVERIDAD
+
+Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
+
+| Nivel | Descripción |
+| :---: | :--- |
+| **1** | Problema superficial: puede ser fácilmente superado por el usuario o ocurre con muy poca frecuencia. No necesita ser arreglado a no ser que exista disponibilidad de tiempo. |
+| **2** | Problema menor: ocurre un poco más frecuentemente o es un poco más difícil de superar para el usuario. Se le debería asignar una prioridad baja resolverlo de cara al siguiente release. |
+| **3** | Problema mayor: ocurre frecuentemente o los usuarios no son capaces de resolverlos. Es importante que sean corregidos y se les debe asignar una prioridad alta. |
+| **4** | Problema muy grave: un error de gran impacto que impide al usuario continuar con el uso de la herramienta. Es imperativo que sea corregido antes del lanzamiento. |
+
+> **Criterio adicional del dominio clínico.** Todo problema que pueda derivar en que un dato quede atribuido a quien no lo produjo, o en que un valor fuera de umbral pase inadvertido, se clasifica como **nivel 4** con independencia de su frecuencia, porque su consecuencia no es de usabilidad sino de seguridad del paciente.
+
+
+---
+
+### TABLA RESUMEN
+
+| # | Problema | Escala de severidad | Heurística/Principio violada(o) | Origen | Estado |
+| :---: | :--- | :---: | :--- | :--- | :--- |
+| 1 | La columna de responsable mostraba el identificador numérico del profesional y la lista de enfermeros entrantes aparecía vacía, lo que impedía emitir y acusar un traspaso | 4 | Usability: Correspondencia entre el sistema y el mundo real<br>Usability: Prevención de errores | Equipo (Sprint 4) | Corregido |
+| 2 | El formulario de signos vitales no incluye frecuencia respiratoria ni escala del dolor | 3 | Usability: Correspondencia entre el sistema y el mundo real<br>Information Architecture: Is it complete? | Sesión (P2) | Abierto |
+| 3 | Algunas alertas y el borrador SBAR aparecen en inglés (por ejemplo "out of threshold", `CRITICAL`) y con palabras sin tilde, mezcladas con textos en español | 3 | Usability: Consistencia y estándares<br>Inclusive Design: Proporciona opciones de idioma | Sesión (P2) y Equipo | Abierto |
+| 4 | Las alertas críticas son solo visuales; no hay sonido ni aviso fuera de la pantalla, y el personal no está frente a ella todo el turno | 3 | Usability: Visibilidad del estado del sistema<br>Inclusive Design: Proporciona múltiples canales de percepción | Sesión (P1) | Abierto |
+| 5 | La bitácora se ofrecía en el menú a cuatro perfiles, pero solo cargaba datos para coordinación y auditoría: enfermería y medicina abrían una pantalla vacía | 3 | Usability: Visibilidad del estado del sistema<br>Usability: Consistencia y estándares | Equipo (Sprint 4) | Corregido |
+| 6 | La vista de alertas mostraba el identificador técnico del origen (`vital-sign:...`) en lugar de una descripción legible | 3 | Usability: Correspondencia entre el sistema y el mundo real | Equipo (Issue #1) | Corregido |
+| 7 | La bitácora exponía el identificador interno del paciente en la columna de recurso afectado | 3 | Usability: Correspondencia entre el sistema y el mundo real<br>Information Architecture: Is it understandable? | Equipo (Issue #2) | Corregido |
+| 8 | La confirmación del formulario de contacto de la Landing Page es solo de interfaz: no persiste ni envía la solicitud | 3 | Usability: Visibilidad del estado del sistema | Equipo | Abierto |
+| 9 | La *Recomendación* del borrador SBAR es un texto fijo aun cuando el paciente está en riesgo crítico con alertas abiertas | 3 | Usability: Prevención de errores<br>Usability: Correspondencia entre el sistema y el mundo real | Equipo | Por verificar |
+| 10 | El diseño adaptable y la accesibilidad solo se verificaron en la Landing Page; en la aplicación (uso en tablet junto a la cama) no hay evidencia | 3 | Inclusive Design: Proporciona experiencias comparables<br>Usability: Flexibilidad y eficiencia de uso | Equipo | Abierto |
+| 11 | Antes del Sprint 4 la Landing Page no tenía ningún enlace a la aplicación publicada | 3 | Information Architecture: Is it findable?<br>Usability: Consistencia y estándares | Equipo (Sprint 4) | Corregido |
+| 12 | En Indicaciones aparece a veces un mensaje sobre un cambio de rol en la barra superior y a veces no | 2 | Usability: Consistencia y estándares<br>Usability: Visibilidad del estado del sistema | Sesión (P2) | Por verificar |
+| 13 | Los botones grises no dejan claro si están inactivos o si es parte del diseño | 2 | Usability: Visibilidad del estado del sistema<br>Usability: Reconocimiento antes que recuerdo | Sesión (P1) | Por verificar |
+| 14 | No hay selector de idioma en la aplicación; las participantes señalan que no todo el personal domina el inglés | 2 | Inclusive Design: Proporciona opciones de idioma | Sesión (P2) y Equipo | Abierto |
+| 15 | La búsqueda de paciente de la barra superior y la ruta de migas están diseñadas (4.2.4 y 4.2.5) pero no hay evidencia de que estén implementadas | 2 | Information Architecture: Is it findable?<br>Usability: Reconocimiento antes que recuerdo | Equipo | Por verificar |
+| 16 | La página de contratación simula el pago; el usuario podría creer que la transacción es real | 2 | Usability: Visibilidad del estado del sistema<br>Inclusive Design: Is it trustworthy? | Equipo | Por verificar |
+| 17 | El botón para ver el monitoreo completo del paciente tardó unos segundos en encontrarse | 1 | Information Architecture: Is it findable? | Sesión (P1) | Abierto |
+| 18 | No existe modo oscuro para las guardias de madrugada | 1 | Inclusive Design: Proporciona opciones de visualización | Sesión (P1) | Abierto |
+
+---
+
+### ASPECTOS POSITIVOS OBSERVADOS EN LAS SESIONES
+
+La evaluación también registra lo que funcionó, porque indica qué decisiones de diseño deben conservarse.
+
+| Aspecto | Qué dijeron las participantes | Heurística/Principio que cumple |
+| :--- | :--- | :--- |
+| Panel del turno | P1: los colores permiten ver rápido quién está crítico o estable; se ve moderno y limpio. P2: se entiende rápido, con pacientes activos, críticos, alertas sin cerrar y tareas pendientes. | Usability: Visibilidad del estado del sistema<br>Usability: Diseño estético y minimalista |
+| Registro de signos vitales | P1: es intuitivo registrar directo desde la tarjeta del paciente sin abrir pestañas. P2: el formulario es rápido y el sistema calcula el nivel según los rangos y genera la alerta solo. | Usability: Flexibilidad y eficiencia de uso<br>Usability: Prevención de errores |
+| Traspaso SBAR | P1: el formato estructurado, con alertas críticas y medicación incorporadas automáticamente, hace el cambio de guardia más rápido y seguro. | Usability: Reconocimiento antes que recuerdo |
+| Lista de prioridad | P2: antes no tenían nada para ordenar a los pacientes por gravedad; la atención se siente más personalizada. | Usability: Correspondencia entre el sistema y el mundo real |
+| Indicaciones y cumplimiento | P2: se ven medicamentos, dosis y frecuencia; los pendientes quedan marcados y el cumplimiento queda con el nombre de la enfermera. | Usability: Visibilidad del estado del sistema<br>Information Architecture: Is it understandable? |
+| Resumen del paciente | P2: ve en una sola pantalla el diagnóstico, los gráficos de evolución, las alertas y las indicaciones. | Information Architecture: Is it findable? |
+
+**Valoración final.** P1: 5 sobre 5; P2: 4 sobre 5. Ambas dicen que la usarían en su trabajo. P2 indica que llegaría a 5 si se aplican los ajustes de los problemas #2, #3 y #12.
+
+---
+
+### DESCRIPCIÓN DE PROBLEMAS
+
+**PROBLEMA #1: Identificador numérico en lugar del nombre del profesional y lista de enfermeros entrantes vacía**
+
+*Severidad:* 4
+*Heurística violada:* Usability - Correspondencia entre el sistema y el mundo real; Usability - Prevención de errores
+*Origen:* Equipo (Sprint 4)
+
+*Problema:*
+Tras integrar la aplicación con el API, la sesión exponía como identificador del profesional su nombre de usuario, mientras que los registros clínicos nombran a las personas por el identificador numérico que asigna el backend. El directorio, además, filtraba por un campo `active` que el API no devuelve. La columna de responsable mostraba un número y la lista de enfermeros entrantes aparecía vacía: ningún traspaso podía emitirse ni acusarse. Por el criterio del dominio clínico (atribución incorrecta de un dato) se clasifica como nivel 4.
+
+Recomendación:
+Mantener un único identificador de persona en todo el sistema (el del API) y mostrar siempre el nombre y el rol. Confirmar que ninguna pantalla muestra identificadores numéricos.
+
+---
+
+**PROBLEMA #2: El formulario de signos vitales no incluye frecuencia respiratoria ni escala del dolor**
+
+*Severidad:* 3
+*Heurística violada:* Usability - Correspondencia entre el sistema y el mundo real; Information Architecture - Is it complete?
+*Origen:* Sesión (P2)
+
+*Problema:*
+P2 señaló que al formulario le faltan la frecuencia respiratoria y la escala del dolor, que considera muy importantes en cardiología. El formulario actual solo registra presión arterial, frecuencia cardíaca, saturación y temperatura. El hallazgo contradice además el glosario de la sección 2.5, que define los signos vitales incluyendo la frecuencia respiratoria, y el criterio de éxito de la hipótesis H2, que exige registrar sin omitir métricas fundamentales. Se clasifica como 3 porque obliga al personal a anotar esos datos por otro medio, que es justamente el papel que el producto busca reemplazar.
+
+<div align="center">
+  <img src="assets/chapter-5/heuristics/heuristics_2.png" alt="h1" width="800"/>
+
+*Recomendación:*
+Incorporar la frecuencia respiratoria como parámetro obligatorio, con su rango fisiológico y su aporte al nivel de riesgo, y evaluar la escala del dolor como campo opcional con valores de 0 a 10. Ajustar el Value Object y las pruebas del dominio en consecuencia.
+
+
+---
+
+**PROBLEMA #3: Alertas y borrador SBAR con idiomas mezclados y sin tildes**
+
+*Severidad:* 3
+*Heurística violada:* Usability - Consistencia y estándares; Inclusive Design - Proporciona opciones de idioma
+*Origen:* Sesión (P2) y Equipo
+
+*Problema:*
+P2 observó que algunas alertas salen en inglés (por ejemplo "out of threshold") mientras el resto aparece en español. La revisión del equipo encontró lo mismo en el borrador SBAR pre-llenado: el nivel de riesgo aparece como `CRITICAL`, hay abreviaturas ("T 39.4 C", "alerta(s)") y palabras sin tilde ("Ultimo control", "Evaluacion", "bitacora", "segun"). Contradice la convención de la sección 4.2.2, según la cual toda la interfaz visible se rotula en español con el vocabulario del dominio. Son textos que el profesional lee en situaciones urgentes y que el enfermero entrega al turno siguiente.
+
+<div align="center">
+  <img src="assets/chapter-5/heuristics/heuristics_3.png" alt="h1" width="800"/>
+
+  <div align="center">
+  <img src="assets/chapter-5/heuristics/heuristics_4.png" alt="h2" width="800"/>
+
+*Recomendación:*
+Traducir los motivos de alerta y los niveles de riesgo a etiquetas en español ("Crítico", "Alto", "Moderado", "Estable") en el dominio, antes de que lleguen a la vista. Respetar tildes y unidades ("°C") y los plurales ("3 alertas sin cerrar").
+
+---
+
+**PROBLEMA #4: Alertas críticas solo visuales**
+
+*Severidad:* 3
+*Heurística violada:* Usability - Visibilidad del estado del sistema; Inclusive Design - Proporciona múltiples canales de percepción
+*Origen:* Sesión (P1)
+
+*Problema:*
+P1 propone un sonido específico para las alertas críticas. Hoy la alerta solo se ve si el profesional está mirando la pantalla; las entrevistas de descubrimiento mostraron que el personal atiende junto a la cama y no frente a un equipo fijo (hallazgo H-A). Una alerta crítica que depende de que alguien mire puede pasar inadvertida. No se clasifica como 4 porque el panel sí destaca los pacientes críticos y el contador de alertas sin cerrar, pero el riesgo existe en el trabajo real.
+
+<div align="center">
+  <img src="assets/chapter-5/heuristics/heuristics_5.png" alt="h3" width="800"/>
+
+*Recomendación:*
+Añadir un aviso sonoro diferenciado para las alertas críticas, con opción de silenciarlo, y complementarlo con un indicador persistente visible desde cualquier pantalla.
+
+---
+
+**PROBLEMA #5: Bitácora vacía para enfermería y medicina**
+
+*Severidad:* 3
+*Heurística violada:* Usability - Visibilidad del estado del sistema; Usability - Consistencia y estándares
+*Origen:* Equipo (Sprint 4)
+
+<div align="center">
+  <img src="assets/chapter-5/heuristics/heuristics_6.png" alt="h4" width="800"/>
+
+*Recomendación:*
+Cargar la bitácora para los cuatro perfiles; si se restringe, ocultar la opción del menú o explicar el motivo en pantalla. Documentar la regla de autorización en el informe.
+
+---
+
+**PROBLEMA #6: Identificador técnico del origen en la vista de alertas**
+
+*Severidad:* 3
+*Heurística violada:* Usability - Correspondencia entre el sistema y el mundo real
+*Origen:* Equipo (Issue #1)
+
+*Problema:*
+La vista de alertas mostraba el origen en formato técnico (`vital-sign:...`), ajeno al vocabulario del personal clínico de la sección 2.5. Reportado por Ojanama Abanto.
+
+<div align="center">
+  <img src="assets/chapter-5/heuristics/heuristics_3.png" alt="h5" width="800"/>
+
+*Recomendación:*
+La descripción la construye el agregado `Alert`. Confirmar que todas las alertas, incluidas las originadas por eventos clínicos, muestran un motivo en lenguaje del turno (ver también el problema #3).
+
+---
+
+**PROBLEMA #7: Identificador interno del paciente en la bitácora**
+
+*Severidad:* 3
+*Heurística violada:* Usability - Correspondencia entre el sistema y el mundo real; Information Architecture - Is it understandable?
+*Origen:* Equipo (Issue #2)
+
+*Problema:*
+La columna de recurso afectado exponía el identificador interno del paciente, un dato sin significado para el usuario. Reportado por Acuache Lucas.
+
+<div align="center">
+  <img src="assets/chapter-5/heuristics/heuristics_6.png" alt="h6" width="800"/>
+
+*Recomendación:*
+La traducción a una etiqueta legible vive en el agregado `AuditLog`. Verificar que, tras la integración con el API, ninguna entrada vuelve a mostrar identificadores internos.
+
+---
+
+**PROBLEMA #8: La confirmación del formulario de contacto no corresponde a un envío real**
+
+*Severidad:* 3
+*Heurística violada:* Usability - Visibilidad del estado del sistema
+*Origen:* Equipo
+
+*Problema:*
+Al enviar el formulario de contacto, la Landing Page muestra un mensaje de confirmación, pero la solicitud no se persiste ni llega a ningún servicio de destino. Un visitante cree haber solicitado una demostración sin que quede registrada, y el objetivo BG-01 (50 solicitudes en 4 meses) no puede medirse.
+
+*Recomendación:*
+Conectar el formulario a un endpoint del API o, mientras no exista, indicar que se trata de una demostración y ofrecer un canal de contacto alterno (correo).
+
+---
+
+**PROBLEMA #9: Recomendación fija en el borrador SBAR**
+
+*Severidad:* 3
+*Heurística violada:* Usability - Prevención de errores; Usability - Correspondencia entre el sistema y el mundo real
+*Origen:* Equipo
+
+*Problema:*
+La sección *Recomendación* del borrador es un texto fijo ("Mantener el control según el intervalo definido y registrar cualquier cambio…") aun cuando la sección *Evaluación* indica riesgo crítico y alertas sin cerrar. La contradicción puede llevar a emitir un traspaso que recomienda seguir la rutina de un paciente que requiere atención. El informe afirma que el borrador "no contiene texto fijo", lo cual no se cumple en esta sección. Las participantes no se refirieron a este punto.
+
+*Recomendación:*
+Componer la recomendación según el nivel de riesgo (por ejemplo, "Revisar de inmediato las alertas abiertas y confirmar con el médico responsable") y marcar el campo como pendiente de revisión por el enfermero antes de poder emitir.
+
+---
+
+**PROBLEMA #10: Diseño adaptable y accesibilidad no verificados en la aplicación**
+
+*Severidad:* 3
+*Heurística violada:* Inclusive Design - Proporciona experiencias comparables; Usability - Flexibilidad y eficiencia de uso
+*Origen:* Equipo
+
+*Problema:*
+Las mediciones de 18 anchos de ventana, 5 dispositivos, contraste WCAG y navegación por teclado se ejecutaron sobre la Landing Page. Las entrevistas de descubrimiento indican que la condición de adopción de enfermería es el acceso desde una tablet junto a la cama (hallazgo H-G, 4 de 5 entrevistados), pero la aplicación web no tiene evidencia equivalente. Las sesiones de validación no probaron la aplicación en tablet.
+
+<div align="center">
+  <img src="assets/chapter-5/heuristics/heuristics_7.png" alt="h7" width="200"/>
+
+*Recomendación:*Repetir sobre la aplicación las pruebas de desbordamiento horizontal, contraste, foco visible, enlace para saltar al contenido y tamaño de los objetivos táctiles, y probar el registro de signos vitales en una tablet real.
+
+---
+
+**PROBLEMA #11: Ausencia de acceso desde la Landing Page a la aplicación**
+
+*Severidad:* 3
+*Heurística violada:* Information Architecture - Is it findable?; Usability - Consistencia y estándares
+*Origen:* Equipo (Sprint 4)
+
+*Problema:*
+La prueba de navegación del Sprint 4 encontró que todos los enlaces de la Landing Page eran anclas internas, enlaces al repositorio, al informe o al flujo de contratación. Ninguno conducía al producto, de modo que ni un prospecto ni un profesional con cuenta podían llegar a la aplicación.
+
+<div align="center">
+  <img src="assets/chapter-5/heuristics/heuristics_8.png" alt="h8" width="700"/>
+
+*Recomendación:*
+Confirmar que el botón «Ingresar» de la barra, el enlace del menú desplegable y el del pie de página funcionan en español e inglés y no rompen el diseño entre 1024 y 1152 px, donde se detectó el desbordamiento corregido.
+
+---
+
+**PROBLEMA #12: Mensaje de cambio de rol intermitente en Indicaciones**
+
+*Severidad:* 2
+*Heurística violada:* Usability - Consistencia y estándares; Usability - Visibilidad del estado del sistema
+*Origen:* Sesión (P2)
+
+*Problema:*
+En la sección de indicaciones aparece en la barra superior un mensaje sobre un cambio de rol que a veces se muestra y a veces no, lo que confunde a P2. El equipo sospecha que está relacionado con el aviso de acciones bloqueadas por rol, pero no lo ha confirmado.
+
+<div align="center">
+  <img src="assets/chapter-5/heuristics/heuristics_9.png" alt="h9" width="700"/>
+
+*Recomendación:*
+Identificar qué condición dispara el mensaje, hacerlo aparecer siempre que aplique y nunca en caso contrario, y redactarlo en términos del trabajo ("Tu perfil de enfermería no puede emitir indicaciones") y no del cambio de rol.
+
+---
+
+**PROBLEMA #13: Botones grises sin explicación**
+
+*Severidad:* 2
+*Heurística violada:* Usability - Visibilidad del estado del sistema; Usability - Reconocimiento antes que recuerdo
+*Origen:* Sesión (P1)
+
+*Problema:*
+P1 no supo si los botones grises estaban inactivos o si era parte del diseño. El diseño desactiva las acciones que el rol no puede ejecutar y debía mostrar el motivo a la vista , pero la participante no lo entendió.
+
+
+*Recomendación:*
+Añadir al botón desactivado una etiqueta o texto de ayuda visible con el motivo ("Solo el médico emite indicaciones"), no solo al pasar el cursor, que no funciona en tablet.
+
+---
+
+**PROBLEMA #14: Sin selector de idioma en la aplicación**
+
+*Severidad:* 2
+*Heurística violada:* Inclusive Design - Proporciona opciones de idioma
+*Origen:* Sesión (P2) y Equipo
+
+*Problema:*
+P2 propone que el personal pueda elegir el idioma porque no todos dominan el inglés. La sección 1.2.2 declara la internacionalización como requisito de la experiencia web y la Landing Page ya cambia entre español e inglés, pero en la aplicación no hay selector ni evidencia de textos traducidos. El problema se solapa con el #3: el motivo inmediato de la queja es el contenido en inglés dentro de una interfaz en español.
+
+<div align="center">
+  <img src="assets/chapter-5/heuristics/heuristics_10.png" alt="h9" width="700"/>
+
+
+*Recomendación:*
+Primero resolver el #3 (todo en español). Después, incorporar el selector reutilizando el sistema de la Landing Page o declarar en el alcance que la aplicación se ofrece solo en español.
+
+---
+
+**PROBLEMA #15: Búsqueda de paciente y ruta de migas sin evidencia de implementación**
+
+*Severidad:* 2
+*Heurística violada:* Information Architecture - Is it findable?; Usability - Reconocimiento antes que recuerdo
+*Origen:* Equipo
+
+*Problema:*
+La arquitectura de información (4.2.4 y 4.2.5) prevé una barra de búsqueda por paciente disponible desde cualquier vista y una ruta de migas desde el segundo nivel. Las diez secciones documentadas en 5.2.2.5 no mencionan ninguna de las dos.
+
+<div align="center">
+  <img src="assets/chapter-5/heuristics/heuristics_11.png" alt="h9" width="700"/>
+
+*Recomendación:*
+Verificar su existencia. Si no están implementadas, incorporarlas o actualizar la arquitectura de información para reflejar lo construido.
+
+---
+
+**PROBLEMA #16: Pago simulado sin aviso suficiente**
+
+*Severidad:* 2
+*Heurística violada:* Usability - Visibilidad del estado del sistema; Inclusive Design - Is it trustworthy?
+*Origen:* Equipo
+
+*Problema:*
+La página de contratación de cinco pasos simula el pago y redirige a la aplicación. El informe declara el alcance, pero no queda evidenciado que la propia página lo comunique, y el usuario podría ingresar datos de una tarjeta real creyendo que la transacción es verdadera.
+
+<div align="center">
+  <img src="assets/chapter-5/heuristics/heuristics_12.png" alt="h9" width="700"/>
+
+*Recomendación:*
+Mostrar un aviso visible en todos los pasos ("Simulación académica: no se realiza ningún cobro") y usar datos de tarjeta de prueba precargados.
+
+---
+
+**PROBLEMA #17: Botón de monitoreo completo difícil de encontrar**
+
+*Severidad:* 1
+*Heurística violada:* Information Architecture - Is it findable?
+*Origen:* Sesión (P1)
+
+*Problema:*
+P1 tardó un par de segundos en encontrar el botón para ver el monitoreo completo del paciente. Lo encontró sin ayuda, por lo que el impacto es bajo.
+
+<div align="center">
+  <img src="assets/chapter-5/heuristics/heuristics_13.png" alt="h9" width="700"/>
+
+  <div align="center">
+  <img src="assets/chapter-5/heuristics/heuristics_14.png" alt="h9" width="700"/>
+
+*Recomendación:*
+Darle al acceso una etiqueta explícita y una posición constante en la ficha, y confirmar con más participantes si el problema se repite.
+
+---
+
+**PROBLEMA #18: Sin modo oscuro para guardias de madrugada**
+
+*Severidad:* 1
+*Heurística violada:* Inclusive Design - Proporciona opciones de visualización
+*Origen:* Sesión (P1)
+
+*Problema:*
+P1 sugiere un modo oscuro para no cansar la vista en las guardias de madrugada. No impide ninguna tarea, pero la fatiga visual es una condición real del turno nocturno, que la sección 4.1.2 ya considera al buscar reducirla.
+
+*Recomendación:*
+Definir variables de color para un tema oscuro con el mismo contraste mínimo AA ya verificado.
+
+<div align="center">
+  <img src="assets/chapter-5/heuristics/heuristics_15.png" alt="h9" width="700"/>
+
+---
+
+### Contraste con las hipótesis
+
+Con dos participantes del mismo segmento, los resultados son indicios y no veredictos, según la regla de interpretación de la sección 5.3.2.
+
+| Hipótesis | Qué aportan las sesiones | Veredicto |
+| :--- | :--- | :--- |
+| H1 · Transferencia estructurada (SBAR) | P1 valora el formato estructurado y el pre-llenado de alertas y medicación | Concluyente |
+| H2 · Captura de parámetros vitales | P1 y P2 la califican de rápida e intuitiva, pero P2 detecta que faltan parámetros fundamentales | Concluyente  |
+| H3 · Revisión del progreso médico | P2 valora el resumen en una pantalla, pero no es médica | Concluyente  |
+| H4 · Auditoría y seguimiento clínico | P2 valora ver el cumplimiento con el nombre de la enfermera; la bitácora no se probó | Concluyente  |
+| H5 · Notificaciones de riesgo | P2 valora la alerta automática; P1 pide un aviso sonoro | Concluyente  |
+
+
+### Conclusión de la evaluación
+
+La evaluación identificó **18 problemas**: 1 de nivel 4, 10 de nivel 3, 5 de nivel 2 y 2 de nivel 1. De ellos, 5 ya se corrigieron durante el desarrollo (#1, #5, #6, #7 y #11) y la evaluación debe confirmarlo; 8 provienen de lo señalado por las participantes (#2, #3, #4, #12, #13, #14, #17 y #18, con el #3 y el #14 también observados por el equipo). 
+
+Ambas participantes valoran la herramienta con 4 y 5 sobre 5 y coinciden en que reduce la carga administrativa. La limitación principal es la muestra: dos enfermeras, una de ellas participante previa del descubrimiento.
+
+---
+
+#### 5.4. Video About-the-Product
+
+El video recorre el producto construido hasta esta entrega
+
+| Campo | Detalle |
+|---|---|
+| Enlace | [Video About The Product](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202314898_upc_edu_pe/IQBf6wtqMf3-RK165Q-m-4SgAXXXYCVnsGTh8G7EEZlAybY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=4iY9Sj) |
+| Duración | 40 segundos |
+| Fecha de grabación | 29/11/2026 |
+| Integrantes que participan | Participación total del equipo para ideas |
+| Recorrido demostrado | Se muestra un recorrido total por el producto mencionando algunas puntos principales y una evidencia, asi tambien como el nobmre del proyecto y nuestro enfoque. |
+
 
 ---
 
@@ -4684,7 +5836,7 @@ Las secciones 1.2.2.3 y la nota de alcance de esta entrega establecen que los be
 
 **Sobre los assumptions.** Los supuestos declarados en la sección 1.2.2.2 se contrastaron parcialmente. Los relativos a la agilidad del registro durante la atención y a la necesidad del especialista de consultar información consolidada encontraron respaldo directo en las entrevistas. En cambio, el supuesto de que el personal aceptaría incorporar un sistema nuevo siempre que reduzca la carga manual quedó sin verificar: los entrevistados describieron su situación actual, no su disposición a cambiar de herramienta. El equipo asume esta limitación de forma explícita y la traslada como criterio de diseño, no como hallazgo. En la misma línea, el análisis de la sección 2.2.3 dejó constancia de que un porcentaje de mención inferior al 100% indica que una característica no fue mencionada, no que haya sido rechazada, y esa distinción se mantuvo al interpretar los resultados.
 
-**Sobre los Hypothesis Statements.** De las siete hipótesis formuladas en la sección 1.2.2.3, la sexta cuenta con un producto construido y publicado desde el Sprint 1 —la Landing Page, verificable en su URL— y las cinco primeras cuentan desde este sprint con la aplicación web que las sostiene, igualmente desplegada y verificable. Aun así, su criterio de éxito, que un prospecto resuma el propósito de la plataforma con su propio vocabulario y localice el llamado a la acción sin ayuda, no ha sido probado con usuarios reales, porque esa comprobación corresponde a las Validation Interviews de la sección 5.3, previstas para una entrega posterior. Las hipótesis 1 a 5 cambiaron de estado en este sprint: dejaron de depender de un prototipo de interfaz y pasaron a contar con software ejecutable y publicado. Las veinte historias del backlog web tienen pantalla, y los ciclos que las hipótesis suponen —registrar junto a la cama, entregar y acusar el turno, consultar el estado consolidado, emitir una indicación y registrar su cumplimiento, rastrear quién hizo qué— están completos de extremo a extremo. Aun así ninguna hipótesis puede darse por validada ni por refutada, porque los datos son ficticios, no persisten y las entrevistas de validación de la sección 5.3 no se han ejecutado. El equipo distingue deliberadamente entre *hipótesis construida* e *hipótesis verificada*: este sprint produjo lo primero y no lo segundo. La séptima requiere contrastar la propuesta con un coordinador o jefe de servicio, perfil que el equipo identificó como actor en el Impact Mapping pero que no ha sido entrevistado.
+**Sobre los Hypothesis Statements.** De las siete hipótesis formuladas en la sección 1.2.2.3, la sexta cuenta con un producto construido y publicado desde el Sprint 1 —la Landing Page, verificable en su URL— y las cinco primeras cuentan desde este sprint con la aplicación web que las sostiene, igualmente desplegada y verificable. Aun así, su criterio de éxito, que un prospecto resuma el propósito de la plataforma con su propio vocabulario y localice el llamado a la acción sin ayuda, no ha sido probado con usuarios reales, porque esa comprobación corresponde a las Validation Interviews de la sección 5.3, que a la fecha de este informe siguen sin ejecutarse. Las hipótesis 1 a 5 cambiaron de estado en este sprint: dejaron de depender de un prototipo de interfaz y pasaron a contar con software ejecutable y publicado. Las veinte historias del backlog web tienen pantalla, y los ciclos que las hipótesis suponen —registrar junto a la cama, entregar y acusar el turno, consultar el estado consolidado, emitir una indicación y registrar su cumplimiento, rastrear quién hizo qué— están completos de extremo a extremo. Desde el Sprint 4 esos ciclos operan además sobre datos persistidos y atribuidos al profesional que inicia sesión, según se documenta en la sección 5.2.4. Aun así ninguna hipótesis puede darse por validada ni por refutada, porque los datos de la instancia publicada siguen siendo ficticios y, sobre todo, porque las entrevistas de validación de la sección 5.3 no se han ejecutado. El equipo distingue deliberadamente entre *hipótesis construida* e *hipótesis verificada*: el proyecto produjo lo primero y no lo segundo, y la diferencia no la cierra más software sino el contraste con usuarios reales. La séptima requiere contrastar la propuesta con un coordinador o jefe de servicio, perfil que el equipo identificó como actor en el Impact Mapping pero que no ha sido entrevistado.
 
 **Sobre el incremento del Sprint 2.** El equipo concluye que llevar el modelo de dominio del Capítulo IV a código fue la prueba más exigente a la que ese modelo se sometió hasta ahora, y que varias decisiones de diseño solo se revelaron incompletas al implementarlas. El ciclo de ejecución previsto para la indicación médica tuvo que reemplazarse por un modelo de reemplazo con historial al chocar con la invariante declarada en la sección 4.6.5, y la comunicación entre contextos obligó a fijar por escrito, en la sección 4.6.6, contratos que hasta entonces eran un acuerdo verbal. El verificador automático de fronteras convirtió esos contratos en una condición que el repositorio comprueba en cada integración, de modo que la arquitectura documentada y la construida no pueden divergir en silencio. La lección que el equipo extrae es que un modelo de dominio solo queda validado cuando existe código que no compila si se lo incumple.
 
@@ -4704,8 +5856,27 @@ Después del backend corresponde la autenticación y el control de acceso, que h
 
 En paralelo, el equipo mantiene tres recomendaciones. Primera, ejecutar ya las entrevistas de validación de la hipótesis 6: la Landing Page y el flujo de contratación están publicados y no hay motivo para postergar esa comprobación hasta que exista el backend. Segunda, conservar la separación entre quien construye y quien prueba, ampliando la guía de pruebas exploratorias a las secciones que el Sprint 3 incorpore, porque fue la práctica que produjo los únicos defectos detectados antes de la entrega. Tercera, actualizar el prototipo de Figma para que refleje lo efectivamente implementado — incluida la página de contratación, que no existía cuando se diseñó el prototipo — de modo que el diseño deje de ir por detrás del código.
 
+
 ### Video About-the-Team
 
+| Campo | Detalle |
+|---|---|
+| Enlace | [Video-About-Team](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202314898_upc_edu_pe/IQC0IZJC6L8MRrhQqTLFE_dvAfFFCsyTssCM0vyuRcOAEbc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=5NTg6W) |
+| Duración | 10 minutos |
+| Fecha de grabación | 30/11/2026 |
+| Integrantes que participan | Todos los participantes del equipo |
+
+## Pauta de secuencias de contenido
+
+| Timing (hh:mm:ss) | Sección |
+|---|---|
+| 00:00 | Introducción: presentación del equipo DreamTeam y del proyecto SafeBus. |
+| 00:17 | Resumen del proceso de trabajo |
+| 01:18 | Testimonio – Mathias Joaquin Acuache Lucas: actividades, outcome y competencias (~1 minuto). |
+| 03:08 | Testimonio – Johnny Alexander Ojanama Abanto: actividades, outcome y competencias (~1 minuto). |
+| 04:26 | Testimonio – Oskar Sosa Soto: actividades, outcome y competencias (~1 minuto). |
+| 06:30 | Testimonio – Johan Giovani Huaman Cuba: actividades, outcome y competencias (~1 minuto). |
+| 08:45 | Testimonio – Angel Andres Valdez Melo: actividades, outcome y competencias (~1 minuto). |
 ---
 
 ## Bibliografía
@@ -4772,7 +5943,7 @@ Videos de exposición de cada entrega, alojados en Microsoft Stream.
 | :--- | :--- | :--- |
 | AV1 | Exposición AV1 — Digital Clinical System / ClinicalSync | *(pendiente de enlace)* |
 | TB1 | Exposición TB1 — Digital Clinical System / ClinicalSync | *(pendiente de enlace)* |
-| AV2 | — | *(entrega posterior)* |
+| AV2 | Exposición AV2 — Digital Clinical System / ClinicalSync | *(pendiente de enlace)* |
 | TB2 | — | *(entrega posterior)* |
 
 ### Anexo B. Entrevistas de descubrimiento
@@ -4794,13 +5965,15 @@ Registros en video de las cinco entrevistas analizadas en la sección 2.2. Los e
 | `Informe` | Documento de informe del proyecto | https://github.com/Digital-Clinical-Systems/Informe |
 | `Landing-Page` | Landing Page desplegada en producción | https://github.com/Digital-Clinical-Systems/Landing-Page |
 | `FrontClinicalSync` | Aplicación web Angular | https://github.com/Digital-Clinical-Systems/FrontClinicalSync |
-| `BackClinicalSync` | Servicios web RESTful | *(entrega posterior)* |
+| `BackClinicalSync` | Servicios web RESTful | https://github.com/Digital-Clinical-Systems/BackClinicalSync |
 
 ### Anexo D. Artefactos de diseño y productos desplegados
 
 | Artefacto | Sección del informe | Enlace |
 | :--- | :--- | :--- |
 | Landing Page en producción | 5.2.1.5 | https://clinicalsync-landing.vercel.app/ |
+| Aplicación web en producción | 5.2.4.7 | https://clinicalsync-frontend.vercel.app/ |
+| RESTful API en producción (OpenAPI) | 5.2.3.6, 5.2.4.7 | https://backclinicalsync-production.up.railway.app/swagger-ui.html |
 | Impact Mapping | 3.2 | https://miro.com/app/board/uXjVHl_mGsg=/ |
 | Big Picture Event Storming | 2.4 | https://miro.com/app/board/uXjVHl99QLc=/ |
 | Prototipo de interfaz | 4.4, 4.5 | Figma — enlace en la sección 4.5 |
